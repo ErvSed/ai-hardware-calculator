@@ -416,7 +416,7 @@ widths(cl, [44, 13, 24, 10, 13, 14, 34, 10])
 
 # ================================================================ Платформы (каналы, DDR, PCIe)
 pf = WB.create_sheet("Платформы")
-head(pf, 1, ["Платформа", "Каналов RAM", "Тип памяти", "Линий PCIe", "Версия PCIe", "CPU", "Платы"])
+head(pf, 1, ["Платформа", "Каналов RAM", "Тип памяти", "Линий PCIe", "Версия PCIe", "CPU", "Платы", "Basalt"])
 r = 2
 for _p in PLATFORMS:
     _m = platform_meta(_p["name"])
@@ -427,8 +427,9 @@ for _p in PLATFORMS:
     pf.cell(row=r, column=5, value=_m.get("pcieGen", "?")).alignment = CENTER
     pf.cell(row=r, column=6, value=len(_p["cpus"])).alignment = CENTER
     pf.cell(row=r, column=7, value=len(_p["mbs"])).alignment = CENTER
+    pf.cell(row=r, column=8, value="быстрый путь" if _m.get("basaltFast") else "AVX2-фолбэк").alignment = CENTER
     r += 1
-widths(pf, [14, 13, 13, 13, 13, 8, 8])
+widths(pf, [14, 13, 13, 13, 13, 8, 8, 16])
 
 # ================================================================ Пресеты под бюджет
 ps = WB.create_sheet("Пресеты")
