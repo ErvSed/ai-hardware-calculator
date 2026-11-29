@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Калькулятор LLM-железа: GLM-5.3, Qwen3.8, DeepSeek 4.1</title>
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=ab1bfd7c">
 </head>
 <body>
 <header>
@@ -110,7 +110,7 @@
 </footer>
 
 <script src="data.js?v=c1c0dc99"></script>
-<script src="calc.js"></script>
+<script src="calc.js?v=ddef7829"></script>
 <script>
 (function(){
   "use strict";
@@ -275,7 +275,9 @@
     $("price").textContent = money(r.price);
 
     $("checks").innerHTML = r.checks.map(function(c){
-      return '<tr class="' + (c.ok ? "ok" : "bad") + '"><td>' + c.name + '</td><td>' + (c.ok ? "OK" : c.msg) + '</td></tr>';
+      var cls = c.ok ? (c.warn ? "warn" : "ok") : "bad";
+      var txt = c.ok ? (c.warn ? c.msg : "OK") : c.msg;
+      return '<tr class="' + cls + '"><td>' + c.name + '</td><td>' + txt + '</td></tr>';
     }).join("") + '<tr><td>Поддержка моделей</td><td>' + r.vendorOk + '</td></tr>';
 
     var bad = r.checks.filter(function(c){ return !c.ok; }).length;
