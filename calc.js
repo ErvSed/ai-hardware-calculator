@@ -66,7 +66,7 @@
       return {
         name: m.name, engine: m.engine, s: s, decode: dec, prefill: pp, blocked: blk,
         reason: blk ? (maya ? "нет NVIDIA" : "нужен Blackwell") : null,
-        needRam: needRam, fits: fits,
+        needRam: needRam, fits: fits, size: m.size, kv: kv,
         lim: lim,
       };
     });
@@ -79,8 +79,18 @@
       { name: "Мощности БП хватает", ok: sel.psu.w >= psuNeed, msg: "БП слабый" },
       { name: "Слотов GPU у корпуса хватает", ok: n <= sel.case.slots, msg: "мало слотов" },
       { name: "Планок RAM ≤ слотов платы", ok: sticks <= mb.ramSlots, msg: "планок " + sticks + " при " + mb.ramSlots + " слотах" },
-      { name: "Хотя бы одна модель влезает в память", ok: models.some(function (m) { return m.fits; }),
-        msg: "ни одна модель не помещается в VRAM+RAM" },
+      (function () {
+        var g = models[0];
+        var okRam = g.needRam <= ramGB + 0.5;
+        return {
+          name: "GLM-L при контексте " + Math.round(ctx / 1024) + "K: память под модель + KV",
+          ok: okRam,
+          warn: okRam && g.s < 0.3,
+          msg: "нужно " + Math.round(g.needRam) + " ГБ (модель до " + Math.round(g.size - Math.min(g.size, vram)) +
+               " + KV " + Math.round(g.kv) + "), есть " + Math.round(ramGB) + " ГБ" +
+               (okRam ? " — влезает, но KV не в VRAM: RAM-ярус, скорость " + (g.decode ? g.decode.toFixed(1) : "—") + " ток/с" : "")
+        };
+      })(),
     ];
     if (sel.cooler) {
       var cs = sel.cooler.sockets || [];
