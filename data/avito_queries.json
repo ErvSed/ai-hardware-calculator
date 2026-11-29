@@ -657,43 +657,43 @@
   "kind": "cpu",
   "name": "Intel Xeon Gold 6338",
   "query": "Intel Xeon Gold 6338",
-  "estimate": 70000
+  "estimate": 80000
  },
  {
   "kind": "cpu",
   "name": "Intel Xeon Silver 4314",
   "query": "Intel Xeon Silver 4314",
-  "estimate": 35000
+  "estimate": 45000
  },
  {
   "kind": "cpu",
   "name": "Intel Xeon Silver 4310",
   "query": "Intel Xeon Silver 4310",
-  "estimate": 18000
+  "estimate": 33000
  },
  {
   "kind": "cpu",
   "name": "Intel Xeon Silver 4316",
   "query": "Intel Xeon Silver 4316",
-  "estimate": 28000
+  "estimate": 80500
  },
  {
   "kind": "cpu",
   "name": "Intel Xeon Gold 5320",
   "query": "Intel Xeon Gold 5320",
-  "estimate": 55000
+  "estimate": 111150
  },
  {
   "kind": "mb",
   "name": "Supermicro X12SPI-TF",
   "query": "Supermicro X12SPI-TF",
-  "estimate": 80000
+  "estimate": 134300
  },
  {
   "kind": "mb",
   "name": "Supermicro X12SPL-F",
   "query": "Supermicro X12SPL-F",
-  "estimate": 60000
+  "estimate": 63000
  },
  {
   "kind": "ram",
@@ -711,13 +711,13 @@
   "kind": "ram",
   "name": "32 ГБ DDR4-3200 ECC RDIMM (модуль)",
   "query": "32GB DDR4-3200 ECC RDIMM (модуль)",
-  "estimate": 6500
+  "estimate": 11000
  },
  {
   "kind": "ram",
   "name": "16 ГБ DDR4-3200 ECC RDIMM (модуль)",
   "query": "16GB DDR4-3200 ECC RDIMM (модуль)",
-  "estimate": 3500
+  "estimate": 5500
  },
  {
   "kind": "cpu",
@@ -766,6 +766,126 @@
   "name": "12×32 ГБ DDR4-2666 ECC RDIMM",
   "query": "12x32GB DDR4-2666 ECC RDIMM",
   "estimate": 300000
+ },
+ {
+  "kind": "cpu",
+  "name": "Intel Core i9-11900K",
+  "query": "Intel Core i9-11900K",
+  "estimate": 22000
+ },
+ {
+  "kind": "cpu",
+  "name": "Intel Core i7-11700",
+  "query": "Intel Core i7-11700",
+  "estimate": 14000
+ },
+ {
+  "kind": "cpu",
+  "name": "Intel Core i5-11400",
+  "query": "Intel Core i5-11400",
+  "estimate": 9000
+ },
+ {
+  "kind": "mb",
+  "name": "ASUS TUF B560-PLUS",
+  "query": "ASUS TUF B560-PLUS",
+  "estimate": 12000
+ },
+ {
+  "kind": "mb",
+  "name": "MSI MAG B560 Tomahawk",
+  "query": "MSI MAG B560 Tomahawk",
+  "estimate": 14000
+ },
+ {
+  "kind": "ram",
+  "name": "2×32 ГБ DDR4-3200",
+  "query": "2x32GB DDR4-3200",
+  "estimate": 20000
+ },
+ {
+  "kind": "ram",
+  "name": "2×16 ГБ DDR4-3200",
+  "query": "2x16GB DDR4-3200",
+  "estimate": 9000
+ },
+ {
+  "kind": "cpu",
+  "name": "Intel Core i9-10980XE",
+  "query": "Intel Core i9-10980XE",
+  "estimate": 55000
+ },
+ {
+  "kind": "cpu",
+  "name": "Intel Xeon W-2255",
+  "query": "Intel Xeon W-2255",
+  "estimate": 25000
+ },
+ {
+  "kind": "cpu",
+  "name": "Intel Core i7-9800X",
+  "query": "Intel Core i7-9800X",
+  "estimate": 18000
+ },
+ {
+  "kind": "mb",
+  "name": "ASUS Prime X299-A",
+  "query": "ASUS Prime X299-A",
+  "estimate": 20000
+ },
+ {
+  "kind": "mb",
+  "name": "Gigabyte X299 UD4",
+  "query": "Gigabyte X299 UD4",
+  "estimate": 15000
+ },
+ {
+  "kind": "ram",
+  "name": "4×32 ГБ DDR4-3200",
+  "query": "4x32GB DDR4-3200",
+  "estimate": 40000
+ },
+ {
+  "kind": "ram",
+  "name": "4×16 ГБ DDR4-3200",
+  "query": "4x16GB DDR4-3200",
+  "estimate": 20000
+ },
+ {
+  "kind": "cpu",
+  "name": "Intel Xeon E5-2680 v4",
+  "query": "Intel Xeon E5-2680 v4",
+  "estimate": 6000
+ },
+ {
+  "kind": "cpu",
+  "name": "Intel Xeon E5-2690 v3",
+  "query": "Intel Xeon E5-2690 v3",
+  "estimate": 5000
+ },
+ {
+  "kind": "mb",
+  "name": "Huananzhi X99-F8D",
+  "query": "Huananzhi X99-F8D",
+  "estimate": 12000
+ },
+ {
+  "kind": "mb",
+  "name": "ASUS X99-A",
+  "query": "ASUS X99-A",
+  "estimate": 15000
+ },
+ {
+  "kind": "ram",
+  "name": "4×32 ГБ DDR4-2666",
+  "query": "4x32GB DDR4-2666",
+  "estimate": 38000
+ },
+ {
+  "kind": "ram",
+  "name": "4×16 ГБ DDR4-2666",
+  "query": "4x16GB DDR4-2666",
+  "estimate": 18000
  },
  {
   "kind": "cpu",
