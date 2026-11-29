@@ -112,11 +112,15 @@ def build(platform="SP3", cpu="AMD EPYC 7402", mb="Supermicro H12SSL-I-B",
             bk = db.basalt_cpu_factor(platform)
             dec *= bk
             pp *= bk ** 0.5
+        need_ram = max(0.0, size - vram) + kv
+        fits = need_ram <= ram_gb + 0.5
         models.append({"name": name, "engine": engine, "s": s,
                        "decode": None if blocked else dec,
                        "prefill": None if blocked else pp,
                        "reason": reason if blocked else None,
-                       "lim": "всё в VRAM" if s > 0.8 else ("VRAM + RAM-ярус" if s > 0.3 else "упирается в RAM/SSD")})
+                       "needRam": round(need_ram, 1), "fits": fits,
+                       "lim": ("не хватает RAM: нужно %.0f ГБ, есть %.0f" % (need_ram, ram_gb)) if not fits
+                       else ("всё в VRAM" if s > 0.8 else ("VRAM + RAM-ярус" if s > 0.3 else "упирается в RAM/SSD"))})
 
     dims = db.CASE_DIMS.get(case)
     volume = round(dims[0] * dims[1] * dims[2] / 1e6, 1) if dims else None
