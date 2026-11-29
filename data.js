@@ -751,6 +751,7 @@ const DB = {
    "ddr": "DDR4",
    "pcieGen": "4.0",
    "pcieLanes": 128,
+   "basaltFast": false,
    "cpus": [
     {
      "name": "AMD EPYC 7402",
@@ -916,6 +917,7 @@ const DB = {
    "ddr": "DDR5",
    "pcieGen": "5.0",
    "pcieLanes": 24,
+   "basaltFast": true,
    "cpus": [
     {
      "name": "AMD Ryzen 9 9950X3D",
@@ -1043,6 +1045,7 @@ const DB = {
    "ddr": "DDR5",
    "pcieGen": "5.0",
    "pcieLanes": 20,
+   "basaltFast": true,
    "cpus": [
     {
      "name": "Intel Core Ultra 9 285K",
@@ -1154,9 +1157,10 @@ const DB = {
    "title": "LGA1700 — Intel 12/13/14-е поколение: 2 канала DDR4/DDR5, 20 линий PCIe",
    "basaltK": 1.0,
    "channels": 2,
-   "ddr": "DDR5",
+   "ddr": "DDR4/DDR5",
    "pcieGen": "5.0",
    "pcieLanes": 20,
+   "basaltFast": true,
    "cpus": [
     {
      "name": "Intel Core i9-14900K",
@@ -1259,6 +1263,7 @@ const DB = {
    "ddr": "DDR5",
    "pcieGen": "5.0",
    "pcieLanes": 80,
+   "basaltFast": true,
    "cpus": [
     {
      "name": "Intel Xeon Gold 6430",
@@ -1398,6 +1403,7 @@ const DB = {
    "ddr": "DDR5",
    "pcieGen": "5.0",
    "pcieLanes": 128,
+   "basaltFast": true,
    "cpus": [
     {
      "name": "AMD EPYC 9354",
@@ -1525,6 +1531,7 @@ const DB = {
    "ddr": "DDR5",
    "pcieGen": "5.0",
    "pcieLanes": 80,
+   "basaltFast": true,
    "cpus": [
     {
      "name": "Intel Xeon 6730P",
@@ -1614,6 +1621,7 @@ const DB = {
    "ddr": "DDR5",
    "pcieGen": "5.0",
    "pcieLanes": 96,
+   "basaltFast": true,
    "cpus": [
     {
      "name": "AMD EPYC 8124P",
@@ -1704,6 +1712,7 @@ const DB = {
    "ddr": "LPDDR5X",
    "pcieGen": "5.0",
    "pcieLanes": 16,
+   "basaltFast": true,
    "cpus": [
     {
      "name": "Ryzen AI Max+ 395 (Strix Halo)",
@@ -1781,6 +1790,7 @@ const DB = {
    "ddr": "DDR4",
    "pcieGen": "4.0",
    "pcieLanes": 64,
+   "basaltFast": true,
    "cpus": [
     {
      "name": "Intel Xeon Gold 6338",
@@ -1933,6 +1943,7 @@ const DB = {
    "ddr": "DDR4",
    "pcieGen": "3.0",
    "pcieLanes": 48,
+   "basaltFast": false,
    "cpus": [
     {
      "name": "Intel Xeon Gold 6252",
@@ -2040,6 +2051,302 @@ const DB = {
    ]
   },
   {
+   "name": "LGA1200",
+   "title": "LGA1200 — Intel Rocket Lake (11-е поколение): 2 канала DDR4, PCIe 4.0, AVX-512 с VBMI2 — быстрый путь Basalt",
+   "basaltK": 1.0,
+   "channels": 2,
+   "ddr": "DDR4",
+   "pcieGen": "4.0",
+   "pcieLanes": 20,
+   "basaltFast": true,
+   "cpus": [
+    {
+     "name": "Intel Core i9-11900K",
+     "cores": 8,
+     "ch": 2,
+     "bw": 50,
+     "tdp": 125,
+     "price": 26390,
+     "src": "Авито (ориентир)",
+     "platform": "LGA1200",
+     "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Core%20i9-11900K",
+     "avitoN": 23,
+     "min": 17000
+    },
+    {
+     "name": "Intel Core i7-11700",
+     "cores": 8,
+     "ch": 2,
+     "bw": 50,
+     "tdp": 65,
+     "price": 15990,
+     "src": "Авито (ориентир)",
+     "platform": "LGA1200",
+     "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Core%20i7-11700",
+     "avitoN": 46,
+     "min": 13100
+    },
+    {
+     "name": "Intel Core i5-11400",
+     "cores": 6,
+     "ch": 2,
+     "bw": 50,
+     "tdp": 65,
+     "price": 7990,
+     "src": "Авито (ориентир)",
+     "platform": "LGA1200",
+     "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Core%20i5-11400",
+     "avitoN": 47,
+     "min": 4500
+    }
+   ],
+   "mbs": [
+    {
+     "name": "ASUS TUF B560-PLUS",
+     "ram": "DDR4",
+     "ramSlots": 4,
+     "slots": 3,
+     "price": 8420,
+     "src": "Авито (ориентир)",
+     "platform": "LGA1200",
+     "avitoUrl": "https://www.avito.ru/rossiya?q=ASUS%20TUF%20B560-PLUS",
+     "avitoN": 11,
+     "min": 4990
+    },
+    {
+     "name": "MSI MAG B560 Tomahawk",
+     "ram": "DDR4",
+     "ramSlots": 4,
+     "slots": 3,
+     "price": 17990,
+     "src": "Авито (ориентир)",
+     "platform": "LGA1200",
+     "avitoUrl": "https://www.avito.ru/rossiya?q=MSI%20MAG%20B560%20Tomahawk",
+     "avitoN": 9,
+     "min": 7990
+    }
+   ],
+   "rams": [
+    {
+     "name": "2×32 ГБ DDR4-3200",
+     "type": "DDR4",
+     "mods": 2,
+     "gb": 32,
+     "price": 20000,
+     "src": "Авито (ориентир), комплект",
+     "platform": "LGA1200",
+     "avitoUrl": "https://www.avito.ru/rossiya?q=2x32GB%20DDR4-3200",
+     "avitoN": 0,
+     "min": null
+    },
+    {
+     "name": "2×16 ГБ DDR4-3200",
+     "type": "DDR4",
+     "mods": 2,
+     "gb": 16,
+     "price": 9000,
+     "src": "Авито (ориентир), комплект",
+     "platform": "LGA1200",
+     "avitoUrl": "https://www.avito.ru/rossiya?q=2x16GB%20DDR4-3200",
+     "avitoN": 0,
+     "min": null
+    }
+   ]
+  },
+  {
+   "name": "LGA2066",
+   "title": "LGA2066 — Core X / Xeon W (Skylake-X, Cascade Lake-X): 4 канала DDR4, 48 линий PCIe 3.0",
+   "basaltK": 0.45,
+   "channels": 4,
+   "ddr": "DDR4",
+   "pcieGen": "3.0",
+   "pcieLanes": 48,
+   "basaltFast": false,
+   "cpus": [
+    {
+     "name": "Intel Core i9-10980XE",
+     "cores": 18,
+     "ch": 4,
+     "bw": 94,
+     "tdp": 165,
+     "price": 40000,
+     "src": "Авито (ориентир)",
+     "platform": "LGA2066",
+     "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Core%20i9-10980XE",
+     "avitoN": 7,
+     "min": 18000
+    },
+    {
+     "name": "Intel Xeon W-2255",
+     "cores": 10,
+     "ch": 4,
+     "bw": 94,
+     "tdp": 165,
+     "price": 25000,
+     "src": "Авито (ориентир), Cascade Lake: AVX512-VNNI",
+     "platform": "LGA2066",
+     "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Xeon%20W-2255",
+     "avitoN": 0,
+     "min": null
+    },
+    {
+     "name": "Intel Core i7-9800X",
+     "cores": 8,
+     "ch": 4,
+     "bw": 85,
+     "tdp": 165,
+     "price": 18000,
+     "src": "Авито (ориентир)",
+     "platform": "LGA2066",
+     "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Core%20i7-9800X",
+     "avitoN": 0,
+     "min": null
+    }
+   ],
+   "mbs": [
+    {
+     "name": "ASUS Prime X299-A",
+     "ram": "DDR4",
+     "ramSlots": 8,
+     "slots": 4,
+     "price": 35947,
+     "src": "Авито (ориентир)",
+     "platform": "LGA2066",
+     "avitoUrl": "https://www.avito.ru/rossiya?q=ASUS%20Prime%20X299-A",
+     "avitoN": 14,
+     "min": 18000
+    },
+    {
+     "name": "Gigabyte X299 UD4",
+     "ram": "DDR4",
+     "ramSlots": 8,
+     "slots": 4,
+     "price": 15000,
+     "src": "Авито (ориентир)",
+     "platform": "LGA2066",
+     "avitoUrl": "https://www.avito.ru/rossiya?q=Gigabyte%20X299%20UD4",
+     "avitoN": 0,
+     "min": null
+    }
+   ],
+   "rams": [
+    {
+     "name": "4×32 ГБ DDR4-3200",
+     "type": "DDR4",
+     "mods": 4,
+     "gb": 32,
+     "price": 40000,
+     "src": "Авито (ориентир), комплект",
+     "platform": "LGA2066",
+     "avitoUrl": "https://www.avito.ru/rossiya?q=4x32GB%20DDR4-3200",
+     "avitoN": 0,
+     "min": null
+    },
+    {
+     "name": "4×16 ГБ DDR4-3200",
+     "type": "DDR4",
+     "mods": 4,
+     "gb": 16,
+     "price": 20000,
+     "src": "Авито (ориентир), комплект",
+     "platform": "LGA2066",
+     "avitoUrl": "https://www.avito.ru/rossiya?q=4x16GB%20DDR4-3200",
+     "avitoN": 0,
+     "min": null
+    }
+   ]
+  },
+  {
+   "name": "LGA2011-3",
+   "title": "LGA2011-3 — Xeon E5 v3/v4: 4 канала DDR4, 40 линий PCIe 3.0, самый дешёвый 4-канальный",
+   "basaltK": 0.4,
+   "channels": 4,
+   "ddr": "DDR4",
+   "pcieGen": "3.0",
+   "pcieLanes": 40,
+   "basaltFast": false,
+   "cpus": [
+    {
+     "name": "Intel Xeon E5-2680 v4",
+     "cores": 14,
+     "ch": 4,
+     "bw": 76,
+     "tdp": 120,
+     "price": 1376,
+     "src": "Авито (ориентир)",
+     "platform": "LGA2011-3",
+     "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Xeon%20E5-2680%20v4",
+     "avitoN": 24,
+     "min": 1000
+    },
+    {
+     "name": "Intel Xeon E5-2690 v3",
+     "cores": 12,
+     "ch": 4,
+     "bw": 68,
+     "tdp": 135,
+     "price": 3010,
+     "src": "Авито (ориентир)",
+     "platform": "LGA2011-3",
+     "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Xeon%20E5-2690%20v3",
+     "avitoN": 14,
+     "min": 1600
+    }
+   ],
+   "mbs": [
+    {
+     "name": "Huananzhi X99-F8D",
+     "ram": "DDR4",
+     "ramSlots": 8,
+     "slots": 3,
+     "price": 15000,
+     "src": "Авито (ориентир)",
+     "platform": "LGA2011-3",
+     "avitoUrl": "https://www.avito.ru/rossiya?q=Huananzhi%20X99-F8D",
+     "avitoN": 32,
+     "min": 8000
+    },
+    {
+     "name": "ASUS X99-A",
+     "ram": "DDR4",
+     "ramSlots": 8,
+     "slots": 4,
+     "price": 12000,
+     "src": "Авито (ориентир)",
+     "platform": "LGA2011-3",
+     "avitoUrl": "https://www.avito.ru/rossiya?q=ASUS%20X99-A",
+     "avitoN": 20,
+     "min": 5000
+    }
+   ],
+   "rams": [
+    {
+     "name": "4×32 ГБ DDR4-2666",
+     "type": "DDR4",
+     "mods": 4,
+     "gb": 32,
+     "price": 38000,
+     "src": "Авито (ориентир), комплект",
+     "platform": "LGA2011-3",
+     "avitoUrl": "https://www.avito.ru/rossiya?q=4x32GB%20DDR4-2666",
+     "avitoN": 0,
+     "min": null
+    },
+    {
+     "name": "4×16 ГБ DDR4-2666",
+     "type": "DDR4",
+     "mods": 4,
+     "gb": 16,
+     "price": 18000,
+     "src": "Авито (ориентир), комплект",
+     "platform": "LGA2011-3",
+     "avitoUrl": "https://www.avito.ru/rossiya?q=4x16GB%20DDR4-2666",
+     "avitoN": 0,
+     "min": null
+    }
+   ]
+  },
+  {
    "name": "TR5",
    "title": "sTR5 — Threadripper 7000: 4 канала DDR5, 48–80 линий PCIe 5.0",
    "basaltK": 1.0,
@@ -2047,6 +2354,7 @@ const DB = {
    "ddr": "DDR5",
    "pcieGen": "5.0",
    "pcieLanes": 80,
+   "basaltFast": true,
    "cpus": [
     {
      "name": "AMD Threadripper 7960X",
@@ -2136,6 +2444,7 @@ const DB = {
    "ddr": "DDR4",
    "pcieGen": "4.0",
    "pcieLanes": 24,
+   "basaltFast": false,
    "cpus": [
     {
      "name": "AMD Ryzen 9 5950X",
@@ -2730,53 +3039,32 @@ const DB = {
  "presets": [
   {
    "budget": 100000,
-   "platform": "AM4",
-   "cpu": "AMD Ryzen 9 5900X",
-   "mb": "Gigabyte B550 Aorus Pro",
-   "ram": "2×32 ГБ DDR4-3200",
-   "sticks": 2,
-   "gpu": "Tesla P40 24 ГБ",
-   "count": 1,
-   "psu": "Aerocool VX-800 (800 Вт, бюджет)",
+   "platform": "LGA2011-3",
+   "cpu": "Intel Xeon E5-2680 v4",
+   "mb": "ASUS X99-A",
+   "ram": "4×32 ГБ DDR4-2666",
+   "sticks": 4,
+   "gpu": "Tesla P100 16 ГБ",
+   "count": 2,
+   "psu": "Chieftec Polaris 1250W (1250 Вт)",
    "case": "Корпус ATX с 3 слотами (ориентир)",
    "ssd": "Без накопителя (свой)",
    "cooler": "Без кулера (боксовый/свой)",
    "fan": "Arctic P14 PWM PST (140 мм)",
-   "price": 135995,
-   "vram": 24,
-   "ramGb": 64,
-   "decode": 14.2,
-   "target": "Qwen3.8 UD-Q4_K_XL",
-   "over": true
-  },
-  {
-   "budget": 200000,
-   "platform": "AM4",
-   "cpu": "AMD Ryzen 9 5900X",
-   "mb": "Gigabyte B550 Aorus Pro",
-   "ram": "2×32 ГБ DDR4-3200",
-   "sticks": 2,
-   "gpu": "Tesla P40 24 ГБ",
-   "count": 3,
-   "psu": "Серверный БП 1600 Вт + плата-развязка",
-   "case": "Корпус ATX с 3 слотами (ориентир)",
-   "ssd": "Без накопителя (свой)",
-   "cooler": "Без кулера (боксовый/свой)",
-   "fan": "Arctic P14 PWM PST (140 мм)",
-   "price": 196995,
-   "vram": 72,
-   "ramGb": 64,
-   "decode": 28.0,
+   "price": 97876,
+   "vram": 32,
+   "ramGb": 128,
+   "decode": 24.1,
    "target": "GLM-5.3-Flash Maya-L",
    "over": false
   },
   {
-   "budget": 300000,
-   "platform": "LGA4189",
-   "cpu": "Intel Xeon Silver 4310",
-   "mb": "Supermicro X12SPL-F",
-   "ram": "16 ГБ DDR4-3200 ECC RDIMM (модуль)",
-   "sticks": 8,
+   "budget": 200000,
+   "platform": "LGA2066",
+   "cpu": "Intel Core i7-9800X",
+   "mb": "Gigabyte X299 UD4",
+   "ram": "4×16 ГБ DDR4-3200",
+   "sticks": 4,
    "gpu": "Tesla P100 16 ГБ",
    "count": 4,
    "psu": "БП 2000 Вт (серверный, в корпусе YCC)",
@@ -2784,10 +3072,31 @@ const DB = {
    "ssd": "NVMe 2 ТБ Gen4 WD Black SN850X",
    "cooler": "Без кулера (боксовый/свой)",
    "fan": "Arctic P14 PWM PST (140 мм)",
-   "price": 283557,
+   "price": 196557,
    "vram": 64,
-   "ramGb": 128,
-   "decode": 36.9,
+   "ramGb": 64,
+   "decode": 36.4,
+   "target": "GLM-5.3-Flash Maya-L",
+   "over": false
+  },
+  {
+   "budget": 300000,
+   "platform": "LGA2011-3",
+   "cpu": "Intel Xeon E5-2680 v4",
+   "mb": "ASUS X99-A",
+   "ram": "4×16 ГБ DDR4-2666",
+   "sticks": 4,
+   "gpu": "Tesla V100 32 ГБ",
+   "count": 3,
+   "psu": "Серверный БП 1600 Вт + плата-развязка",
+   "case": "Корпус ATX с 3 слотами (ориентир)",
+   "ssd": "Без накопителя (свой)",
+   "cooler": "Без кулера (боксовый/свой)",
+   "fan": "Arctic P14 PWM PST (140 мм)",
+   "price": 287373,
+   "vram": 96,
+   "ramGb": 64,
+   "decode": 40.6,
    "target": "GLM-5.3-Flash Maya-L",
    "over": false
   },
@@ -2814,22 +3123,22 @@ const DB = {
   },
   {
    "budget": 500000,
-   "platform": "LGA4189",
-   "cpu": "Intel Xeon Silver 4310",
-   "mb": "Supermicro X12SPL-F",
-   "ram": "16 ГБ DDR4-3200 ECC RDIMM (модуль)",
-   "sticks": 8,
+   "platform": "LGA2066",
+   "cpu": "Intel Core i7-9800X",
+   "mb": "Gigabyte X299 UD4",
+   "ram": "4×16 ГБ DDR4-3200",
+   "sticks": 4,
    "gpu": "Tesla V100 32 ГБ",
-   "count": 3,
-   "psu": "Серверный БП 1600 Вт + плата-развязка",
-   "case": "Корпус ATX с 3 слотами (ориентир)",
-   "ssd": "NVMe 4 ТБ Gen5 Crucial T705",
+   "count": 4,
+   "psu": "БП 2000 Вт (серверный, в корпусе YCC)",
+   "case": "Открытый стенд",
+   "ssd": "NVMe 2 ТБ Gen4 WD Black SN850X",
    "cooler": "Без кулера (боксовый/свой)",
    "fan": "Arctic P14 PWM PST (140 мм)",
-   "price": 481367,
-   "vram": 96,
-   "ramGb": 128,
-   "decode": 40.8,
+   "price": 456553,
+   "vram": 128,
+   "ramGb": 64,
+   "decode": 48.4,
    "target": "GLM-5.3-Flash Maya-L",
    "over": false
   },
