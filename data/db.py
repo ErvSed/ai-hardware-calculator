@@ -52,7 +52,12 @@ _AVITO_PREV = _load_prices("avito_prices_prev.json")
 BASALT_CPU_FACTOR = {
     "SP3": 0.50,      # Zen2/Zen3: AVX2 без VNNI, 2,0-3,0 ГГц
     "AM4": 0.62,      # Zen3: AVX2 без VNNI, но 4,5-4,9 ГГц
-    "LGA3647": 0.38,  # Skylake-SP: AVX-512 без VBMI2, 2,1-2,5 ГГц
+    "LGA3647": 0.38,  # Skylake-SP: AVX-512 без VBMI2 и без VNNI, 2,1-2,5 ГГц
+    "LGA2066": 0.45,  # Skylake-X / Cascade Lake-X: AVX-512, у W-22xx есть VNNI, но нет VBMI2
+    "LGA2011-3": 0.40,  # Haswell/Broadwell-EP: только AVX2
+    "LGA1200": 1.0,   # Rocket Lake: AVX-512 VBMI2 — быстрый путь
+    "LGA4189": 1.0,   # Ice Lake-SP: AVX-512 VBMI2 — быстрый путь
+    "LGA1700": 1.0,   # Alder/Raptor Lake: AVX-VNNI — быстрый путь
 }
 
 
@@ -218,6 +223,9 @@ PLATFORM_PCIE = {
     "LGA3647": ("3.0", 48),
     "TR5": ("5.0", 80),
     "AM4": ("4.0", 24),
+    "LGA1200": ("4.0", 20),
+    "LGA2066": ("3.0", 48),
+    "LGA2011-3": ("3.0", 40),
 }
 
 
@@ -227,9 +235,10 @@ def platform_meta(name):
     if not p:
         return {}
     channels = max((c[2] for c in p["cpus"]), default=0)
-    ddr = p["mbs"][0][1] if p["mbs"] else "?"
+    ddr = "/".join(sorted({m[1] for m in p["mbs"]})) if p["mbs"] else "?"
     gen, lanes = PLATFORM_PCIE.get(name, ("?", 0))
-    return {"channels": channels, "ddr": ddr, "pcieGen": gen, "pcieLanes": lanes}
+    return {"channels": channels, "ddr": ddr, "pcieGen": gen, "pcieLanes": lanes,
+            "basaltFast": basalt_cpu_factor(name) >= 1.0}
 
 
 # имя, VRAM, полоса ГБ/с, TDP, длина мм, слотов, compute, цена магазин, цена Авито, статус, вендор
@@ -473,6 +482,56 @@ PLATFORMS = [
             ("6×32 ГБ DDR4-2666 ECC RDIMM", "DDR4", 6, 32, 150000, "Авито (ориентир)"),
             ("6×16 ГБ DDR4-2666 ECC RDIMM", "DDR4", 6, 16, 78000, "Авито (ориентир)"),
             ("12×32 ГБ DDR4-2666 ECC RDIMM", "DDR4", 12, 32, 300000, "Авито (ориентир), 2 сокета"),
+        ],
+    },
+    {
+        "name": "LGA1200",
+        "title": "LGA1200 — Intel Rocket Lake (11-е поколение): 2 канала DDR4, PCIe 4.0, AVX-512 с VBMI2 — быстрый путь Basalt",
+        "cpus": [
+            ("Intel Core i9-11900K", 8, 2, 50, 125, 22000, "Авито (ориентир)"),
+            ("Intel Core i7-11700", 8, 2, 50, 65, 14000, "Авито (ориентир)"),
+            ("Intel Core i5-11400", 6, 2, 50, 65, 9000, "Авито (ориентир)"),
+        ],
+        "mbs": [
+            ("ASUS TUF B560-PLUS", "DDR4", 4, 3, 12000, "Авито (ориентир)"),
+            ("MSI MAG B560 Tomahawk", "DDR4", 4, 3, 14000, "Авито (ориентир)"),
+        ],
+        "rams": [
+            ("2×32 ГБ DDR4-3200", "DDR4", 2, 32, 20000, "Авито (ориентир), комплект"),
+            ("2×16 ГБ DDR4-3200", "DDR4", 2, 16, 9000, "Авито (ориентир), комплект"),
+        ],
+    },
+    {
+        "name": "LGA2066",
+        "title": "LGA2066 — Core X / Xeon W (Skylake-X, Cascade Lake-X): 4 канала DDR4, 48 линий PCIe 3.0",
+        "cpus": [
+            ("Intel Core i9-10980XE", 18, 4, 94, 165, 55000, "Авито (ориентир)"),
+            ("Intel Xeon W-2255", 10, 4, 94, 165, 25000, "Авито (ориентир), Cascade Lake: AVX512-VNNI"),
+            ("Intel Core i7-9800X", 8, 4, 85, 165, 18000, "Авито (ориентир)"),
+        ],
+        "mbs": [
+            ("ASUS Prime X299-A", "DDR4", 8, 4, 20000, "Авито (ориентир)"),
+            ("Gigabyte X299 UD4", "DDR4", 8, 4, 15000, "Авито (ориентир)"),
+        ],
+        "rams": [
+            ("4×32 ГБ DDR4-3200", "DDR4", 4, 32, 40000, "Авито (ориентир), комплект"),
+            ("4×16 ГБ DDR4-3200", "DDR4", 4, 16, 20000, "Авито (ориентир), комплект"),
+        ],
+    },
+    {
+        "name": "LGA2011-3",
+        "title": "LGA2011-3 — Xeon E5 v3/v4: 4 канала DDR4, 40 линий PCIe 3.0, самый дешёвый 4-канальный",
+        "cpus": [
+            ("Intel Xeon E5-2680 v4", 14, 4, 76, 120, 6000, "Авито (ориентир)"),
+            ("Intel Xeon E5-2690 v3", 12, 4, 68, 135, 5000, "Авито (ориентир)"),
+        ],
+        "mbs": [
+            ("Huananzhi X99-F8D", "DDR4", 8, 3, 12000, "Авито (ориентир)"),
+            ("ASUS X99-A", "DDR4", 8, 4, 15000, "Авито (ориентир)"),
+        ],
+        "rams": [
+            ("4×32 ГБ DDR4-2666", "DDR4", 4, 32, 38000, "Авито (ориентир), комплект"),
+            ("4×16 ГБ DDR4-2666", "DDR4", 4, 16, 18000, "Авито (ориентир), комплект"),
         ],
     },
     {
