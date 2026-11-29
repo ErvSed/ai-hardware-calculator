@@ -3073,6 +3073,14 @@ const DB = {
   {
    "tokens": 262144,
    "label": "256K"
+  },
+  {
+   "tokens": 524288,
+   "label": "512K"
+  },
+  {
+   "tokens": 1048576,
+   "label": "1M"
   }
  ],
  "ctxDefault": 32768,
