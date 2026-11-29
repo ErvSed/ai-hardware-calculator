@@ -61,7 +61,7 @@
       var lim = s > 0.8 ? "всё в VRAM" : (s > 0.3 ? "VRAM + RAM-ярус" : "упирается в RAM/SSD");
       var needRam = Math.max(0, m.size - vram) + kv;
       var fits = needRam <= ramGB + 0.5;
-      if (!fits) lim = "не хватает RAM: нужно " + Math.round(needRam) + " ГБ, есть " + Math.round(ramGB);
+      if (!fits) lim = "не влезает: нужно " + Math.round(needRam) + " ГБ, есть " + Math.round(ramGB) + " — пойдёт с SSD-ярусом";
       if (!blk && m.engine === "Basalt" && (sel.platform.basaltK || 1) < 1) lim = "упирается в CPU (AVX2)";
       return {
         name: m.name, engine: m.engine, s: s, decode: dec, prefill: pp, blocked: blk,
@@ -79,7 +79,8 @@
       { name: "Мощности БП хватает", ok: sel.psu.w >= psuNeed, msg: "БП слабый" },
       { name: "Слотов GPU у корпуса хватает", ok: n <= sel.case.slots, msg: "мало слотов" },
       { name: "Планок RAM ≤ слотов платы", ok: sticks <= mb.ramSlots, msg: "планок " + sticks + " при " + mb.ramSlots + " слотах" },
-      { name: "Модель + KV помещаются в VRAM+RAM", ok: models.every(function (m) { return m.fits; }), msg: (models.filter(function (m) { return !m.fits; })[0] || {}).lim || "" },
+      { name: "Хотя бы одна модель влезает в память", ok: models.some(function (m) { return m.fits; }),
+        msg: "ни одна модель не помещается в VRAM+RAM" },
     ];
     if (sel.cooler) {
       var cs = sel.cooler.sockets || [];
