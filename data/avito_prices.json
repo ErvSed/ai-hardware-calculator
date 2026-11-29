@@ -623,54 +623,6 @@
   "url": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty-ASgBAgICAkTGB~pm7gmmZw?q=RTX+5070+Ti+16GB",
   "ts": "2026-11-27T10:48:49.619Z"
  },
- "RTX 5060 Ti 16 ГБ": {
-  "kind": "gpu",
-  "query": "RTX 5060 Ti 16GB",
-  "status": "ok",
-  "ads_total": 50,
-  "ads_used": 48,
-  "ads_clean": 48,
-  "min": 47000,
-  "p25": 78075,
-  "median": 83000,
-  "p75": 86498,
-  "max": 149999,
-  "estimate": 55000,
-  "samples": [
-   {
-    "price": 81900,
-    "title": "RTX Giga 5060Ti 16Gb Windforce MAX OC в наличии",
-    "date": "",
-    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/rtx_giga_5060ti_16gb_windforce_max_oc_v_nalichii_8547324273"
-   },
-   {
-    "price": 60990,
-    "title": "MSI RTX 5060 Ti Gaming Trio OC 16 гб",
-    "date": "",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/msi_rtx_5060_ti_gaming_trio_oc_16_gb_8512049888"
-   },
-   {
-    "price": 58990,
-    "title": "Asus Dual RTX 5060 Ti OC 16 гб",
-    "date": "",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/asus_dual_rtx_5060_ti_oc_16_gb_8448734784"
-   },
-   {
-    "price": 94990,
-    "title": "Видеокарта RTX 5060Ti 16Gb White Palit OC",
-    "date": "",
-    "url": "https://www.avito.ru/krasnodar/tovary_dlya_kompyutera/videokarta_rtx_5060ti_16gb_white_palit_oc_7770596949"
-   },
-   {
-    "price": 85000,
-    "title": "Видеокарта Asus Prime GeForce RTX 5060Ti 16GB Б/у",
-    "date": "3 дня назад",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/videokarta_asus_prime_geforce_rtx_5060ti_16gb_bu_8641050493"
-   }
-  ],
-  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty-ASgBAgICAkTGB~pm7gmmZw?q=RTX+5060+Ti+16GB",
-  "ts": "2026-11-27T10:48:58.418Z"
- },
  "RTX 5080 16 ГБ": {
   "kind": "gpu",
   "query": "RTX 5080 16GB",
@@ -4486,198 +4438,6 @@
   "url": "https://www.avito.ru/all?q=LPDDR5X-8533+192GB+%28%D0%B2+%D1%81%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B5%29",
   "ts": "2026-11-27T11:02:51.712Z"
  },
- "Intel Xeon Gold 6338": {
-  "kind": "cpu",
-  "query": "Intel Xeon Gold 6338",
-  "status": "ok",
-  "ads_total": 50,
-  "ads_used": 40,
-  "ads_clean": 24,
-  "min": 80000,
-  "p25": 111000,
-  "median": 116000,
-  "p75": 122648,
-  "max": 265000,
-  "estimate": 70000,
-  "samples": [
-   {
-    "price": 89000,
-    "title": "Процессор Intel Xeon Gold 6338N",
-    "date": "",
-    "url": "https://www.avito.ru/saratov/tovary_dlya_kompyutera/protsessor_intel_xeon_gold_6338n_8405828863"
-   },
-   {
-    "price": 89000,
-    "title": "Серверный процессор Intel Xeon Gold 6338N",
-    "date": "",
-    "url": "https://www.avito.ru/saratov/tovary_dlya_kompyutera/servernyy_protsessor_intel_xeon_gold_6338n_8413864623"
-   },
-   {
-    "price": 80000,
-    "title": "Процессор Intel Xeon gold 6338",
-    "date": "",
-    "url": "https://www.avito.ru/podolsk/tovary_dlya_kompyutera/protsessor_intel_xeon_gold_6338_8120041016"
-   },
-   {
-    "price": 111000,
-    "title": "Процессор Intel Xeon Gold 6338N",
-    "date": "",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/protsessor_intel_xeon_gold_6338n_7651672297"
-   },
-   {
-    "price": 120000,
-    "title": "Процессор Intel Xeon Gold 6338",
-    "date": "",
-    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/protsessor_intel_xeon_gold_6338_7843391645"
-   }
-  ],
-  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Intel+Xeon+Gold+6338",
-  "ts": "2026-11-27T11:03:00.463Z"
- },
- "Intel Xeon Silver 4314": {
-  "kind": "cpu",
-  "query": "Intel Xeon Silver 4314",
-  "status": "ok",
-  "ads_total": 50,
-  "ads_used": 35,
-  "ads_clean": 19,
-  "min": 340000,
-  "p25": 932500,
-  "median": 1451495,
-  "p75": 1451495,
-  "max": 1604370,
-  "estimate": 35000,
-  "samples": [
-   {
-    "price": 80936,
-    "title": "Intel Xeon Silver 4314 OEM CD8068904655303S rkxl Процессор CD8068904655303 S rkxl 99ahhz",
-    "date": "",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/intel_xeon_silver_4314_oem_cd8068904655303s_rkxl_protsessor_cd8068904655303_s_rkxl_99ahhz_4635530866"
-   },
-   {
-    "price": 63000,
-    "title": "Процессор Intel Xeon Silver 4314",
-    "date": "",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/protsessor_intel_xeon_silver_4314_8477270808"
-   },
-   {
-    "price": 69300,
-    "title": "Процессор Intel Xeon Silver 4314 2.4ггц cd8068904655303s",
-    "date": "",
-    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/protsessor_intel_xeon_silver_4314_2.4ggts_cd8068904655303s_3748957574"
-   },
-   {
-    "price": 67500,
-    "title": "Intel Xeon Silver 4314",
-    "date": "",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/intel_xeon_silver_4314_7740841483"
-   },
-   {
-    "price": 71200,
-    "title": "Intel Xeon Silver 4314",
-    "date": "",
-    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/intel_xeon_silver_4314_7890419391"
-   }
-  ],
-  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Intel+Xeon+Silver+4314",
-  "ts": "2026-11-27T11:03:09.221Z"
- },
- "Supermicro X12SPI-TF": {
-  "kind": "mb",
-  "query": "Supermicro X12SPI-TF",
-  "status": "ok",
-  "ads_total": 50,
-  "ads_used": 48,
-  "ads_clean": 33,
-  "min": 35000,
-  "p25": 54168,
-  "median": 85930,
-  "p75": 101874,
-  "max": 144237,
-  "estimate": 80000,
-  "samples": [
-   {
-    "price": 134300,
-    "title": "Материнская плата Supermicro X12SPI-TF",
-    "date": "",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/materinskaya_plata_supermicro_x12spi-tf_7228569021"
-   },
-   {
-    "price": 3000,
-    "title": "SuperMicro FAN-0141L4",
-    "date": "",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/supermicro_fan-0141l4_8108481163"
-   },
-   {
-    "price": 4350,
-    "title": "Радиатор Supermicro SNK-P2048P LGA2011 160W",
-    "date": "",
-    "url": "https://www.avito.ru/himki/tovary_dlya_kompyutera/radiator_supermicro_snk-p2048p_lga2011_160w_8055362369"
-   },
-   {
-    "price": 4250,
-    "title": "Радиатор Supermicro SNK-P0057PS LGA2011",
-    "date": "",
-    "url": "https://www.avito.ru/himki/tovary_dlya_kompyutera/radiator_supermicro_snk-p0057ps_lga2011_7639064385"
-   },
-   {
-    "price": 5200,
-    "title": "Радиатор Supermicro SNK-P0068PSC",
-    "date": "",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/radiator_supermicro_snk-p0068psc_3325446108"
-   }
-  ],
-  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Supermicro+X12SPI-TF",
-  "ts": "2026-11-27T11:03:17.980Z"
- },
- "Supermicro X12SPL-F": {
-  "kind": "mb",
-  "query": "Supermicro X12SPL-F",
-  "status": "ok",
-  "ads_total": 50,
-  "ads_used": 49,
-  "ads_clean": 37,
-  "min": 39100,
-  "p25": 69632,
-  "median": 89526,
-  "p75": 107613,
-  "max": 220800,
-  "estimate": 60000,
-  "samples": [
-   {
-    "price": 63000,
-    "title": "Supermicro MBD-X12SPL-F",
-    "date": "",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/supermicro_mbd-x12spl-f_8378227592"
-   },
-   {
-    "price": 85000,
-    "title": "Материнская плата Supermicro X12SPL-F ATX, LGA4189, iC621A, 8xDDR4, 10xsata, 2x1GbE, ipmi, VGA (OEM)",
-    "date": "",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/materinskaya_plata_supermicro_x12spl-f_atx_lga4189_ic621a_8xddr4_10xsata_2x1gbe_ipmi_vga_oem_7444033769"
-   },
-   {
-    "price": 75000,
-    "title": "Материнская плата Supermicro X12SPL-F С НДС 22%",
-    "date": "",
-    "url": "https://www.avito.ru/polazna/tovary_dlya_kompyutera/materinskaya_plata_supermicro_x12spl-f_s_nds_22_8472835278"
-   },
-   {
-    "price": 87000,
-    "title": "Серверная материнская плата",
-    "date": "",
-    "url": "https://www.avito.ru/syktyvkar/tovary_dlya_kompyutera/servernaya_materinskaya_plata_8574879287"
-   },
-   {
-    "price": 63664,
-    "title": "Материнская плата Supermicro X12SPZ-LN4F",
-    "date": "",
-    "url": "https://www.avito.ru/klin/tovary_dlya_kompyutera/materinskaya_plata_supermicro_x12spz-ln4f_7911109253"
-   }
-  ],
-  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Supermicro+X12SPL-F",
-  "ts": "2026-11-27T11:03:28.111Z"
- },
  "Intel Xeon Gold 6252": {
   "kind": "cpu",
   "query": "Intel Xeon Gold 6252",
@@ -5709,54 +5469,6 @@
   "url": "https://www.avito.ru/all?q=%D0%91%D0%9F+1200+%D0%92%D1%82+%28SuperFlower%29",
   "ts": "2026-11-27T11:07:12.449Z"
  },
- "БП 1000 Вт (Corsair RM1000x)": {
-  "kind": "psu",
-  "query": "БП 1000 Вт (Corsair RM1000x)",
-  "status": "ok",
-  "ads_total": 50,
-  "ads_used": 35,
-  "ads_clean": 34,
-  "min": 4600,
-  "p25": 7493,
-  "median": 9000,
-  "p75": 10781,
-  "max": 21208,
-  "estimate": 18000,
-  "samples": [
-   {
-    "price": 9000,
-    "title": "Блок питания Corsair RM1000x",
-    "date": "Вчера",
-    "url": "https://www.avito.ru/samara/tovary_dlya_kompyutera/blok_pitaniya_corsair_rm1000x_8424118487"
-   },
-   {
-    "price": 10500,
-    "title": "Блок питания Corsair RM1000x",
-    "date": "",
-    "url": "https://www.avito.ru/tolyatti/tovary_dlya_kompyutera/blok_pitaniya_corsair_rm1000x_8547616796"
-   },
-   {
-    "price": 6000,
-    "title": "Блок питания corsair rm1000x",
-    "date": "",
-    "url": "https://www.avito.ru/kemerovo/tovary_dlya_kompyutera/blok_pitaniya_corsair_rm1000x_8058701267"
-   },
-   {
-    "price": 21208,
-    "title": "1000W Corsair RM1000x (CP-9020271-EU)",
-    "date": "",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/1000w_corsair_rm1000x_cp-9020271-eu_8408379735"
-   },
-   {
-    "price": 6350,
-    "title": "Corsair rm1000x",
-    "date": "",
-    "url": "https://www.avito.ru/kazan/tovary_dlya_kompyutera/corsair_rm1000x_8302163171"
-   }
-  ],
-  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=%D0%91%D0%9F+1000+%D0%92%D1%82+%28Corsair+RM1000x%29",
-  "ts": "2026-11-27T11:07:21.255Z"
- },
  "БП 850 Вт (be quiet! Straight Power)": {
   "kind": "psu",
   "query": "БП 850 Вт (be quiet! Straight Power)",
@@ -5991,102 +5703,6 @@
   "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Chieftec+Polaris+1250W+%281250+%D0%92%D1%82%29",
   "ts": "2026-11-27T11:08:05.168Z"
  },
- "MSI MPG A1000G (1000 Вт)": {
-  "kind": "psu",
-  "query": "MSI MPG A1000G (1000 Вт)",
-  "status": "ok",
-  "ads_total": 50,
-  "ads_used": 26,
-  "ads_clean": 24,
-  "min": 5500,
-  "p25": 7875,
-  "median": 10020,
-  "p75": 12065,
-  "max": 13582,
-  "estimate": 16000,
-  "samples": [
-   {
-    "price": 8999,
-    "title": "MSI MPG a1000g pcie5 1000w",
-    "date": "",
-    "url": "https://www.avito.ru/tyumen/tovary_dlya_kompyutera/msi_mpg_a1000g_pcie5_1000w_7999677355"
-   },
-   {
-    "price": 5500,
-    "title": "Блок питания модульный ATX MSI MPG pcie5 A1000G",
-    "date": "",
-    "url": "https://www.avito.ru/chelyabinsk/tovary_dlya_kompyutera/blok_pitaniya_modulnyy_atx_msi_mpg_pcie5_a1000g_7856978557"
-   },
-   {
-    "price": 10500,
-    "title": "Блок питания MSI MPG A1000G pcie 5.0",
-    "date": "7 дней назад",
-    "url": "https://www.avito.ru/tomsk/tovary_dlya_kompyutera/blok_pitaniya_msi_mpg_a1000g_pcie_5.0_8487063194"
-   },
-   {
-    "price": 7500,
-    "title": "Блок питания MSI MPG A1000G 1000 Вт ATX 3.0",
-    "date": "",
-    "url": "https://www.avito.ru/ekaterinburg/tovary_dlya_kompyutera/blok_pitaniya_msi_mpg_a1000g_1000_vt_atx_3.0_8264098587"
-   },
-   {
-    "price": 10050,
-    "title": "Блок питания msi mpg A1000G pcie5",
-    "date": "",
-    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/blok_pitaniya_msi_mpg_a1000g_pcie5_8484814360"
-   }
-  ],
-  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=MSI+MPG+A1000G+%281000+%D0%92%D1%82%29",
-  "ts": "2026-11-27T11:08:13.923Z"
- },
- "Cougar GEX X2 1000 (1000 Вт)": {
-  "kind": "psu",
-  "query": "Cougar GEX X2 1000 (1000 Вт)",
-  "status": "ok",
-  "ads_total": 50,
-  "ads_used": 6,
-  "ads_clean": 6,
-  "min": 3400,
-  "p25": 4625,
-  "median": 5500,
-  "p75": 6600,
-  "max": 7000,
-  "estimate": 14000,
-  "samples": [
-   {
-    "price": 4500,
-    "title": "Блок питания Cougar Gex X2 1000W Gold",
-    "date": "",
-    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/blok_pitaniya_cougar_gex_x2_1000w_gold_8159849415"
-   },
-   {
-    "price": 6000,
-    "title": "Блок питания Cougar GEX X2 1000 1000W черный",
-    "date": "",
-    "url": "https://www.avito.ru/tolyatti/tovary_dlya_kompyutera/blok_pitaniya_cougar_gex_x2_1000_1000w_chernyy_8563562528"
-   },
-   {
-    "price": 5000,
-    "title": "Cougar GEX X2 1000 12vhpwr",
-    "date": "Вчера",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/cougar_gex_x2_1000_12vhpwr_8581625589"
-   },
-   {
-    "price": 6800,
-    "title": "Блок питания 1000W Gold",
-    "date": "",
-    "url": "https://www.avito.ru/kaliningrad/tovary_dlya_kompyutera/blok_pitaniya_1000w_gold_8479967438"
-   },
-   {
-    "price": 7000,
-    "title": "Блок питания 1000w",
-    "date": "",
-    "url": "https://www.avito.ru/petrozavodsk/tovary_dlya_kompyutera/blok_pitaniya_1000w_7806613789"
-   }
-  ],
-  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Cougar+GEX+X2+1000+%281000+%D0%92%D1%82%29",
-  "ts": "2026-11-27T11:08:22.575Z"
- },
  "Серверный БП 1600 Вт + плата-развязка": {
   "kind": "psu",
   "query": "Серверный БП 1600 Вт + плата-развязка",
@@ -6301,102 +5917,6 @@
   "url": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie-ASgBAgICAUTGB~pm?q=%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8B%D0%B9+%D1%81%D1%82%D0%B5%D0%BD%D0%B4",
   "ts": "2026-11-27T11:09:15.601Z"
  },
- "Fractal Define 7 XL": {
-  "kind": "case",
-  "query": "Fractal Define 7 XL",
-  "status": "ok",
-  "ads_total": 50,
-  "ads_used": 50,
-  "ads_clean": 38,
-  "min": 3900,
-  "p25": 5000,
-  "median": 8000,
-  "p75": 15008,
-  "max": 21000,
-  "estimate": 33000,
-  "samples": [
-   {
-    "price": 3000,
-    "title": "Комплект для корпуса Fractal Design Define 7 XL",
-    "date": "",
-    "url": "https://www.avito.ru/krasnodar/tovary_dlya_kompyutera/komplekt_dlya_korpusa_fractal_design_define_7_xl_8035207190"
-   },
-   {
-    "price": 45000,
-    "title": "Корпус пк Fractal Design Define 7 XL",
-    "date": "",
-    "url": "https://www.avito.ru/aprelevka/tovary_dlya_kompyutera/korpus_pk_fractal_design_define_7_xl_8333945025"
-   },
-   {
-    "price": 75000,
-    "title": "Корпус Fractal Design Define 7 XL Dark TG",
-    "date": "",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/korpus_fractal_design_define_7_xl_dark_tg_7884646948"
-   },
-   {
-    "price": 39390,
-    "title": "Ассортимент корпусов Fractal Design",
-    "date": "",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/assortiment_korpusov_fractal_design_7445913791"
-   },
-   {
-    "price": 4099,
-    "title": "Лотки для жестких дисков HDD Tray kit Type-B Black",
-    "date": "",
-    "url": "https://www.avito.ru/moskovskaya_oblast_krasnogorsk/tovary_dlya_kompyutera/lotki_dlya_zhestkih_diskov_hdd_tray_kit_type-b_black_4749581886"
-   }
-  ],
-  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Fractal+Define+7+XL",
-  "ts": "2026-11-27T11:09:24.331Z"
- },
- "Lian Li PC-O11 Dynamic": {
-  "kind": "case",
-  "query": "Lian Li PC-O11 Dynamic",
-  "status": "ok",
-  "ads_total": 50,
-  "ads_used": 49,
-  "ads_clean": 48,
-  "min": 3900,
-  "p25": 6868,
-  "median": 8500,
-  "p75": 10000,
-  "max": 20000,
-  "estimate": 18000,
-  "samples": [
-   {
-    "price": 8000,
-    "title": "Корпус lian li o11 dynamic evo",
-    "date": "3 дня назад",
-    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/korpus_lian_li_o11_dynamic_evo_8428150995"
-   },
-   {
-    "price": 7000,
-    "title": "Корпус Lian Li o11 Dynamic",
-    "date": "7 дней назад",
-    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/korpus_lian_li_o11_dynamic_8471830335"
-   },
-   {
-    "price": 6970,
-    "title": "Корпус Lian Li O11 Dynamic EVO - White",
-    "date": "",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/korpus_lian_li_o11_dynamic_evo_-_white_8609645225"
-   },
-   {
-    "price": 7990,
-    "title": "Корпус lian LI O11 Dynamic Mini V2 White",
-    "date": "",
-    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/korpus_lian_li_o11_dynamic_mini_v2_white_8502968194"
-   },
-   {
-    "price": 8000,
-    "title": "Lian li pc o11 dynamic",
-    "date": "3 дня назад",
-    "url": "https://www.avito.ru/kirovskaya_oblast_kirov/tovary_dlya_kompyutera/lian_li_pc_o11_dynamic_8534518085"
-   }
-  ],
-  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Lian+Li+PC-O11+Dynamic",
-  "ts": "2026-11-27T11:09:33.306Z"
- },
  "Корпус ATX с 3 слотами (ориентир)": {
   "kind": "case",
   "query": "Корпус ATX с 3 слотами (ориентир)",
@@ -6492,54 +6012,6 @@
   ],
   "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=%D0%9A%D0%BE%D1%80%D0%BF%D1%83%D1%81+%D0%BC%D0%B8%D0%BD%D0%B8-%D0%9F%D0%9A+%28%D0%B2+%D1%81%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B5%29",
   "ts": "2026-11-27T11:09:50.757Z"
- },
- "Noctua NH-U14S TR4-SP3": {
-  "kind": "cooler",
-  "query": "Noctua NH-U14S TR4-SP3",
-  "status": "ok",
-  "ads_total": 50,
-  "ads_used": 50,
-  "ads_clean": 34,
-  "min": 2941,
-  "p25": 3843,
-  "median": 8783,
-  "p75": 10948,
-  "max": 15000,
-  "estimate": 14500,
-  "samples": [
-   {
-    "price": 5900,
-    "title": "Комплект(3 шт.) высококачественных lian LI P28",
-    "date": "",
-    "url": "https://www.avito.ru/novosibirsk/tovary_dlya_kompyutera/komplekt3_sht._vysokokachestvennyh_lian_li_p28_2748112383"
-   },
-   {
-    "price": 51030,
-    "title": "Asus ROG Zenith, Threadripper 1950X, Ryzen 4650G",
-    "date": "",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/asus_rog_zenith_threadripper_1950x_ryzen_4650g_8423094966"
-   },
-   {
-    "price": 24990,
-    "title": "Noctua NH-U14S/NH-D9 TR5-SP6 4U (2023)",
-    "date": "",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/noctua_nh-u14snh-d9_tr5-sp6_4u_2023_3501913738"
-   },
-   {
-    "price": 129900,
-    "title": "Сборка для ии H12SSL-i epyc 7542 озу 256gb",
-    "date": "",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/sborka_dlya_ii_h12ssl-i_epyc_7542_ozu_256gb_8400348249"
-   },
-   {
-    "price": 800000,
-    "title": "Серверная стойка с 4х GPU",
-    "date": "",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/servernaya_stoyka_s_4h_gpu_8419594877"
-   }
-  ],
-  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Noctua+NH-U14S+TR4-SP3",
-  "ts": "2026-11-27T11:09:59.546Z"
  },
  "Arctic Freezer 4U-SP5": {
   "kind": "cooler",
@@ -6732,54 +6204,6 @@
   ],
   "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Noctua+NH-D9+TR5-SP6+4U",
   "ts": "2026-11-27T11:10:36.013Z"
- },
- "Dynatron A54 (SP6, 4U)": {
-  "kind": "cooler",
-  "query": "Dynatron A54 (SP6, 4U)",
-  "status": "ok",
-  "ads_total": 50,
-  "ads_used": 48,
-  "ads_clean": 38,
-  "min": 1650,
-  "p25": 2034,
-  "median": 3215,
-  "p75": 6085,
-  "max": 9800,
-  "estimate": 12000,
-  "samples": [
-   {
-    "price": 2200,
-    "title": "Opeth, USA 2011, Finland 2006",
-    "date": "",
-    "url": "https://www.avito.ru/sankt-peterburg/audio_i_video/opeth_usa_2011_finland_2006_3507675358"
-   },
-   {
-    "price": 22000,
-    "title": "Запасные части налобного осветителя Dr.Kim (Корея)",
-    "date": "",
-    "url": "https://www.avito.ru/sankt-peterburg/audio_i_video/zapasnye_chasti_nalobnogo_osvetitelya_dr.kim_koreya_7921966133"
-   },
-   {
-    "price": 4900,
-    "title": "Райзер HP DL120 Gen9 777365-001",
-    "date": "",
-    "url": "https://www.avito.ru/kirovskaya_oblast_kirov/tovary_dlya_kompyutera/rayzer_hp_dl120_gen9_777365-001_8120714238"
-   },
-   {
-    "price": 12999,
-    "title": "Гибридный конденсатор P02377-B21, HP SMART Storage",
-    "date": "",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/gibridnyy_kondensator_p02377-b21_hp_smart_storage_2957413489"
-   },
-   {
-    "price": 2000,
-    "title": "GPU Supermicro CBL-pwex-0962Y-30 (30см)",
-    "date": "7 дней назад",
-    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/gpu_supermicro_cbl-pwex-0962y-30_30sm_8535377669"
-   }
-  ],
-  "url": "https://www.avito.ru/all/bytovaya_elektronika?q=Dynatron+A54+%28SP6%2C+4U%29",
-  "ts": "2026-11-27T11:10:44.893Z"
  },
  "Noctua NH-U14S DX-4677": {
   "kind": "cooler",
@@ -7229,54 +6653,6 @@
   "url": "https://www.avito.ru/all?q=%D0%91%D0%B5%D0%B7+%D0%BD%D0%B0%D0%BA%D0%BE%D0%BF%D0%B8%D1%82%D0%B5%D0%BB%D1%8F+%28%D1%81%D0%B2%D0%BE%D0%B9%29",
   "ts": "2026-11-27T11:12:32.389Z"
  },
- "NVMe 2 ТБ Gen4 WD Black SN850X": {
-  "kind": "ssd",
-  "query": "NVMe 2 ТБ Gen4 WD Black SN850X",
-  "status": "ok",
-  "ads_total": 50,
-  "ads_used": 7,
-  "ads_clean": 7,
-  "min": 18000,
-  "p25": 22997,
-  "median": 28200,
-  "p75": 31970,
-  "max": 59790,
-  "estimate": 43500,
-  "samples": [
-   {
-    "price": 31390,
-    "title": "Framework WD Black SN850X NVMe SSD M.2 2280 2TB",
-    "date": "",
-    "url": "https://www.avito.ru/dolgoprudnyy/tovary_dlya_kompyutera/framework_wd_black_sn850x_nvme_ssd_m.2_2280_2tb_8343439544"
-   },
-   {
-    "price": 59790,
-    "title": "Framework WD Black SN850X NVMe SSD M.2 2280 4TB",
-    "date": "",
-    "url": "https://www.avito.ru/dolgoprudnyy/tovary_dlya_kompyutera/framework_wd_black_sn850x_nvme_ssd_m.2_2280_4tb_8167976320"
-   },
-   {
-    "price": 26999,
-    "title": "Ssd wd black sn850x 2tb PCIe gen4 M.2 2280",
-    "date": "",
-    "url": "https://www.avito.ru/ekaterinburg/tovary_dlya_kompyutera/ssd_wd_black_sn850x_2tb_pcie_gen4_m.2_2280_8344144792"
-   },
-   {
-    "price": 18994,
-    "title": "SSD WD Black SN850X 1TB M.2 NVMe с радиатором PS5",
-    "date": "3 дня назад",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/ssd_wd_black_sn850x_1tb_m.2_nvme_s_radiatorom_ps5_8509409483"
-   },
-   {
-    "price": 18000,
-    "title": "Ssd m2 1tb wd black sn 850",
-    "date": "7 дней назад",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/ssd_m2_1tb_wd_black_sn_850_8504690661"
-   }
-  ],
-  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=NVMe+2+%D0%A2%D0%91+Gen4+WD+Black+SN850X",
-  "ts": "2026-11-27T11:12:41.128Z"
- },
  "NVMe 4 ТБ Gen5 Crucial T705": {
   "kind": "ssd",
   "query": "NVMe 4 ТБ Gen5 Crucial T705",
@@ -7456,5 +6832,1095 @@
   ],
   "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=NVMe+8+%D0%A2%D0%91+Gen4+WD+Black+SN850X",
   "ts": "2026-11-27T11:13:16.185Z"
+ },
+ "RTX 5060 Ti 16 ГБ": {
+  "kind": "gpu",
+  "query": "RTX 5060 Ti 16GB",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 48,
+  "ads_clean": 48,
+  "min": 59900,
+  "p25": 80000,
+  "median": 85000,
+  "p75": 92118,
+  "max": 110000,
+  "estimate": 55000,
+  "samples": [
+   {
+    "price": 91990,
+    "title": "Видеокарта RTX 5060Ti 16gb Palit (новая)",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/videokarta_rtx_5060ti_16gb_palit_novaya_7502506433"
+   },
+   {
+    "price": 89990,
+    "title": "Видеокарта rtx 5060 ti 16gb inno3d twinx2",
+    "date": "Вчера",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/videokarta_rtx_5060_ti_16gb_inno3d_twinx2_8581191205"
+   },
+   {
+    "price": 75000,
+    "title": "Видеокарта GeForce rtx 5060 ti 16гб infinity",
+    "date": "",
+    "url": "https://www.avito.ru/lobnya/tovary_dlya_kompyutera/videokarta_geforce_rtx_5060_ti_16gb_infinity_8316589346"
+   },
+   {
+    "price": 85000,
+    "title": "Видеокарта Asus Prime GeForce RTX 5060Ti 16GB Б/у",
+    "date": "7 дней назад",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/videokarta_asus_prime_geforce_rtx_5060ti_16gb_bu_8641050493"
+   },
+   {
+    "price": 99990,
+    "title": "Видеокарта asus GeForce RTX 5060 Ti dual OC 16Gb",
+    "date": "",
+    "url": "https://www.avito.ru/kirovskaya_oblast_kirov/tovary_dlya_kompyutera/videokarta_asus_geforce_rtx_5060_ti_dual_oc_16gb_8340552547"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty-ASgBAgICAkTGB~pm7gmmZw?q=RTX+5060+Ti+16GB",
+  "ts": "2026-11-29T18:29:07.409Z"
+ },
+ "Intel Xeon Gold 6338": {
+  "kind": "cpu",
+  "query": "Intel Xeon Gold 6338",
+  "status": "ok",
+  "ads_total": 39,
+  "ads_used": 29,
+  "ads_clean": 17,
+  "min": 402000,
+  "p25": 812767,
+  "median": 812767,
+  "p75": 812767,
+  "max": 1874000,
+  "estimate": 70000,
+  "samples": [
+   {
+    "price": 80000,
+    "title": "Процессор Intel Xeon gold 6338",
+    "date": "",
+    "url": "https://www.avito.ru/podolsk/tovary_dlya_kompyutera/protsessor_intel_xeon_gold_6338_8120041016"
+   },
+   {
+    "price": 89000,
+    "title": "Процессор Intel Xeon Gold 6338N",
+    "date": "",
+    "url": "https://www.avito.ru/saratov/tovary_dlya_kompyutera/protsessor_intel_xeon_gold_6338n_8405828863"
+   },
+   {
+    "price": 760000,
+    "title": "Сервер HPE DL360 GEN10 plus 2xGold6338/384gb",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/server_hpe_dl360_gen10_plus_2xgold6338384gb_8175611248"
+   },
+   {
+    "price": 122200,
+    "title": "Intel Xeon Gold 6338",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/intel_xeon_gold_6338_7890313707"
+   },
+   {
+    "price": 812767,
+    "title": "Сервер IRU Rock g2212p 2Xeon Gold 6338N 2U 2159977",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/server_iru_rock_g2212p_2xeon_gold_6338n_2u_2159977_8348630711"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Intel+Xeon+Gold+6338",
+  "ts": "2026-11-29T18:29:21.977Z"
+ },
+ "Intel Xeon Silver 4314": {
+  "kind": "cpu",
+  "query": "Intel Xeon Silver 4314",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 24,
+  "ads_clean": 14,
+  "min": 340000,
+  "p25": 842874,
+  "median": 1451495,
+  "p75": 1451495,
+  "max": 1451495,
+  "estimate": 35000,
+  "samples": [
+   {
+    "price": 70000,
+    "title": "CPU Xeon 4314 Silver (16 Core, 2.4/3.4 GHz) 135W",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/cpu_xeon_4314_silver_16_core_2.43.4_ghz_135w_8244582367"
+   },
+   {
+    "price": 63000,
+    "title": "Процессор Intel Xeon Silver 4314",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/protsessor_intel_xeon_silver_4314_8477270808"
+   },
+   {
+    "price": 18500,
+    "title": "Процессор intel xeon silver 4314",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/protsessor_intel_xeon_silver_4314_8437767183"
+   },
+   {
+    "price": 67500,
+    "title": "Intel Xeon Silver 4314",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/intel_xeon_silver_4314_7740841483"
+   },
+   {
+    "price": 71200,
+    "title": "Intel Xeon Silver 4314",
+    "date": "",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/intel_xeon_silver_4314_7890419391"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Intel+Xeon+Silver+4314",
+  "ts": "2026-11-29T18:29:31.843Z"
+ },
+ "Intel Xeon Silver 4310": {
+  "kind": "cpu",
+  "query": "Intel Xeon Silver 4310",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 29,
+  "ads_clean": 16,
+  "min": 32761,
+  "p25": 48185,
+  "median": 51700,
+  "p75": 65400,
+  "max": 77100,
+  "estimate": 18000,
+  "samples": [
+   {
+    "price": 34200,
+    "title": "Процессор Intel Xeon Silver 4310",
+    "date": "",
+    "url": "https://www.avito.ru/ekaterinburg/tovary_dlya_kompyutera/protsessor_intel_xeon_silver_4310_8446001433"
+   },
+   {
+    "price": 32850,
+    "title": "Процессор Intel Xeon Silver 4310 2.1ггц",
+    "date": "",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/protsessor_intel_xeon_silver_4310_2.1ggts_8515311727"
+   },
+   {
+    "price": 60400,
+    "title": "Intel Xeon Silver 4310T / LGA 4189 (srkxp) pull",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/intel_xeon_silver_4310t_lga_4189_srkxp_pull_8349545824"
+   },
+   {
+    "price": 32761,
+    "title": "Серверный процессор Intel Xeon Silver 4310",
+    "date": "",
+    "url": "https://www.avito.ru/kostroma/tovary_dlya_kompyutera/servernyy_protsessor_intel_xeon_silver_4310_8522917402"
+   },
+   {
+    "price": 52000,
+    "title": "Процессор Intel Xeon Silver 4310 (2.1GHz/18M) (srkxn) LGA3647",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/protsessor_intel_xeon_silver_4310_2.1ghz18m_srkxn_lga3647_4148833590"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Intel+Xeon+Silver+4310",
+  "ts": "2026-11-29T18:29:38.549Z"
+ },
+ "Intel Xeon Silver 4316": {
+  "kind": "cpu",
+  "query": "Intel Xeon Silver 4316",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 7,
+  "ads_clean": 6,
+  "min": 76500,
+  "p25": 77500,
+  "median": 80500,
+  "p75": 83875,
+  "max": 85930,
+  "estimate": 28000,
+  "samples": [
+   {
+    "price": 85000,
+    "title": "CPU intel xeon silver 4316 OEM",
+    "date": "",
+    "url": "https://www.avito.ru/perm/tovary_dlya_kompyutera/cpu_intel_xeon_silver_4316_oem_8499220032"
+   },
+   {
+    "price": 1300,
+    "title": "Процессор Xeon gold 5218, silver 4316, E7-8867v7",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/protsessor_xeon_gold_5218_silver_4316_e7-8867v7_8374854435"
+   },
+   {
+    "price": 85930,
+    "title": "Процессор Intel Xeon Silver 4316 2.3ггц cd8068904656601s",
+    "date": "",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/protsessor_intel_xeon_silver_4316_2.3ggts_cd8068904656601s_3717447996"
+   },
+   {
+    "price": 76500,
+    "title": "Intel Xeon Silver 4316",
+    "date": "",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/intel_xeon_silver_4316_7740237381"
+   },
+   {
+    "price": 80500,
+    "title": "Intel Xeon Silver 4316",
+    "date": "",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/intel_xeon_silver_4316_7890358173"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Intel+Xeon+Silver+4316",
+  "ts": "2026-11-29T18:29:46.886Z"
+ },
+ "Intel Xeon Gold 5320": {
+  "kind": "cpu",
+  "query": "Intel Xeon Gold 5320",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 24,
+  "ads_clean": 12,
+  "min": 74700,
+  "p25": 90000,
+  "median": 111150,
+  "p75": 123650,
+  "max": 158600,
+  "estimate": 55000,
+  "samples": [
+   {
+    "price": 90000,
+    "title": "Xeon Gold 5320T 20 core 2.3-2.9-3.5GHz 30MB 150W",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/xeon_gold_5320t_20_core_2.3-2.9-3.5ghz_30mb_150w_8471173428"
+   },
+   {
+    "price": 114300,
+    "title": "Процессор Xeon Gold 5320",
+    "date": "",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/protsessor_xeon_gold_5320_8123528962"
+   },
+   {
+    "price": 90000,
+    "title": "Процессор intel Xeon gold 5320",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/protsessor_intel_xeon_gold_5320_8233539570"
+   },
+   {
+    "price": 89990,
+    "title": "Процессор Intel Xeon Gold 5320",
+    "date": "",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/protsessor_intel_xeon_gold_5320_7781321678"
+   },
+   {
+    "price": 74700,
+    "title": "Процессоры Intel Xeon Gold 5320(в наличии 8 штук)",
+    "date": "",
+    "url": "https://www.avito.ru/izhevsk/tovary_dlya_kompyutera/protsessory_intel_xeon_gold_5320v_nalichii_8_shtuk_8407483030"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Intel+Xeon+Gold+5320",
+  "ts": "2026-11-29T18:29:53.584Z"
+ },
+ "Supermicro X12SPI-TF": {
+  "kind": "mb",
+  "query": "Supermicro X12SPI-TF",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 49,
+  "ads_clean": 17,
+  "min": 9750,
+  "p25": 21000,
+  "median": 26000,
+  "p75": 35100,
+  "max": 49999,
+  "estimate": 80000,
+  "samples": [
+   {
+    "price": 134300,
+    "title": "Материнская плата Supermicro X12SPI-TF",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/materinskaya_plata_supermicro_x12spi-tf_7228569021"
+   },
+   {
+    "price": 3000,
+    "title": "SuperMicro FAN-0141L4",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/supermicro_fan-0141l4_8108481163"
+   },
+   {
+    "price": 4350,
+    "title": "Радиатор Supermicro SNK-P2048P LGA2011 160W",
+    "date": "",
+    "url": "https://www.avito.ru/himki/tovary_dlya_kompyutera/radiator_supermicro_snk-p2048p_lga2011_160w_8055362369"
+   },
+   {
+    "price": 4250,
+    "title": "Радиатор Supermicro SNK-P0057PS LGA2011",
+    "date": "",
+    "url": "https://www.avito.ru/himki/tovary_dlya_kompyutera/radiator_supermicro_snk-p0057ps_lga2011_7639064385"
+   },
+   {
+    "price": 5200,
+    "title": "Радиатор Supermicro SNK-P0068PSC",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/radiator_supermicro_snk-p0068psc_3325446108"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Supermicro+X12SPI-TF",
+  "ts": "2026-11-29T18:30:01.961Z"
+ },
+ "Supermicro X12SPL-F": {
+  "kind": "mb",
+  "query": "Supermicro X12SPL-F",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 50,
+  "ads_clean": 28,
+  "min": 37000,
+  "p25": 63498,
+  "median": 79500,
+  "p75": 111253,
+  "max": 152300,
+  "estimate": 60000,
+  "samples": [
+   {
+    "price": 85000,
+    "title": "Материнская плата Supermicro X12SPL-F ATX, LGA4189, iC621A, 8xDDR4, 10xsata, 2x1GbE, ipmi, VGA (OEM)",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/materinskaya_plata_supermicro_x12spl-f_atx_lga4189_ic621a_8xddr4_10xsata_2x1gbe_ipmi_vga_oem_7444033769"
+   },
+   {
+    "price": 63000,
+    "title": "Supermicro MBD-X12SPL-F",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/supermicro_mbd-x12spl-f_8378227592"
+   },
+   {
+    "price": 75000,
+    "title": "Материнская плата Supermicro X12SPL-F С НДС 22%",
+    "date": "",
+    "url": "https://www.avito.ru/polazna/tovary_dlya_kompyutera/materinskaya_plata_supermicro_x12spl-f_s_nds_22_8472835278"
+   },
+   {
+    "price": 75800,
+    "title": "Материнская плата Supermicro MBD-x12spl-F",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/materinskaya_plata_supermicro_mbd-x12spl-f_2717700338"
+   },
+   {
+    "price": 134300,
+    "title": "Материнская плата Supermicro X12SPI-TF",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/materinskaya_plata_supermicro_x12spi-tf_7228569021"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Supermicro+X12SPL-F",
+  "ts": "2026-11-29T18:30:10.271Z"
+ },
+ "32 ГБ DDR4-3200 ECC RDIMM (модуль)": {
+  "kind": "ram",
+  "query": "32GB DDR4-3200 ECC RDIMM (модуль)",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 47,
+  "ads_clean": 46,
+  "min": 12000,
+  "p25": 23000,
+  "median": 28000,
+  "p75": 33052,
+  "max": 70000,
+  "estimate": 6500,
+  "samples": [
+   {
+    "price": 22990,
+    "title": "Оперативная память DDR4 32gb 3200 MHz Hynix ECC",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/operativnaya_pamyat_ddr4_32gb_3200_mhz_hynix_ecc_8609233022"
+   },
+   {
+    "price": 33000,
+    "title": "32 Gb 3200 2Rx8 ECC udimm Transcend, склад 23 шт",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/32_gb_3200_2rx8_ecc_udimm_transcend_sklad_23_sht_7733326764"
+   },
+   {
+    "price": 18000,
+    "title": "32GB DDR4 ECC REG Micron 3200Mhz 2Rx4",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/32gb_ddr4_ecc_reg_micron_3200mhz_2rx4_8405810155"
+   },
+   {
+    "price": 23000,
+    "title": "Samsung DDR4 32Gb ECC REG 3200",
+    "date": "",
+    "url": "https://www.avito.ru/vidnoe/tovary_dlya_kompyutera/samsung_ddr4_32gb_ecc_reg_3200_8203236960"
+   },
+   {
+    "price": 33700,
+    "title": "DDR4 REG 32GB Samsung 3200MHz M393A4K40EB3-CWE",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/ddr4_reg_32gb_samsung_3200mhz_m393a4k40eb3-cwe_4827337061"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=32GB+DDR4-3200+ECC+RDIMM+%28%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8C%29",
+  "ts": "2026-11-29T18:30:18.655Z"
+ },
+ "16 ГБ DDR4-3200 ECC RDIMM (модуль)": {
+  "kind": "ram",
+  "query": "16GB DDR4-3200 ECC RDIMM (модуль)",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 34,
+  "ads_clean": 34,
+  "min": 10944,
+  "p25": 13967,
+  "median": 15915,
+  "p75": 18850,
+  "max": 26000,
+  "estimate": 3500,
+  "samples": [
+   {
+    "price": 18700,
+    "title": "DDR4 REG 16Gb Micron 3200AA-R MTA36ASF2G72PZ-3G2",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/ddr4_reg_16gb_micron_3200aa-r_mta36asf2g72pz-3g2_8545414395"
+   },
+   {
+    "price": 19500,
+    "title": "DDR4 REG 16Gb Samsung 3200AA-R M393A2K43EB3-CWE",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/ddr4_reg_16gb_samsung_3200aa-r_m393a2k43eb3-cwe_7994101386"
+   },
+   {
+    "price": 13967,
+    "title": "16GB DDR4 REG ECC micron 3200",
+    "date": "7 дней назад",
+    "url": "https://www.avito.ru/samara/tovary_dlya_kompyutera/16gb_ddr4_reg_ecc_micron_3200_8396394901"
+   },
+   {
+    "price": 13967,
+    "title": "16GB DDR4 REG ECC micron 3200",
+    "date": "",
+    "url": "https://www.avito.ru/samara/tovary_dlya_kompyutera/16gb_ddr4_reg_ecc_micron_3200_8549161884"
+   },
+   {
+    "price": 12000,
+    "title": "Оперативная память Samsung DDR4 ECC 16 гб 3200 мгц",
+    "date": "7 дней назад",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/operativnaya_pamyat_samsung_ddr4_ecc_16_gb_3200_mgts_8562865794"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=16GB+DDR4-3200+ECC+RDIMM+%28%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8C%29",
+  "ts": "2026-11-29T18:30:25.438Z"
+ },
+ "БП 1000 Вт (Corsair RM1000x)": {
+  "kind": "psu",
+  "query": "БП 1000 Вт (Corsair RM1000x)",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 35,
+  "ads_clean": 34,
+  "min": 4600,
+  "p25": 7500,
+  "median": 9000,
+  "p75": 10948,
+  "max": 21208,
+  "estimate": 18000,
+  "samples": [
+   {
+    "price": 19500,
+    "title": "Блок питания corsair rm1000x shift",
+    "date": "3 дня назад",
+    "url": "https://www.avito.ru/ufa/tovary_dlya_kompyutera/blok_pitaniya_corsair_rm1000x_shift_8554333243"
+   },
+   {
+    "price": 21208,
+    "title": "1000W Corsair RM1000x (CP-9020271-EU)",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/1000w_corsair_rm1000x_cp-9020271-eu_8408379735"
+   },
+   {
+    "price": 6000,
+    "title": "Блок питания corsair rm1000x",
+    "date": "",
+    "url": "https://www.avito.ru/kemerovo/tovary_dlya_kompyutera/blok_pitaniya_corsair_rm1000x_8058701267"
+   },
+   {
+    "price": 10500,
+    "title": "Блок питания Corsair RM1000x",
+    "date": "",
+    "url": "https://www.avito.ru/tolyatti/tovary_dlya_kompyutera/blok_pitaniya_corsair_rm1000x_8547616796"
+   },
+   {
+    "price": 4600,
+    "title": "Corsair rm1000x",
+    "date": "",
+    "url": "https://www.avito.ru/magnitogorsk/tovary_dlya_kompyutera/corsair_rm1000x_7944470244"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=%D0%91%D0%9F+1000+%D0%92%D1%82+%28Corsair+RM1000x%29",
+  "ts": "2026-11-29T18:30:34.174Z"
+ },
+ "MSI MPG A1000G (1000 Вт)": {
+  "kind": "psu",
+  "query": "MSI MPG A1000G (1000 Вт)",
+  "status": "ok",
+  "ads_total": 19,
+  "ads_used": 17,
+  "ads_clean": 17,
+  "min": 5500,
+  "p25": 8500,
+  "median": 9500,
+  "p75": 11160,
+  "max": 13300,
+  "estimate": 16000,
+  "samples": [
+   {
+    "price": 8500,
+    "title": "Блок питания MSI MPG A1000G 1000 Вт ATX 3.0",
+    "date": "",
+    "url": "https://www.avito.ru/ekaterinburg/tovary_dlya_kompyutera/blok_pitaniya_msi_mpg_a1000g_1000_vt_atx_3.0_8264098587"
+   },
+   {
+    "price": 8999,
+    "title": "MSI MPG a1000g pcie5 1000w",
+    "date": "",
+    "url": "https://www.avito.ru/tyumen/tovary_dlya_kompyutera/msi_mpg_a1000g_pcie5_1000w_7999677355"
+   },
+   {
+    "price": 5500,
+    "title": "Блок питания модульный ATX MSI MPG pcie5 A1000G",
+    "date": "",
+    "url": "https://www.avito.ru/chelyabinsk/tovary_dlya_kompyutera/blok_pitaniya_modulnyy_atx_msi_mpg_pcie5_a1000g_7856978557"
+   },
+   {
+    "price": 9975,
+    "title": "Блок питания 1000 Вт MSI MPG A1000G pcie5 1000W",
+    "date": "",
+    "url": "https://www.avito.ru/tomsk/tovary_dlya_kompyutera/blok_pitaniya_1000_vt_msi_mpg_a1000g_pcie5_1000w_8487063194"
+   },
+   {
+    "price": 9990,
+    "title": "Блок питания MSI MPG A1000G pcie5 306-7ZP7C11-CE0 черный",
+    "date": "",
+    "url": "https://www.avito.ru/kursk/tovary_dlya_kompyutera/blok_pitaniya_msi_mpg_a1000g_pcie5_306-7zp7c11-ce0_chernyy_8167159206"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=MSI+MPG+A1000G+%281000+%D0%92%D1%82%29",
+  "ts": "2026-11-29T18:30:40.904Z"
+ },
+ "Cougar GEX X2 1000 (1000 Вт)": {
+  "kind": "psu",
+  "query": "Cougar GEX X2 1000 (1000 Вт)",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 6,
+  "ads_clean": 6,
+  "min": 3400,
+  "p25": 4625,
+  "median": 5500,
+  "p75": 6600,
+  "max": 7000,
+  "estimate": 14000,
+  "samples": [
+   {
+    "price": 6000,
+    "title": "Блок питания Cougar GEX X2 1000 1000W черный",
+    "date": "",
+    "url": "https://www.avito.ru/tolyatti/tovary_dlya_kompyutera/blok_pitaniya_cougar_gex_x2_1000_1000w_chernyy_8563562528"
+   },
+   {
+    "price": 5000,
+    "title": "Cougar GEX X2 1000 12vhpwr",
+    "date": "3 дня назад",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/cougar_gex_x2_1000_12vhpwr_8581625589"
+   },
+   {
+    "price": 4500,
+    "title": "Блок питания Cougar Gex X2 1000W Gold",
+    "date": "",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/blok_pitaniya_cougar_gex_x2_1000w_gold_8159849415"
+   },
+   {
+    "price": 6800,
+    "title": "Блок питания 1000W Gold",
+    "date": "",
+    "url": "https://www.avito.ru/kaliningrad/tovary_dlya_kompyutera/blok_pitaniya_1000w_gold_8479967438"
+   },
+   {
+    "price": 7000,
+    "title": "Блок питания 1000w",
+    "date": "",
+    "url": "https://www.avito.ru/petrozavodsk/tovary_dlya_kompyutera/blok_pitaniya_1000w_7806613789"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Cougar+GEX+X2+1000+%281000+%D0%92%D1%82%29",
+  "ts": "2026-11-29T18:30:47.982Z"
+ },
+ "be quiet! System Power 10 750 Вт": {
+  "kind": "psu",
+  "query": "be quiet! System Power 10 750 Вт",
+  "status": "ok",
+  "ads_total": 38,
+  "ads_used": 9,
+  "ads_clean": 9,
+  "min": 3000,
+  "p25": 3500,
+  "median": 4000,
+  "p75": 5900,
+  "max": 6900,
+  "estimate": 7000,
+  "samples": [
+   {
+    "price": 3500,
+    "title": "Блок питания be quiet System Power 10 750W 750W",
+    "date": "7 дней назад",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/blok_pitaniya_be_quiet_system_power_10_750w_750w_8640839536"
+   },
+   {
+    "price": 6900,
+    "title": "Блок питания be quiet system power 10 750W",
+    "date": "",
+    "url": "https://www.avito.ru/sergiev_posad/tovary_dlya_kompyutera/blok_pitaniya_be_quiet_system_power_10_750w_8356349891"
+   },
+   {
+    "price": 3300,
+    "title": "Блок питания be quiet system power 10 750w",
+    "date": "Вчера",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/blok_pitaniya_be_quiet_system_power_10_750w_8461980950"
+   },
+   {
+    "price": 3800,
+    "title": "Be quiet system power 10 750w",
+    "date": "",
+    "url": "https://www.avito.ru/kaliningrad/tovary_dlya_kompyutera/be_quiet_system_power_10_750w_8549204296"
+   },
+   {
+    "price": 4000,
+    "title": "Блок питания be quiet system power 10 750w",
+    "date": "",
+    "url": "https://www.avito.ru/novosibirsk/tovary_dlya_kompyutera/blok_pitaniya_be_quiet_system_power_10_750w_8522654231"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=be+quiet%21+System+Power+10+750+%D0%92%D1%82",
+  "ts": "2026-11-29T18:30:54.679Z"
+ },
+ "DeepCool PF750 (750 Вт)": {
+  "kind": "psu",
+  "query": "DeepCool PF750 (750 Вт)",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 50,
+  "ads_clean": 50,
+  "min": 2200,
+  "p25": 2979,
+  "median": 3248,
+  "p75": 4190,
+  "max": 5310,
+  "estimate": 5000,
+  "samples": [
+   {
+    "price": 4300,
+    "title": "Блок питания Deepcool PF750 - 750W 80+ (Новый)",
+    "date": "",
+    "url": "https://www.avito.ru/voronezh/tovary_dlya_kompyutera/blok_pitaniya_deepcool_pf750_-_750w_80_novyy_2951944796"
+   },
+   {
+    "price": 3200,
+    "title": "Блок питания Deepcool PF750 750 Вт 80+",
+    "date": "",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/blok_pitaniya_deepcool_pf750_750_vt_80_8549597284"
+   },
+   {
+    "price": 3800,
+    "title": "DeepCool PF750",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/deepcool_pf750_8398180890"
+   },
+   {
+    "price": 5310,
+    "title": "Блок питания DeepCool 750W gamerstorm PF750X WH White, 120 мм, 80 plus Bronze (R-PF750X-HD0W-wgeu)",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/blok_pitaniya_deepcool_750w_gamerstorm_pf750x_wh_white_120_mm_80_plus_bronze_r-pf750x-hd0w-wgeu_8355230813"
+   },
+   {
+    "price": 2800,
+    "title": "Блок питания Deepcool PF750",
+    "date": "",
+    "url": "https://www.avito.ru/rostov-na-donu/tovary_dlya_kompyutera/blok_pitaniya_deepcool_pf750_4473957889"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=DeepCool+PF750+%28750+%D0%92%D1%82%29",
+  "ts": "2026-11-29T18:31:01.684Z"
+ },
+ "Fractal Define 7 XL": {
+  "kind": "case",
+  "query": "Fractal Define 7 XL",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 49,
+  "ads_clean": 37,
+  "min": 3350,
+  "p25": 5000,
+  "median": 8000,
+  "p75": 13186,
+  "max": 20000,
+  "estimate": 33000,
+  "samples": [
+   {
+    "price": 3000,
+    "title": "Комплект для корпуса Fractal Design Define 7 XL",
+    "date": "",
+    "url": "https://www.avito.ru/krasnodar/tovary_dlya_kompyutera/komplekt_dlya_korpusa_fractal_design_define_7_xl_8035207190"
+   },
+   {
+    "price": 3900,
+    "title": "Лотки для жестких дисков HDD Tray kit Type-B Black",
+    "date": "",
+    "url": "https://www.avito.ru/murmansk/tovary_dlya_kompyutera/lotki_dlya_zhestkih_diskov_hdd_tray_kit_type-b_black_8442730665"
+   },
+   {
+    "price": 50000,
+    "title": "Корпус пк Fractal Design Define 7 XL",
+    "date": "",
+    "url": "https://www.avito.ru/aprelevka/tovary_dlya_kompyutera/korpus_pk_fractal_design_define_7_xl_8333945025"
+   },
+   {
+    "price": 75000,
+    "title": "Корпус Fractal Design Define 7 XL Dark TG",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/korpus_fractal_design_define_7_xl_dark_tg_7884646948"
+   },
+   {
+    "price": 4099,
+    "title": "Лотки для жестких дисков HDD Tray kit Type-B Black",
+    "date": "",
+    "url": "https://www.avito.ru/moskovskaya_oblast_krasnogorsk/tovary_dlya_kompyutera/lotki_dlya_zhestkih_diskov_hdd_tray_kit_type-b_black_4749581886"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Fractal+Define+7+XL",
+  "ts": "2026-11-29T18:31:08.658Z"
+ },
+ "Lian Li PC-O11 Dynamic": {
+  "kind": "case",
+  "query": "Lian Li PC-O11 Dynamic",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 48,
+  "ads_clean": 48,
+  "min": 3500,
+  "p25": 5498,
+  "median": 7995,
+  "p75": 9964,
+  "max": 17990,
+  "estimate": 18000,
+  "samples": [
+   {
+    "price": 8523,
+    "title": "Lian Li O11 Dynamic Mini V2 Flow Black",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/lian_li_o11_dynamic_mini_v2_flow_black_7682258816"
+   },
+   {
+    "price": 4400,
+    "title": "Корпус ATX lian LI O11 Dynamic mini",
+    "date": "",
+    "url": "https://www.avito.ru/naberezhnye_chelny/tovary_dlya_kompyutera/korpus_atx_lian_li_o11_dynamic_mini_8366020816"
+   },
+   {
+    "price": 4200,
+    "title": "Lian LI PC-O11 Dynamic Mini Snow White новый",
+    "date": "",
+    "url": "https://www.avito.ru/cheboksary/tovary_dlya_kompyutera/lian_li_pc-o11_dynamic_mini_snow_white_novyy_8257274293"
+   },
+   {
+    "price": 10000,
+    "title": "Корпус lian li pc o11 dynamic",
+    "date": "7 дней назад",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/korpus_lian_li_pc_o11_dynamic_8483986737"
+   },
+   {
+    "price": 7000,
+    "title": "Корпус Lian Li o11 dynamic",
+    "date": "Вчера",
+    "url": "https://www.avito.ru/tolyatti/tovary_dlya_kompyutera/korpus_lian_li_o11_dynamic_8424744193"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Lian+Li+PC-O11+Dynamic",
+  "ts": "2026-11-29T18:31:15.572Z"
+ },
+ "Noctua NH-U14S TR4-SP3": {
+  "kind": "cooler",
+  "query": "Noctua NH-U14S TR4-SP3",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 50,
+  "ads_clean": 35,
+  "min": 1648,
+  "p25": 2400,
+  "median": 3200,
+  "p75": 4000,
+  "max": 9500,
+  "estimate": 14500,
+  "samples": [
+   {
+    "price": 24990,
+    "title": "Noctua NH-U14S/NH-D9 TR5-SP6 4U (2023)",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/noctua_nh-u14snh-d9_tr5-sp6_4u_2023_3501913738"
+   },
+   {
+    "price": 5900,
+    "title": "Комплект(3 шт.) высококачественных lian LI P28",
+    "date": "",
+    "url": "https://www.avito.ru/novosibirsk/tovary_dlya_kompyutera/komplekt3_sht._vysokokachestvennyh_lian_li_p28_2748112383"
+   },
+   {
+    "price": 169900,
+    "title": "Сборка для ии H12SSL-i epyc 7542 озу 256gb",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/sborka_dlya_ii_h12ssl-i_epyc_7542_ozu_256gb_8400348249"
+   },
+   {
+    "price": 51030,
+    "title": "Asus ROG Zenith, Threadripper 1950X, Ryzen 4650G",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/asus_rog_zenith_threadripper_1950x_ryzen_4650g_8423094966"
+   },
+   {
+    "price": 1462059,
+    "title": "Сервер 2RTX 5090 / Threadripper PRO / 256GB",
+    "date": "",
+    "url": "https://www.avito.ru/kazan/tovary_dlya_kompyutera/server_2rtx_5090_threadripper_pro_256gb_7948641130"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Noctua+NH-U14S+TR4-SP3",
+  "ts": "2026-11-29T18:31:22.523Z"
+ },
+ "Dynatron A54 (SP6, 4U)": {
+  "kind": "cooler",
+  "query": "Dynatron A54 (SP6, 4U)",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 48,
+  "ads_clean": 33,
+  "min": 2193,
+  "p25": 3000,
+  "median": 4350,
+  "p75": 7000,
+  "max": 11000,
+  "estimate": 12000,
+  "samples": [
+   {
+    "price": 3000,
+    "title": "Кулеры сокет 771 2U 2шт, и другие s775, s462, s771",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/kulery_soket_771_2u_2sht_i_drugie_s775_s462_s771_3566633152"
+   },
+   {
+    "price": 2200,
+    "title": "Opeth, USA 2011, Finland 2006",
+    "date": "",
+    "url": "https://www.avito.ru/sankt-peterburg/audio_i_video/opeth_usa_2011_finland_2006_3507675358"
+   },
+   {
+    "price": 2700,
+    "title": "MR SAS 9240-8I",
+    "date": "8 часов назад",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/mr_sas_9240-8i_8486913104"
+   },
+   {
+    "price": 4900,
+    "title": "Райзер HP DL120 Gen9 777365-001",
+    "date": "",
+    "url": "https://www.avito.ru/kirovskaya_oblast_kirov/tovary_dlya_kompyutera/rayzer_hp_dl120_gen9_777365-001_8120714238"
+   },
+   {
+    "price": 12999,
+    "title": "Гибридный конденсатор P02377-B21, HP SMART Storage",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/gibridnyy_kondensator_p02377-b21_hp_smart_storage_2957413489"
+   }
+  ],
+  "url": "https://www.avito.ru/all/bytovaya_elektronika?q=Dynatron+A54+%28SP6%2C+4U%29",
+  "ts": "2026-11-29T18:31:29.234Z"
+ },
+ "Noctua NH-U14S DX-4189": {
+  "kind": "cooler",
+  "query": "Noctua NH-U14S DX-4189",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 0,
+  "ads_clean": 0,
+  "min": null,
+  "p25": null,
+  "median": null,
+  "p75": null,
+  "max": null,
+  "estimate": 15000,
+  "samples": [],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Noctua+NH-U14S+DX-4189",
+  "ts": "2026-11-29T18:31:35.944Z"
+ },
+ "Dynatron B12 (LGA4189, 4U)": {
+  "kind": "cooler",
+  "query": "Dynatron B12 (LGA4189, 4U)",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 0,
+  "ads_clean": 0,
+  "min": null,
+  "p25": null,
+  "median": null,
+  "p75": null,
+  "max": null,
+  "estimate": 13000,
+  "samples": [],
+  "url": "https://www.avito.ru/all/bytovaya_elektronika?q=Dynatron+B12+%28LGA4189%2C+4U%29",
+  "ts": "2026-11-29T18:31:42.656Z"
+ },
+ "NVMe 2 ТБ Gen4 WD Black SN850X": {
+  "kind": "ssd",
+  "query": "NVMe 2 ТБ Gen4 WD Black SN850X",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 8,
+  "ads_clean": 8,
+  "min": 22999,
+  "p25": 27450,
+  "median": 29150,
+  "p75": 31680,
+  "max": 59790,
+  "estimate": 43500,
+  "samples": [
+   {
+    "price": 31390,
+    "title": "Framework WD Black SN850X NVMe SSD M.2 2280 2TB",
+    "date": "",
+    "url": "https://www.avito.ru/dolgoprudnyy/tovary_dlya_kompyutera/framework_wd_black_sn850x_nvme_ssd_m.2_2280_2tb_8343439544"
+   },
+   {
+    "price": 59790,
+    "title": "Framework WD Black SN850X NVMe SSD M.2 2280 4TB",
+    "date": "",
+    "url": "https://www.avito.ru/dolgoprudnyy/tovary_dlya_kompyutera/framework_wd_black_sn850x_nvme_ssd_m.2_2280_4tb_8167976320"
+   },
+   {
+    "price": 30000,
+    "title": "Ssd wd black sn850x 2tb PCIe gen4 M.2 2280",
+    "date": "",
+    "url": "https://www.avito.ru/ekaterinburg/tovary_dlya_kompyutera/ssd_wd_black_sn850x_2tb_pcie_gen4_m.2_2280_8344144792"
+   },
+   {
+    "price": 28000,
+    "title": "Новый SSD M.2 WD Black SN850x 2 tb",
+    "date": "3 дня назад",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/novyy_ssd_m.2_wd_black_sn850x_2_tb_8504578497"
+   },
+   {
+    "price": 28300,
+    "title": "Твердотельный накопитель 1.0TB SSD WD SN850X Black",
+    "date": "7 дней назад",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/tverdotelnyy_nakopitel_1.0tb_ssd_wd_sn850x_black_8411472736"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=NVMe+2+%D0%A2%D0%91+Gen4+WD+Black+SN850X",
+  "ts": "2026-11-29T18:31:50.206Z"
+ },
+ "NVMe 2 ТБ Gen4 Kingston KC3000": {
+  "kind": "ssd",
+  "query": "NVMe 2 ТБ Gen4 Kingston KC3000",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 18,
+  "ads_clean": 18,
+  "min": 8700,
+  "p25": 14850,
+  "median": 19990,
+  "p75": 27755,
+  "max": 40000,
+  "estimate": 22000,
+  "samples": [
+   {
+    "price": 14800,
+    "title": "512 gb M.2 NVMe Kingston KC3000",
+    "date": "",
+    "url": "https://www.avito.ru/temryuk/tovary_dlya_kompyutera/512_gb_m.2_nvme_kingston_kc3000_8117330726"
+   },
+   {
+    "price": 20000,
+    "title": "SSD-диск nvme GEN4 kingston KC3000 1TB",
+    "date": "",
+    "url": "https://www.avito.ru/novotroitsk/tovary_dlya_kompyutera/ssd-disk_nvme_gen4_kingston_kc3000_1tb_3661121707"
+   },
+   {
+    "price": 22570,
+    "title": "SSD Kingston KC3000",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/ssd_kingston_kc3000_2415198687"
+   },
+   {
+    "price": 29500,
+    "title": "Kingston KC3000 M.2 NVMe накопитель SKC3000D/2048G",
+    "date": "",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/kingston_kc3000_m.2_nvme_nakopitel_skc3000d2048g_8323795429"
+   },
+   {
+    "price": 16980,
+    "title": "Kingston KC3000 SSD 1 тб M.2 NVMe PCIe 4.0",
+    "date": "Вчера",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/kingston_kc3000_ssd_1_tb_m.2_nvme_pcie_4.0_8509293076"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=NVMe+2+%D0%A2%D0%91+Gen4+Kingston+KC3000",
+  "ts": "2026-11-29T18:31:57.018Z"
+ },
+ "NVMe 2 ТБ Gen4 Samsung 990 Pro": {
+  "kind": "ssd",
+  "query": "NVMe 2 ТБ Gen4 Samsung 990 Pro",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 21,
+  "ads_clean": 18,
+  "min": 15986,
+  "p25": 19999,
+  "median": 22745,
+  "p75": 31650,
+  "max": 50991,
+  "estimate": 28000,
+  "samples": [
+   {
+    "price": 31900,
+    "title": "Новый Samsung SSD 990 PRO 2TB",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/novyy_samsung_ssd_990_pro_2tb_4249609865"
+   },
+   {
+    "price": 50991,
+    "title": "Samsung 990 pro 4tb",
+    "date": "",
+    "url": "https://www.avito.ru/kirovskaya_oblast_kirov/tovary_dlya_kompyutera/samsung_990_pro_4tb_8455371131"
+   },
+   {
+    "price": 19990,
+    "title": "Samsung 990 Pro 1TB NVMe Новый Гарантия 2 года",
+    "date": "",
+    "url": "https://www.avito.ru/rostov-na-donu/tovary_dlya_kompyutera/samsung_990_pro_1tb_nvme_novyy_garantiya_2_goda_7930668632"
+   },
+   {
+    "price": 19999,
+    "title": "Новый Samsung 990 PRO 1TB",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/novyy_samsung_990_pro_1tb_4250251142"
+   },
+   {
+    "price": 34500,
+    "title": "SSD M.2 2280 NVMe 2TB Samsung 990 PRO",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/ssd_m.2_2280_nvme_2tb_samsung_990_pro_3627836026"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=NVMe+2+%D0%A2%D0%91+Gen4+Samsung+990+Pro",
+  "ts": "2026-11-29T18:32:03.777Z"
  }
 }
