@@ -666,6 +666,24 @@
   "estimate": 35000
  },
  {
+  "kind": "cpu",
+  "name": "Intel Xeon Silver 4310",
+  "query": "Intel Xeon Silver 4310",
+  "estimate": 18000
+ },
+ {
+  "kind": "cpu",
+  "name": "Intel Xeon Silver 4316",
+  "query": "Intel Xeon Silver 4316",
+  "estimate": 28000
+ },
+ {
+  "kind": "cpu",
+  "name": "Intel Xeon Gold 5320",
+  "query": "Intel Xeon Gold 5320",
+  "estimate": 55000
+ },
+ {
   "kind": "mb",
   "name": "Supermicro X12SPI-TF",
   "query": "Supermicro X12SPI-TF",
@@ -688,6 +706,18 @@
   "name": "8×16 ГБ DDR4-3200 ECC RDIMM",
   "query": "8x16GB DDR4-3200 ECC RDIMM",
   "estimate": 95000
+ },
+ {
+  "kind": "ram",
+  "name": "32 ГБ DDR4-3200 ECC RDIMM (модуль)",
+  "query": "32GB DDR4-3200 ECC RDIMM (модуль)",
+  "estimate": 6500
+ },
+ {
+  "kind": "ram",
+  "name": "16 ГБ DDR4-3200 ECC RDIMM (модуль)",
+  "query": "16GB DDR4-3200 ECC RDIMM (модуль)",
+  "estimate": 3500
  },
  {
   "kind": "cpu",
@@ -894,6 +924,18 @@
   "estimate": 0
  },
  {
+  "kind": "psu",
+  "name": "be quiet! System Power 10 750 Вт",
+  "query": "be quiet! System Power 10 750 Вт",
+  "estimate": 7000
+ },
+ {
+  "kind": "psu",
+  "name": "DeepCool PF750 (750 Вт)",
+  "query": "DeepCool PF750 (750 Вт)",
+  "estimate": 5000
+ },
+ {
   "kind": "case",
   "name": "NegoRack NR-M48 (4U, 650 мм)",
   "query": "NegoRack NR-M48 (4U, 650 мм)",
@@ -979,6 +1021,18 @@
  },
  {
   "kind": "cooler",
+  "name": "Noctua NH-U14S DX-4189",
+  "query": "Noctua NH-U14S DX-4189",
+  "estimate": 15000
+ },
+ {
+  "kind": "cooler",
+  "name": "Dynatron B12 (LGA4189, 4U)",
+  "query": "Dynatron B12 (LGA4189, 4U)",
+  "estimate": 13000
+ },
+ {
+  "kind": "cooler",
   "name": "Noctua NH-D9 DX-4677 4U",
   "query": "Noctua NH-D9 DX-4677 4U",
   "estimate": 18500
@@ -1048,6 +1102,18 @@
   "name": "NVMe 2 ТБ Gen4 WD Black SN850X",
   "query": "NVMe 2 ТБ Gen4 WD Black SN850X",
   "estimate": 43500
+ },
+ {
+  "kind": "ssd",
+  "name": "NVMe 2 ТБ Gen4 Kingston KC3000",
+  "query": "NVMe 2 ТБ Gen4 Kingston KC3000",
+  "estimate": 22000
+ },
+ {
+  "kind": "ssd",
+  "name": "NVMe 2 ТБ Gen4 Samsung 990 Pro",
+  "query": "NVMe 2 ТБ Gen4 Samsung 990 Pro",
+  "estimate": 28000
  },
  {
   "kind": "ssd",
