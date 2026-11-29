@@ -3055,54 +3055,6 @@
   "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=MSI+MAG+Z790+Tomahawk+DDR4",
   "ts": "2026-11-27T10:57:18.826Z"
  },
- "4×32 ГБ DDR4-3200": {
-  "kind": "ram",
-  "query": "4x32GB DDR4-3200",
-  "status": "ok",
-  "ads_total": 35,
-  "ads_used": 6,
-  "ads_clean": 6,
-  "min": 85000,
-  "p25": 159873,
-  "median": 173585,
-  "p75": 183038,
-  "max": 207900,
-  "estimate": 140000,
-  "samples": [
-   {
-    "price": 180180,
-    "title": "Оперативная память Kingston Fury Renegade Black KF432C16RB2K4/128 DDR4 - 4x 32гб 3200мгц, dimm, Ret",
-    "date": "",
-    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/operativnaya_pamyat_kingston_fury_renegade_black_kf432c16rb2k4128_ddr4_-_4x_32gb_3200mgts_dimm_ret_4676988574"
-   },
-   {
-    "price": 85000,
-    "title": "DDR4 Kingston HyperX Fury 128 GB (4x32GB) 3200MHz",
-    "date": "",
-    "url": "https://www.avito.ru/moskva_zelenograd/tovary_dlya_kompyutera/ddr4_kingston_hyperx_fury_128_gb_4x32gb_3200mhz_8429974104"
-   },
-   {
-    "price": 207900,
-    "title": "Оперативная память Kingston Fury Beast Black KF432C16BBK4/128 DDR4 - 4x 32гб 3200мгц, dimm, Ret KF43",
-    "date": "",
-    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/operativnaya_pamyat_kingston_fury_beast_black_kf432c16bbk4128_ddr4_-_4x_32gb_3200mgts_dimm_ret_kf43_3812912058"
-   },
-   {
-    "price": 166990,
-    "title": "Dimm DDR4 4x32GB 3200Mhz CL16 Kingston furyrene",
-    "date": "",
-    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/dimm_ddr4_4x32gb_3200mhz_cl16_kingston_furyrene_3878329719"
-   },
-   {
-    "price": 183990,
-    "title": "Dimm DDR4 4x32GB 3200MHz CL16 Kingston fury Bea",
-    "date": "",
-    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/dimm_ddr4_4x32gb_3200mhz_cl16_kingston_fury_bea_3878559345"
-   }
-  ],
-  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=4x32GB+DDR4-3200",
-  "ts": "2026-11-27T10:57:36.265Z"
- },
  "Intel Xeon Gold 6430": {
   "kind": "cpu",
   "query": "Intel Xeon Gold 6430",
@@ -5277,102 +5229,6 @@
   ],
   "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Gigabyte+X570+Aorus+Elite",
   "ts": "2026-11-27T11:06:28.516Z"
- },
- "2×32 ГБ DDR4-3200": {
-  "kind": "ram",
-  "query": "2x32GB DDR4-3200",
-  "status": "ok",
-  "ads_total": 50,
-  "ads_used": 29,
-  "ads_clean": 28,
-  "min": 24500,
-  "p25": 37373,
-  "median": 43915,
-  "p75": 52749,
-  "max": 106260,
-  "estimate": 70000,
-  "samples": [
-   {
-    "price": 36990,
-    "title": "Оперативная память 64gb (2x32gb) ddr4 3200",
-    "date": "",
-    "url": "https://www.avito.ru/malgobek/tovary_dlya_kompyutera/operativnaya_pamyat_64gb_2x32gb_ddr4_3200_7792874893"
-   },
-   {
-    "price": 50000,
-    "title": "64Gb (2x32Gb) DDR4 3200MHz Samsung",
-    "date": "",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/64gb_2x32gb_ddr4_3200mhz_samsung_8426300609"
-   },
-   {
-    "price": 79500,
-    "title": "Оперативная память Kingston DDR4 (2x32Gb) 3200мгц",
-    "date": "",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/operativnaya_pamyat_kingston_ddr4_2x32gb_3200mgts_8404312046"
-   },
-   {
-    "price": 24500,
-    "title": "Yue Tiger sodimm DDR4 2x32GB 3200 Mhz",
-    "date": "7 дней назад",
-    "url": "https://www.avito.ru/chelyabinsk/tovary_dlya_kompyutera/yue_tiger_sodimm_ddr4_2x32gb_3200_mhz_8641042214"
-   },
-   {
-    "price": 37500,
-    "title": "Комплект 64Gb (2x32Gb) 3200 REG ECC память сервер",
-    "date": "7 дней назад",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/komplekt_64gb_2x32gb_3200_reg_ecc_pamyat_server_8547513726"
-   }
-  ],
-  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=2x32GB+DDR4-3200",
-  "ts": "2026-11-27T11:06:37.228Z"
- },
- "2×16 ГБ DDR4-3200": {
-  "kind": "ram",
-  "query": "2x16GB DDR4-3200",
-  "status": "ok",
-  "ads_total": 50,
-  "ads_used": 46,
-  "ads_clean": 46,
-  "min": 8000,
-  "p25": 17500,
-  "median": 19000,
-  "p75": 20000,
-  "max": 35000,
-  "estimate": 35000,
-  "samples": [
-   {
-    "price": 18990,
-    "title": "Оперативная память ddr4 32Gb (2x16Gb) 3200Mhz Cl16",
-    "date": "",
-    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/operativnaya_pamyat_ddr4_32gb_2x16gb_3200mhz_cl16_7798370269"
-   },
-   {
-    "price": 21000,
-    "title": "Netac Shadow II DDR4 2x16Gb 3200 мгц",
-    "date": "2 часа назад",
-    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/netac_shadow_ii_ddr4_2x16gb_3200_mgts_8501397042"
-   },
-   {
-    "price": 23730,
-    "title": "Оперативная память DDR4 32GB 3200MHz Kingston",
-    "date": "",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/operativnaya_pamyat_ddr4_32gb_3200mhz_kingston_8234003567"
-   },
-   {
-    "price": 17999,
-    "title": "DDR4 Kingston Fury 32GB (2*16Gb) 3200MHz",
-    "date": "",
-    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/ddr4_kingston_fury_32gb_216gb_3200mhz_8432795038"
-   },
-   {
-    "price": 18000,
-    "title": "Kingston 2 x 16 gb ddr4 3200",
-    "date": "3 дня назад",
-    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/kingston_2_x_16_gb_ddr4_3200_8412364946"
-   }
-  ],
-  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=2x16GB+DDR4-3200",
-  "ts": "2026-11-27T11:06:46.056Z"
  },
  "Seasonic PRIME TX-1600 (ATX 3.1)": {
   "kind": "psu",
@@ -7922,5 +7778,959 @@
   ],
   "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=NVMe+2+%D0%A2%D0%91+Gen4+Samsung+990+Pro",
   "ts": "2026-11-29T18:32:03.777Z"
+ },
+ "4×32 ГБ DDR4-3200": {
+  "kind": "ram",
+  "query": "4x32GB DDR4-3200",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 11,
+  "ads_clean": 2,
+  "min": 10000,
+  "p25": 11918,
+  "median": 13835,
+  "p75": 15753,
+  "max": 17670,
+  "estimate": 40000,
+  "samples": [
+   {
+    "price": 85000,
+    "title": "DDR4 Kingston HyperX Fury 128 GB (4x32GB) 3200MHz",
+    "date": "",
+    "url": "https://www.avito.ru/moskva_zelenograd/tovary_dlya_kompyutera/ddr4_kingston_hyperx_fury_128_gb_4x32gb_3200mhz_8429974104"
+   },
+   {
+    "price": 100000,
+    "title": "Оперативная память DDR4 128Gb (4x32Gb) 3200MHz",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/operativnaya_pamyat_ddr4_128gb_4x32gb_3200mhz_8346848019"
+   },
+   {
+    "price": 157500,
+    "title": "Оперативная память 128Gb DDR4 3200MHz Kingston",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/operativnaya_pamyat_128gb_ddr4_3200mhz_kingston_8447566147"
+   },
+   {
+    "price": 207900,
+    "title": "Оперативная память Kingston Fury Beast Black KF432C16BBK4/128 DDR4 - 4x 32гб 3200мгц, dimm, Ret KF43",
+    "date": "",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/operativnaya_pamyat_kingston_fury_beast_black_kf432c16bbk4128_ddr4_-_4x_32gb_3200mgts_dimm_ret_kf43_3812912058"
+   },
+   {
+    "price": 180180,
+    "title": "Оперативная память Kingston Fury Renegade Black KF432C16RB2K4/128 DDR4 - 4x 32гб 3200мгц, dimm, Ret",
+    "date": "",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/operativnaya_pamyat_kingston_fury_renegade_black_kf432c16rb2k4128_ddr4_-_4x_32gb_3200mgts_dimm_ret_4676988574"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=4x32GB+DDR4-3200",
+  "ts": "2026-11-29T19:19:56.848Z"
+ },
+ "Intel Core i9-11900K": {
+  "kind": "cpu",
+  "query": "Intel Core i9-11900K",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 27,
+  "ads_clean": 23,
+  "min": 17000,
+  "p25": 21500,
+  "median": 26390,
+  "p75": 30000,
+  "max": 60000,
+  "estimate": 22000,
+  "samples": [
+   {
+    "price": 22000,
+    "title": "I9-11900K",
+    "date": "7 дней назад",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/i9-11900k_8478410930"
+   },
+   {
+    "price": 29950,
+    "title": "Процессор Intel Core i9-11900K OEM",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/protsessor_intel_core_i9-11900k_oem_8294830656"
+   },
+   {
+    "price": 18888,
+    "title": "Процессор i9 11900k",
+    "date": "",
+    "url": "https://www.avito.ru/almetevsk/tovary_dlya_kompyutera/protsessor_i9_11900k_8495316807"
+   },
+   {
+    "price": 21000,
+    "title": "Процессор intel i9 11900K",
+    "date": "Вчера",
+    "url": "https://www.avito.ru/tyumen/tovary_dlya_kompyutera/protsessor_intel_i9_11900k_8567340337"
+   },
+   {
+    "price": 4464,
+    "title": "Процессор intel core i9-11900k",
+    "date": "",
+    "url": "https://www.avito.ru/kazan/tovary_dlya_kompyutera/protsessor_intel_core_i9-11900k_8454820836"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Intel+Core+i9-11900K",
+  "ts": "2026-11-29T19:18:16.496Z"
+ },
+ "Intel Core i7-11700": {
+  "kind": "cpu",
+  "query": "Intel Core i7-11700",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 47,
+  "ads_clean": 46,
+  "min": 13100,
+  "p25": 14908,
+  "median": 15990,
+  "p75": 17000,
+  "max": 30000,
+  "estimate": 14000,
+  "samples": [
+   {
+    "price": 14000,
+    "title": "Продам CPU intel core I7-11700 BOX LGA1200",
+    "date": "",
+    "url": "https://www.avito.ru/habarovsk/tovary_dlya_kompyutera/prodam_cpu_intel_core_i7-11700_box_lga1200_8409901355"
+   },
+   {
+    "price": 17745,
+    "title": "Процессор Socket-1200 Intel Core i7-11700 2.5, 4.9",
+    "date": "",
+    "url": "https://www.avito.ru/rostov-na-donu/tovary_dlya_kompyutera/protsessor_socket-1200_intel_core_i7-11700_2.5_4.9_7717780768"
+   },
+   {
+    "price": 16900,
+    "title": "Intel Core i7-11700",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/intel_core_i7-11700_8359879338"
+   },
+   {
+    "price": 18000,
+    "title": "I7-11700KF",
+    "date": "",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/i7-11700kf_8398595305"
+   },
+   {
+    "price": 19990,
+    "title": "Процессор Intel Core i7-11700K",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/protsessor_intel_core_i7-11700k_8517172042"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Intel+Core+i7-11700",
+  "ts": "2026-11-29T19:18:24.875Z"
+ },
+ "Intel Core i5-11400": {
+  "kind": "cpu",
+  "query": "Intel Core i5-11400",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 48,
+  "ads_clean": 47,
+  "min": 4500,
+  "p25": 6552,
+  "median": 7990,
+  "p75": 8605,
+  "max": 19000,
+  "estimate": 9000,
+  "samples": [
+   {
+    "price": 7490,
+    "title": "Процессор Intel Core i5 11400F LGA1200",
+    "date": "",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/protsessor_intel_core_i5_11400f_lga1200_7985790452"
+   },
+   {
+    "price": 8450,
+    "title": "Процессор Intel Core i5-11400T",
+    "date": "",
+    "url": "https://www.avito.ru/magnitogorsk/tovary_dlya_kompyutera/protsessor_intel_core_i5-11400t_8354004744"
+   },
+   {
+    "price": 6500,
+    "title": "Процессор intel core i5 11400f",
+    "date": "3 дня назад",
+    "url": "https://www.avito.ru/podolsk/tovary_dlya_kompyutera/protsessor_intel_core_i5_11400f_8412707050"
+   },
+   {
+    "price": 8000,
+    "title": "Процессор Core i5 11400F",
+    "date": "",
+    "url": "https://www.avito.ru/rostov-na-donu/tovary_dlya_kompyutera/protsessor_core_i5_11400f_8404468640"
+   },
+   {
+    "price": 7000,
+    "title": "Процессор Intel Core i5-11400",
+    "date": "Вчера",
+    "url": "https://www.avito.ru/saratov/tovary_dlya_kompyutera/protsessor_intel_core_i5-11400_8579413434"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Intel+Core+i5-11400",
+  "ts": "2026-11-29T19:18:33.176Z"
+ },
+ "ASUS TUF B560-PLUS": {
+  "kind": "mb",
+  "query": "ASUS TUF B560-PLUS",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 13,
+  "ads_clean": 11,
+  "min": 4990,
+  "p25": 6735,
+  "median": 8420,
+  "p75": 10000,
+  "max": 15750,
+  "estimate": 12000,
+  "samples": [
+   {
+    "price": 7500,
+    "title": "Asus TUF gaming B560-plus wifi сокет 1200",
+    "date": "",
+    "url": "https://www.avito.ru/krasnoyarsk/tovary_dlya_kompyutera/asus_tuf_gaming_b560-plus_wifi_soket_1200_7342501671"
+   },
+   {
+    "price": 8420,
+    "title": "Asus TUF B560M-Plus Socket 1200",
+    "date": "",
+    "url": "https://www.avito.ru/voronezh/tovary_dlya_kompyutera/asus_tuf_b560m-plus_socket_1200_2716790425"
+   },
+   {
+    "price": 10000,
+    "title": "Asus tuf gaming b560m plus",
+    "date": "",
+    "url": "https://www.avito.ru/neryungri/tovary_dlya_kompyutera/asus_tuf_gaming_b560m_plus_8231517080"
+   },
+   {
+    "price": 7440,
+    "title": "Asus tuf gaming b560m plus",
+    "date": "",
+    "url": "https://www.avito.ru/omsk/tovary_dlya_kompyutera/asus_tuf_gaming_b560m_plus_8434624264"
+   },
+   {
+    "price": 4990,
+    "title": "Материнская плата Asus tuf gaming b560m plus",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/materinskaya_plata_asus_tuf_gaming_b560m_plus_8269921517"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=ASUS+TUF+B560-PLUS",
+  "ts": "2026-11-29T19:18:41.579Z"
+ },
+ "MSI MAG B560 Tomahawk": {
+  "kind": "mb",
+  "query": "MSI MAG B560 Tomahawk",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 13,
+  "ads_clean": 9,
+  "min": 7990,
+  "p25": 17000,
+  "median": 17990,
+  "p75": 24900,
+  "max": 35500,
+  "estimate": 14000,
+  "samples": [
+   {
+    "price": 6540,
+    "title": "Материнская плата MSI MAG B560 tomahawk wifi",
+    "date": "",
+    "url": "https://www.avito.ru/sochi/tovary_dlya_kompyutera/materinskaya_plata_msi_mag_b560_tomahawk_wifi_8399965723"
+   },
+   {
+    "price": 7000,
+    "title": "Материнская плата MSI MAG B560 tomahawk wifi",
+    "date": "3 дня назад",
+    "url": "https://www.avito.ru/penzenskaya_oblast_zarechnyy/tovary_dlya_kompyutera/materinskaya_plata_msi_mag_b560_tomahawk_wifi_8436703553"
+   },
+   {
+    "price": 7990,
+    "title": "Материнская плата Tomahawk B560 Wifi",
+    "date": "",
+    "url": "https://www.avito.ru/ekaterinburg/tovary_dlya_kompyutera/materinskaya_plata_tomahawk_b560_wifi_8495553335"
+   },
+   {
+    "price": 17000,
+    "title": "Msi mag b560 tomahawk wifi + i5 10500",
+    "date": "1 час назад",
+    "url": "https://www.avito.ru/saratov/tovary_dlya_kompyutera/msi_mag_b560_tomahawk_wifi_i5_10500_8477992167"
+   },
+   {
+    "price": 17800,
+    "title": "Материнская плата MSI MAG B560 tomahawk комплект",
+    "date": "",
+    "url": "https://www.avito.ru/dzerzhinsk/tovary_dlya_kompyutera/materinskaya_plata_msi_mag_b560_tomahawk_komplekt_8316349158"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=MSI+MAG+B560+Tomahawk",
+  "ts": "2026-11-29T19:18:49.834Z"
+ },
+ "2×32 ГБ DDR4-3200": {
+  "kind": "ram",
+  "query": "2x32GB DDR4-3200",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 24,
+  "ads_clean": 24,
+  "min": 21000,
+  "p25": 35668,
+  "median": 43995,
+  "p75": 55000,
+  "max": 106260,
+  "estimate": 70000,
+  "samples": [
+   {
+    "price": 55000,
+    "title": "64Gb (2x32Gb) DDR4 3200MHz Samsung",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/64gb_2x32gb_ddr4_3200mhz_samsung_8426300609"
+   },
+   {
+    "price": 35890,
+    "title": "Оперативная память 64gb (2x32gb) ddr4 3200",
+    "date": "",
+    "url": "https://www.avito.ru/malgobek/tovary_dlya_kompyutera/operativnaya_pamyat_64gb_2x32gb_ddr4_3200_7792874893"
+   },
+   {
+    "price": 79500,
+    "title": "Оперативная память Kingston DDR4 (2x32Gb) 3200мгц",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/operativnaya_pamyat_kingston_ddr4_2x32gb_3200mgts_8404312046"
+   },
+   {
+    "price": 35000,
+    "title": "DDR4 64GB 2X 32GB 3200 HX432C16FB3 kingston",
+    "date": "3 дня назад",
+    "url": "https://www.avito.ru/orenburg/tovary_dlya_kompyutera/ddr4_64gb_2x_32gb_3200_hx432c16fb3_kingston_8504505825"
+   },
+   {
+    "price": 41990,
+    "title": "Оперативная память Kingston DDR4 2x32gb (64) 3200",
+    "date": "",
+    "url": "https://www.avito.ru/voronezh/tovary_dlya_kompyutera/operativnaya_pamyat_kingston_ddr4_2x32gb_64_3200_8227130400"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=2x32GB+DDR4-3200",
+  "ts": "2026-11-29T19:20:54.026Z"
+ },
+ "2×16 ГБ DDR4-3200": {
+  "kind": "ram",
+  "query": "2x16GB DDR4-3200",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 39,
+  "ads_clean": 39,
+  "min": 8000,
+  "p25": 17062,
+  "median": 18990,
+  "p75": 19970,
+  "max": 32000,
+  "estimate": 35000,
+  "samples": [
+   {
+    "price": 18990,
+    "title": "Kingston Fury Beast DDR4 32GB (2x16GB) 3200 CL16",
+    "date": "7 дней назад",
+    "url": "https://www.avito.ru/ufa/tovary_dlya_kompyutera/kingston_fury_beast_ddr4_32gb_2x16gb_3200_cl16_8504324891"
+   },
+   {
+    "price": 19460,
+    "title": "Оперативная память ddr4 16gb 3200 kingston fury",
+    "date": "1 час назад",
+    "url": "https://www.avito.ru/yalta/tovary_dlya_kompyutera/operativnaya_pamyat_ddr4_16gb_3200_kingston_fury_8537725801"
+   },
+   {
+    "price": 12500,
+    "title": "Оперативная память Atermiter 2x16гб DDR4 3200 MHz",
+    "date": "Вчера",
+    "url": "https://www.avito.ru/putevka/tovary_dlya_kompyutera/operativnaya_pamyat_atermiter_2x16gb_ddr4_3200_mhz_8443185919"
+   },
+   {
+    "price": 17134,
+    "title": "Qiyida DDR4 2x16 гб 3200 мгц regeec",
+    "date": "6 часов назад",
+    "url": "https://www.avito.ru/matveev-kurgan/tovary_dlya_kompyutera/qiyida_ddr4_2x16_gb_3200_mgts_regeec_8580917552"
+   },
+   {
+    "price": 17577,
+    "title": "Kingston Fury Beast DDR4 32GB (2x16GB) 3200 CL16",
+    "date": "3 дня назад",
+    "url": "https://www.avito.ru/samara/tovary_dlya_kompyutera/kingston_fury_beast_ddr4_32gb_2x16gb_3200_cl16_8412387975"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=2x16GB+DDR4-3200",
+  "ts": "2026-11-29T19:21:00.695Z"
+ },
+ "Intel Core i9-10980XE": {
+  "kind": "cpu",
+  "query": "Intel Core i9-10980XE",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 7,
+  "ads_clean": 7,
+  "min": 18000,
+  "p25": 34000,
+  "median": 40000,
+  "p75": 45500,
+  "max": 52965,
+  "estimate": 55000,
+  "samples": [
+   {
+    "price": 40000,
+    "title": "Intel core i9 10980xe",
+    "date": "7 дней назад",
+    "url": "https://www.avito.ru/kazan/tovary_dlya_kompyutera/intel_core_i9_10980xe_8474613355"
+   },
+   {
+    "price": 46000,
+    "title": "Intel Core i9-10980XE",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/intel_core_i9-10980xe_7775854708"
+   },
+   {
+    "price": 18000,
+    "title": "Intel Core i9-10980XE",
+    "date": "",
+    "url": "https://www.avito.ru/saratov/tovary_dlya_kompyutera/intel_core_i9-10980xe_8402644662"
+   },
+   {
+    "price": 45000,
+    "title": "Intel core i9 10980xe",
+    "date": "",
+    "url": "https://www.avito.ru/ekaterinburg/tovary_dlya_kompyutera/intel_core_i9_10980xe_8136771767"
+   },
+   {
+    "price": 33000,
+    "title": "Процессор Intel Core i9-10980XE LGA2066",
+    "date": "",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/protsessor_intel_core_i9-10980xe_lga2066_8535697463"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Intel+Core+i9-10980XE",
+  "ts": "2026-11-29T19:19:14.995Z"
+ },
+ "Intel Xeon W-2255": {
+  "kind": "cpu",
+  "query": "Intel Xeon W-2255",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 5,
+  "ads_clean": 4,
+  "min": 42500,
+  "p25": 49625,
+  "median": 52000,
+  "p75": 52725,
+  "max": 54900,
+  "estimate": 25000,
+  "samples": [
+   {
+    "price": 42500,
+    "title": "Продам процессор Intel Хеоn W-2255",
+    "date": "4 часа назад",
+    "url": "https://www.avito.ru/amursk/tovary_dlya_kompyutera/prodam_protsessor_intel_heon_w-2255_8554536149"
+   },
+   {
+    "price": 52000,
+    "title": "Intel Xeon W-2255",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/intel_xeon_w-2255_7868091563"
+   },
+   {
+    "price": 160000,
+    "title": "Процессор Intel Xeon W-2255",
+    "date": "",
+    "url": "https://www.avito.ru/krasnoyarskiy_kray_zheleznogorsk/tovary_dlya_kompyutera/protsessor_intel_xeon_w-2255_7810549710"
+   },
+   {
+    "price": 54900,
+    "title": "Intel Xeon W-2255",
+    "date": "",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/intel_xeon_w-2255_8018409113"
+   },
+   {
+    "price": 52000,
+    "title": "Intel Xeon W-2255",
+    "date": "",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/intel_xeon_w-2255_7868881629"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Intel+Xeon+W-2255",
+  "ts": "2026-11-29T19:19:23.521Z"
+ },
+ "Intel Core i7-9800X": {
+  "kind": "cpu",
+  "query": "Intel Core i7-9800X",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 6,
+  "ads_clean": 4,
+  "min": 7500,
+  "p25": 7804,
+  "median": 8953,
+  "p75": 11248,
+  "max": 14990,
+  "estimate": 18000,
+  "samples": [
+   {
+    "price": 7500,
+    "title": "Процессор Intel Core i7 9800X",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/protsessor_intel_core_i7_9800x_8410979529"
+   },
+   {
+    "price": 7905,
+    "title": "Intel Core i7-9800X",
+    "date": "",
+    "url": "https://www.avito.ru/lyubertsy/tovary_dlya_kompyutera/intel_core_i7-9800x_8289868806"
+   },
+   {
+    "price": 14990,
+    "title": "Процессор Intel Сore i7 -9800x",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/protsessor_intel_sore_i7_-9800x_7620883718"
+   },
+   {
+    "price": 10000,
+    "title": "Процессор Intel core i7 9800x v2066",
+    "date": "",
+    "url": "https://www.avito.ru/zelenokumsk/tovary_dlya_kompyutera/protsessor_intel_core_i7_9800x_v2066_8279416917"
+   },
+   {
+    "price": 51000,
+    "title": "Комплект Asus Prime X299-A II + Intel i7 9800X",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/komplekt_asus_prime_x299-a_ii_intel_i7_9800x_8263798828"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Intel+Core+i7-9800X",
+  "ts": "2026-11-29T19:19:31.798Z"
+ },
+ "ASUS Prime X299-A": {
+  "kind": "mb",
+  "query": "ASUS Prime X299-A",
+  "status": "ok",
+  "ads_total": 49,
+  "ads_used": 16,
+  "ads_clean": 14,
+  "min": 18000,
+  "p25": 32413,
+  "median": 35947,
+  "p75": 49500,
+  "max": 65000,
+  "estimate": 20000,
+  "samples": [
+   {
+    "price": 8990,
+    "title": "Asus Prime X299-A Socket 2066",
+    "date": "",
+    "url": "https://www.avito.ru/voronezh/tovary_dlya_kompyutera/asus_prime_x299-a_socket_2066_8589116567"
+   },
+   {
+    "price": 52965,
+    "title": "Комплект asus Prime x299-A II + i9-10980XE",
+    "date": "",
+    "url": "https://www.avito.ru/yablonovskiy/tovary_dlya_kompyutera/komplekt_asus_prime_x299-a_ii_i9-10980xe_8553737530"
+   },
+   {
+    "price": 25900,
+    "title": "Материнская плата asus prime X299-A +CPU",
+    "date": "",
+    "url": "https://www.avito.ru/groznyy/tovary_dlya_kompyutera/materinskaya_plata_asus_prime_x299-a_cpu_8485222908"
+   },
+   {
+    "price": 45000,
+    "title": "Новая Asus prime x299-a ii и новый 10920x",
+    "date": "",
+    "url": "https://www.avito.ru/tula/tovary_dlya_kompyutera/novaya_asus_prime_x299-a_ii_i_novyy_10920x_8416996950"
+   },
+   {
+    "price": 51000,
+    "title": "Комплект Asus Prime X299-A II + Intel i7 9800X",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/komplekt_asus_prime_x299-a_ii_intel_i7_9800x_8263798828"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=ASUS+Prime+X299-A",
+  "ts": "2026-11-29T19:19:40.262Z"
+ },
+ "Gigabyte X299 UD4": {
+  "kind": "mb",
+  "query": "Gigabyte X299 UD4",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 4,
+  "ads_clean": 4,
+  "min": 12000,
+  "p25": 16500,
+  "median": 19250,
+  "p75": 22875,
+  "max": 30000,
+  "estimate": 15000,
+  "samples": [
+   {
+    "price": 18000,
+    "title": "Материнская плата gigabyte X299 UD4 Pro",
+    "date": "",
+    "url": "https://www.avito.ru/novorossiysk/tovary_dlya_kompyutera/materinskaya_plata_gigabyte_x299_ud4_pro_7748737693"
+   },
+   {
+    "price": 20500,
+    "title": "Комплект Gigabyte x299 ud4 и i7 7820x",
+    "date": "",
+    "url": "https://www.avito.ru/odintsovo/tovary_dlya_kompyutera/komplekt_gigabyte_x299_ud4_i_i7_7820x_8055255482"
+   },
+   {
+    "price": 12000,
+    "title": "Gigabyte x299 ud4",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/gigabyte_x299_ud4_7847946886"
+   },
+   {
+    "price": 30000,
+    "title": "Gigabyte X299 UD4 Pro",
+    "date": "",
+    "url": "https://www.avito.ru/novorossiysk/tovary_dlya_kompyutera/gigabyte_x299_ud4_pro_8274359526"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Gigabyte+X299+UD4",
+  "ts": "2026-11-29T19:19:48.587Z"
+ },
+ "4×16 ГБ DDR4-3200": {
+  "kind": "ram",
+  "query": "4x16GB DDR4-3200",
+  "status": "ok",
+  "ads_total": 42,
+  "ads_used": 7,
+  "ads_clean": 6,
+  "min": 15000,
+  "p25": 27900,
+  "median": 38500,
+  "p75": 41000,
+  "max": 60000,
+  "estimate": 20000,
+  "samples": [
+   {
+    "price": 41000,
+    "title": "Kingston fury Renegade DDR4 64GB(4x16Gb) 3200Mhz",
+    "date": "",
+    "url": "https://www.avito.ru/nizhniy_tagil/tovary_dlya_kompyutera/kingston_fury_renegade_ddr4_64gb4x16gb_3200mhz_8404752441"
+   },
+   {
+    "price": 36000,
+    "title": "Комплект X99MR9S E5 26**V4 DDR4 64 Гб 3200",
+    "date": "",
+    "url": "https://www.avito.ru/penzenskaya_oblast_bessonovka/tovary_dlya_kompyutera/komplekt_x99mr9s_e5_26v4_ddr4_64_gb_3200_8248443631"
+   },
+   {
+    "price": 60000,
+    "title": "Corsair Vengeance DDR4 - 64гб 3200мгц",
+    "date": "3 дня назад",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/corsair_vengeance_ddr4_-_64gb_3200mgts_8486636227"
+   },
+   {
+    "price": 10967,
+    "title": "Оперативная память ddr4 4x16gb 3200mhz",
+    "date": "",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/operativnaya_pamyat_ddr4_4x16gb_3200mhz_8371884395"
+   },
+   {
+    "price": 15000,
+    "title": "Оперативная память ddr4 32 gb 3200mhz",
+    "date": "7 дней назад",
+    "url": "https://www.avito.ru/krasnodar/tovary_dlya_kompyutera/operativnaya_pamyat_ddr4_32_gb_3200mhz_8585519799"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=4x16GB+DDR4-3200",
+  "ts": "2026-11-29T19:20:03.658Z"
+ },
+ "Intel Xeon E5-2680 v4": {
+  "kind": "cpu",
+  "query": "Intel Xeon E5-2680 v4",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 32,
+  "ads_clean": 24,
+  "min": 1000,
+  "p25": 1138,
+  "median": 1376,
+  "p75": 1884,
+  "max": 3500,
+  "estimate": 6000,
+  "samples": [
+   {
+    "price": 2150,
+    "title": "Процессор Intel Xeon E5-2680v4",
+    "date": "",
+    "url": "https://www.avito.ru/ekaterinburg/tovary_dlya_kompyutera/protsessor_intel_xeon_e5-2680v4_7233405339"
+   },
+   {
+    "price": 4185,
+    "title": "Xeon e5 2680v4 комплект",
+    "date": "Вчера",
+    "url": "https://www.avito.ru/pushkino/tovary_dlya_kompyutera/xeon_e5_2680v4_komplekt_8641163663"
+   },
+   {
+    "price": 70902,
+    "title": "Сервер Dell R630 8SFF 2xE5-2680v4 32GB",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/server_dell_r630_8sff_2xe5-2680v4_32gb_3449557897"
+   },
+   {
+    "price": 1600,
+    "title": "Процессор Intel Xeon E5-2680 v4",
+    "date": "3 дня назад",
+    "url": "https://www.avito.ru/chelyabinsk/tovary_dlya_kompyutera/protsessor_intel_xeon_e5-2680_v4_8578459216"
+   },
+   {
+    "price": 1000,
+    "title": "Процессор Intel Xeon E5-2680 v4, LGA2011-3",
+    "date": "",
+    "url": "https://www.avito.ru/kazan/tovary_dlya_kompyutera/protsessor_intel_xeon_e5-2680_v4_lga2011-3_8481537403"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Intel+Xeon+E5-2680+v4",
+  "ts": "2026-11-29T19:20:12.132Z"
+ },
+ "Intel Xeon E5-2690 v3": {
+  "kind": "cpu",
+  "query": "Intel Xeon E5-2690 v3",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 28,
+  "ads_clean": 14,
+  "min": 1600,
+  "p25": 2125,
+  "median": 3010,
+  "p75": 4750,
+  "max": 7000,
+  "estimate": 5000,
+  "samples": [
+   {
+    "price": 1100,
+    "title": "Процессор Intel Xeon E5 2690 v3 LGA2011-3",
+    "date": "",
+    "url": "https://www.avito.ru/novosibirsk/tovary_dlya_kompyutera/protsessor_intel_xeon_e5_2690_v3_lga2011-3_4703697306"
+   },
+   {
+    "price": 2600,
+    "title": "Процессор Intel Xeon E5-2690v3",
+    "date": "",
+    "url": "https://www.avito.ru/ekaterinburg/tovary_dlya_kompyutera/protsessor_intel_xeon_e5-2690v3_3063397195"
+   },
+   {
+    "price": 1400,
+    "title": "Процессор на пк Intel (R)xeon E5-2690v3",
+    "date": "Вчера",
+    "url": "https://www.avito.ru/bashkortostan_uchaly/tovary_dlya_kompyutera/protsessor_na_pk_intel_rxeon_e5-2690v3_8537431537"
+   },
+   {
+    "price": 1500,
+    "title": "Процессор xeon e5 2690 v3",
+    "date": "9 часов назад",
+    "url": "https://www.avito.ru/sterlitamak/tovary_dlya_kompyutera/protsessor_xeon_e5_2690_v3_8555031393"
+   },
+   {
+    "price": 3300,
+    "title": "Процессор Intel Xeon E5-2690 v3 LGA2011-3",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/protsessor_intel_xeon_e5-2690_v3_lga2011-3_8040713753"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Intel+Xeon+E5-2690+v3",
+  "ts": "2026-11-29T19:20:18.929Z"
+ },
+ "Huananzhi X99-F8D": {
+  "kind": "mb",
+  "query": "Huananzhi X99-F8D",
+  "status": "ok",
+  "ads_total": 50,
+  "ads_used": 48,
+  "ads_clean": 32,
+  "min": 8000,
+  "p25": 12000,
+  "median": 15000,
+  "p75": 16500,
+  "max": 36000,
+  "estimate": 12000,
+  "samples": [
+   {
+    "price": 14422,
+    "title": "X99 dual F8D",
+    "date": "",
+    "url": "https://www.avito.ru/samara/tovary_dlya_kompyutera/x99_dual_f8d_8463660637"
+   },
+   {
+    "price": 15980,
+    "title": "Материнская плата X99 dual F8D",
+    "date": "",
+    "url": "https://www.avito.ru/samara/tovary_dlya_kompyutera/materinskaya_plata_x99_dual_f8d_8508930943"
+   },
+   {
+    "price": 15508,
+    "title": "X99 dual F8D",
+    "date": "3 дня назад",
+    "url": "https://www.avito.ru/samara/tovary_dlya_kompyutera/x99_dual_f8d_8477863764"
+   },
+   {
+    "price": 15508,
+    "title": "X99 dual F8D",
+    "date": "",
+    "url": "https://www.avito.ru/samara/tovary_dlya_kompyutera/x99_dual_f8d_8442517464"
+   },
+   {
+    "price": 13000,
+    "title": "Плата новая huananzhi x99-f8d plus",
+    "date": "7 дней назад",
+    "url": "https://www.avito.ru/kazan/tovary_dlya_kompyutera/plata_novaya_huananzhi_x99-f8d_plus_8585532505"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=Huananzhi+X99-F8D",
+  "ts": "2026-11-29T19:20:27.172Z"
+ },
+ "ASUS X99-A": {
+  "kind": "mb",
+  "query": "ASUS X99-A",
+  "status": "ok",
+  "ads_total": 30,
+  "ads_used": 27,
+  "ads_clean": 20,
+  "min": 5000,
+  "p25": 9375,
+  "median": 12000,
+  "p75": 15000,
+  "max": 27000,
+  "estimate": 15000,
+  "samples": [
+   {
+    "price": 13000,
+    "title": "Комплект Asus x99-a + i7-5820k + башня",
+    "date": "7 дней назад",
+    "url": "https://www.avito.ru/nizhniy_novgorod/tovary_dlya_kompyutera/komplekt_asus_x99-a_i7-5820k_bashnya_8427953827"
+   },
+   {
+    "price": 65000,
+    "title": "Комплект asus X99A+2690V4+4*32GB 2133REG",
+    "date": "",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/komplekt_asus_x99a2690v4432gb_2133reg_4609179334"
+   },
+   {
+    "price": 9790,
+    "title": "Asus X99-A Socket 2011v3",
+    "date": "",
+    "url": "https://www.avito.ru/voronezh/tovary_dlya_kompyutera/asus_x99-a_socket_2011v3_7355434541"
+   },
+   {
+    "price": 37000,
+    "title": "Сборка на 2011v3 E5 2699v4 / Asus X99 / 64GB DDR4",
+    "date": "",
+    "url": "https://www.avito.ru/kemerovo/tovary_dlya_kompyutera/sborka_na_2011v3_e5_2699v4_asus_x99_64gb_ddr4_8446205074"
+   },
+   {
+    "price": 9500,
+    "title": "Asus X99A rev1.01",
+    "date": "",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/asus_x99a_rev1.01_8436048814"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=ASUS+X99-A",
+  "ts": "2026-11-29T19:20:33.915Z"
+ },
+ "4×32 ГБ DDR4-2666": {
+  "kind": "ram",
+  "query": "4x32GB DDR4-2666",
+  "status": "ok",
+  "ads_total": 27,
+  "ads_used": 5,
+  "ads_clean": 5,
+  "min": 265600,
+  "p25": 272400,
+  "median": 291200,
+  "p75": 306900,
+  "max": 364900,
+  "estimate": 38000,
+  "samples": [
+   {
+    "price": 291200,
+    "title": "Сервер dell R740xd2 2xGold 6130 4x32GB 2666V 2x1100W",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/server_dell_r740xd2_2xgold_6130_4x32gb_2666v_2x1100w_4676216994"
+   },
+   {
+    "price": 265600,
+    "title": "Сервер HP DL380 Gen10 8xSFF 2xGold 6138 4x32GB 2666V HPE 2x800W",
+    "date": "",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/server_hp_dl380_gen10_8xsff_2xgold_6138_4x32gb_2666v_hpe_2x800w_8074268685"
+   },
+   {
+    "price": 364900,
+    "title": "Сервер HPE DL380 Gen10 2xGold 6130 4x32GB 2666V HP 2x800W",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/server_hpe_dl380_gen10_2xgold_6130_4x32gb_2666v_hp_2x800w_7331845879"
+   },
+   {
+    "price": 272400,
+    "title": "Сервер HPE DL360 Gen10 8xSFF 2xGold 6154 4x32GB 2666V HPE 2x800W",
+    "date": "",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/server_hpe_dl360_gen10_8xsff_2xgold_6154_4x32gb_2666v_hpe_2x800w_8074487041"
+   },
+   {
+    "price": 306900,
+    "title": "Сервер HP DL380 Gen10 8xSFF 2xGold 6154 4x32GB 2666V HPE 2x800W",
+    "date": "",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/server_hp_dl380_gen10_8xsff_2xgold_6154_4x32gb_2666v_hpe_2x800w_8073966960"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=4x32GB+DDR4-2666",
+  "ts": "2026-11-29T19:20:40.665Z"
+ },
+ "4×16 ГБ DDR4-2666": {
+  "kind": "ram",
+  "query": "4x16GB DDR4-2666",
+  "status": "ok",
+  "ads_total": 31,
+  "ads_used": 17,
+  "ads_clean": 15,
+  "min": 152000,
+  "p25": 197450,
+  "median": 266700,
+  "p75": 283100,
+  "max": 323800,
+  "estimate": 18000,
+  "samples": [
+   {
+    "price": 35888,
+    "title": "DDR4 ECC REG 64gb 2666 hmaa8GL7AMR4N",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/ddr4_ecc_reg_64gb_2666_hmaa8gl7amr4n_7976702954"
+   },
+   {
+    "price": 158300,
+    "title": "Сервер HP DL360 Gen10 2xGold 6138 4x16GB 2666V HP 500W",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/server_hp_dl360_gen10_2xgold_6138_4x16gb_2666v_hp_500w_3172245356"
+   },
+   {
+    "price": 152000,
+    "title": "Сервер HP DL360 Gen10 2xSilver 4110 4x16GB 2666V HP 500W",
+    "date": "",
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/server_hp_dl360_gen10_2xsilver_4110_4x16gb_2666v_hp_500w_8455329378"
+   },
+   {
+    "price": 9999,
+    "title": "Серверная Много Разной DDR4 2666 2400 2133 Ecc Reg",
+    "date": "",
+    "url": "https://www.avito.ru/anapa/tovary_dlya_kompyutera/servernaya_mnogo_raznoy_ddr4_2666_2400_2133_ecc_reg_8515109380"
+   },
+   {
+    "price": 277500,
+    "title": "Сервер dell R740xd 12xLFF 2xGold 5120 4x16GB 2666V 2x750W",
+    "date": "",
+    "url": "https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/server_dell_r740xd_12xlff_2xgold_5120_4x16gb_2666v_2x750w_8074570135"
+   }
+  ],
+  "url": "https://www.avito.ru/all/tovary_dlya_kompyutera?q=4x16GB+DDR4-2666",
+  "ts": "2026-11-29T19:20:47.354Z"
  }
 }
