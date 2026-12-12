@@ -10,15 +10,15 @@ const DB = {
    "slots": 2,
    "comp": 0.72,
    "shop": 0,
-   "avito": 49000,
+   "avito": 56990,
    "note": "Авито 45–65 тыс (ориентир); карта модифицированная",
    "vendor": "NVIDIA",
    "arch": "Turing",
    "kStrata": 0.58,
-   "price": 49000,
-   "avitoN": 35,
-   "avitoMin": 23000,
-   "avitoMax": 120000,
+   "price": 56990,
+   "avitoN": 41,
+   "avitoMin": 25000,
+   "avitoMax": 135000,
    "avitoUrl": "https://www.avito.ru/rossiya?q=RTX%202080%20Ti%2022GB"
   },
   {
@@ -30,15 +30,15 @@ const DB = {
    "slots": 2,
    "comp": 0.45,
    "shop": 0,
-   "avito": 33500,
+   "avito": 35000,
    "note": "Авито 20–28 тыс (ориентир)",
    "vendor": "NVIDIA",
    "arch": "Ampere",
    "kStrata": 0.88,
-   "price": 33500,
-   "avitoN": 43,
-   "avitoMin": 25000,
-   "avitoMax": 51818,
+   "price": 35000,
+   "avitoN": 46,
+   "avitoMin": 20000,
+   "avitoMax": 44990,
    "avitoUrl": "https://www.avito.ru/rossiya?q=RTX%203060%2012GB"
   },
   {
@@ -50,15 +50,15 @@ const DB = {
    "slots": 2,
    "comp": 0.7,
    "shop": 0,
-   "avito": 37050,
+   "avito": 35000,
    "note": "Авито 28–35 тыс (ориентир)",
    "vendor": "NVIDIA",
    "arch": "Ampere",
    "kStrata": 0.88,
-   "price": 37050,
-   "avitoN": 46,
-   "avitoMin": 24900,
-   "avitoMax": 46000,
+   "price": 35000,
+   "avitoN": 48,
+   "avitoMin": 16483,
+   "avitoMax": 44990,
    "avitoUrl": "https://www.avito.ru/rossiya?q=RTX%203070%208GB"
   },
   {
@@ -70,14 +70,14 @@ const DB = {
    "slots": 2,
    "comp": 0.95,
    "shop": 0,
-   "avito": 49990,
+   "avito": 50000,
    "note": "Авито 35–45 тыс (ориентир)",
    "vendor": "NVIDIA",
    "arch": "Ampere",
    "kStrata": 0.88,
-   "price": 49990,
-   "avitoN": 45,
-   "avitoMin": 39995,
+   "price": 50000,
+   "avitoN": 48,
+   "avitoMin": 22000,
    "avitoMax": 86000,
    "avitoUrl": "https://www.avito.ru/rossiya?q=RTX%203080%2010GB"
   },
@@ -90,15 +90,15 @@ const DB = {
    "slots": 2,
    "comp": 1.05,
    "shop": 0,
-   "avito": 62750,
+   "avito": 64783,
    "note": "Авито 45–55 тыс (ориентир)",
    "vendor": "NVIDIA",
    "arch": "Ampere",
    "kStrata": 0.88,
-   "price": 62750,
+   "price": 64783,
    "avitoN": 48,
-   "avitoMin": 40000,
-   "avitoMax": 76500,
+   "avitoMin": 43000,
+   "avitoMax": 97000,
    "avitoUrl": "https://www.avito.ru/rossiya?q=RTX%203080%20Ti%2012GB"
   },
   {
@@ -110,15 +110,15 @@ const DB = {
    "slots": 2,
    "comp": 1.0,
    "shop": 146793,
-   "avito": 139945,
+   "avito": 139500,
    "note": "g-race 146 793 ₽ (нал.); Авито 55–90 тыс",
    "vendor": "NVIDIA",
    "arch": "Ampere",
    "kStrata": 0.88,
-   "price": 139945,
-   "avitoN": 42,
-   "avitoMin": 89900,
-   "avitoMax": 160000,
+   "price": 139500,
+   "avitoN": 48,
+   "avitoMin": 95000,
+   "avitoMax": 165000,
    "avitoUrl": "https://www.avito.ru/rossiya?q=RTX%203090%2024GB"
   },
   {
@@ -130,15 +130,15 @@ const DB = {
    "slots": 3,
    "comp": 1.15,
    "shop": 0,
-   "avito": 160000,
+   "avito": 149999,
    "note": "Авито 80–100 тыс (ориентир)",
    "vendor": "NVIDIA",
    "arch": "Ampere",
    "kStrata": 0.88,
-   "price": 160000,
-   "avitoN": 25,
-   "avitoMin": 100000,
-   "avitoMax": 250000,
+   "price": 149999,
+   "avitoN": 43,
+   "avitoMin": 110000,
+   "avitoMax": 200000,
    "avitoUrl": "https://www.avito.ru/rossiya?q=RTX%203090%20Ti%2024GB"
   },
   {
@@ -150,15 +150,15 @@ const DB = {
    "slots": 2,
    "comp": 0.55,
    "shop": 0,
-   "avito": 64995,
+   "avito": 73000,
    "note": "Авито 40–50 тыс (ориентир)",
    "vendor": "NVIDIA",
    "arch": "Ada",
    "kStrata": 1.0,
-   "price": 64995,
-   "avitoN": 38,
-   "avitoMin": 41900,
-   "avitoMax": 117848,
+   "price": 73000,
+   "avitoN": 41,
+   "avitoMin": 30000,
+   "avitoMax": 82000,
    "avitoUrl": "https://www.avito.ru/rossiya?q=RTX%204060%20Ti%2016GB"
   },
   {
@@ -170,15 +170,15 @@ const DB = {
    "slots": 2,
    "comp": 0.95,
    "shop": 0,
-   "avito": 75000,
+   "avito": 79995,
    "note": "Авито 60–70 тыс (ориентир)",
    "vendor": "NVIDIA",
    "arch": "Ada",
    "kStrata": 1.0,
-   "price": 75000,
-   "avitoN": 43,
+   "price": 79995,
+   "avitoN": 50,
    "avitoMin": 55000,
-   "avitoMax": 99990,
+   "avitoMax": 100000,
    "avitoUrl": "https://www.avito.ru/rossiya?q=RTX%204070%2012GB"
   },
   {
@@ -190,15 +190,15 @@ const DB = {
    "slots": 3,
    "comp": 1.2,
    "shop": 0,
-   "avito": 117793,
+   "avito": 116250,
    "note": "Авито 75–85 тыс (ориентир)",
    "vendor": "NVIDIA",
    "arch": "Ada",
    "kStrata": 1.0,
-   "price": 117793,
-   "avitoN": 46,
-   "avitoMin": 70000,
-   "avitoMax": 150000,
+   "price": 116250,
+   "avitoN": 45,
+   "avitoMin": 55000,
+   "avitoMax": 140000,
    "avitoUrl": "https://www.avito.ru/rossiya?q=RTX%204070%20Ti%20Super%2016GB"
   },
   {
@@ -216,9 +216,9 @@ const DB = {
    "arch": "Ada",
    "kStrata": 1.0,
    "price": 145000,
-   "avitoN": 41,
-   "avitoMin": 120000,
-   "avitoMax": 240000,
+   "avitoN": 32,
+   "avitoMin": 125000,
+   "avitoMax": 180000,
    "avitoUrl": "https://www.avito.ru/rossiya?q=RTX%204080%20Super%2016GB"
   },
   {
@@ -230,13 +230,13 @@ const DB = {
    "slots": 3,
    "comp": 1.6,
    "shop": 403630,
-   "avito": 310000,
+   "avito": 305000,
    "note": "g-race 403 630 ₽; Авито 150–220 тыс",
    "vendor": "NVIDIA",
    "arch": "Ada",
    "kStrata": 1.0,
-   "price": 310000,
-   "avitoN": 37,
+   "price": 305000,
+   "avitoN": 29,
    "avitoMin": 120000,
    "avitoMax": 524700,
    "avitoUrl": "https://www.avito.ru/rossiya?q=RTX%204090%2024GB"
@@ -250,15 +250,15 @@ const DB = {
    "slots": 3,
    "comp": 1.45,
    "shop": 0,
-   "avito": 159485,
+   "avito": 156990,
    "note": "Авито 100–120 тыс (ориентир)",
    "vendor": "NVIDIA",
    "arch": "Blackwell",
    "kStrata": 1.15,
-   "price": 159485,
-   "avitoN": 48,
-   "avitoMin": 103250,
-   "avitoMax": 217033,
+   "price": 156990,
+   "avitoN": 49,
+   "avitoMin": 100000,
+   "avitoMax": 184999,
    "avitoUrl": "https://www.avito.ru/rossiya?q=RTX%205070%20Ti%2016GB"
   },
   {
@@ -276,9 +276,9 @@ const DB = {
    "arch": "Blackwell",
    "kStrata": 1.15,
    "price": 85000,
-   "avitoN": 48,
-   "avitoMin": 59900,
-   "avitoMax": 110000,
+   "avitoN": 47,
+   "avitoMin": 48000,
+   "avitoMax": 105999,
    "avitoUrl": "https://www.avito.ru/rossiya?q=RTX%205060%20Ti%2016GB"
   },
   {
@@ -290,14 +290,14 @@ const DB = {
    "slots": 3,
    "comp": 1.65,
    "shop": 0,
-   "avito": 199990,
+   "avito": 201000,
    "note": "Авито 130–150 тыс (ориентир)",
    "vendor": "NVIDIA",
    "arch": "Blackwell",
    "kStrata": 1.15,
-   "price": 199990,
-   "avitoN": 49,
-   "avitoMin": 129990,
+   "price": 201000,
+   "avitoN": 47,
+   "avitoMin": 117320,
    "avitoMax": 260000,
    "avitoUrl": "https://www.avito.ru/rossiya?q=RTX%205080%2016GB"
   },
@@ -310,15 +310,15 @@ const DB = {
    "slots": 3,
    "comp": 2.2,
    "shop": 935000,
-   "avito": 644995,
+   "avito": 689950,
    "note": "RoyalPC СПб 935 000 ₽; Авито 700–850 тыс",
    "vendor": "NVIDIA",
    "arch": "Blackwell",
    "kStrata": 1.15,
-   "price": 644995,
-   "avitoN": 44,
-   "avitoMin": 380000,
-   "avitoMax": 1491750,
+   "price": 689950,
+   "avitoN": 42,
+   "avitoMin": 319990,
+   "avitoMax": 1217000,
    "avitoUrl": "https://www.avito.ru/rossiya?q=RTX%205090%2032GB"
   },
   {
@@ -330,13 +330,13 @@ const DB = {
    "slots": 1,
    "comp": 0.85,
    "shop": 0,
-   "avito": 105500,
+   "avito": 104999,
    "note": "Авито 80–100 тыс (ориентир)",
    "vendor": "NVIDIA",
    "arch": "Ampere",
    "kStrata": 0.88,
-   "price": 105500,
-   "avitoN": 20,
+   "price": 104999,
+   "avitoN": 15,
    "avitoMin": 78000,
    "avitoMax": 239444,
    "avitoUrl": "https://www.avito.ru/rossiya?q=RTX%20A4000%2016GB"
@@ -350,15 +350,15 @@ const DB = {
    "slots": 2,
    "comp": 1.1,
    "shop": 0,
-   "avito": 120000,
+   "avito": 155000,
    "note": "Авито 110–130 тыс (ориентир)",
    "vendor": "NVIDIA",
    "arch": "Ampere",
    "kStrata": 0.88,
-   "price": 120000,
-   "avitoN": 0,
-   "avitoMin": null,
-   "avitoMax": null,
+   "price": 155000,
+   "avitoN": 5,
+   "avitoMin": 130000,
+   "avitoMax": 184999,
    "avitoUrl": "https://www.avito.ru/rossiya?q=RTX%20A4500%2020GB"
   },
   {
@@ -370,15 +370,15 @@ const DB = {
    "slots": 2,
    "comp": 1.3,
    "shop": 0,
-   "avito": 285500,
+   "avito": 294000,
    "note": "Авито 150–180 тыс (ориентир)",
    "vendor": "NVIDIA",
    "arch": "Ampere",
    "kStrata": 0.88,
-   "price": 285500,
-   "avitoN": 16,
-   "avitoMin": 147000,
-   "avitoMax": 539400,
+   "price": 294000,
+   "avitoN": 21,
+   "avitoMin": 195000,
+   "avitoMax": 487300,
    "avitoUrl": "https://www.avito.ru/rossiya?q=RTX%20A5000%2024GB"
   },
   {
@@ -390,14 +390,14 @@ const DB = {
    "slots": 2,
    "comp": 1.55,
    "shop": 558408,
-   "avito": 554000,
+   "avito": 550000,
    "note": "g-race 558 408 ₽ (б/у); Авито 350–450 тыс",
    "vendor": "NVIDIA",
    "arch": "Ampere",
    "kStrata": 0.88,
-   "price": 554000,
+   "price": 550000,
    "avitoN": 21,
-   "avitoMin": 400000,
+   "avitoMin": 330000,
    "avitoMax": 955300,
    "avitoUrl": "https://www.avito.ru/rossiya?q=RTX%20A6000%2048GB"
   },
@@ -410,15 +410,15 @@ const DB = {
    "slots": 2,
    "comp": 1.9,
    "shop": 0,
-   "avito": 954800,
+   "avito": 952550,
    "note": "Авито 550–650 тыс (ориентир)",
    "vendor": "NVIDIA",
    "arch": "Ada",
    "kStrata": 1.0,
-   "price": 954800,
-   "avitoN": 15,
-   "avitoMin": 845000,
-   "avitoMax": 1427145,
+   "price": 952550,
+   "avitoN": 18,
+   "avitoMin": 789824,
+   "avitoMax": 1500000,
    "avitoUrl": "https://www.avito.ru/rossiya?q=RTX%206000%20Ada%2048GB"
   },
   {
@@ -450,15 +450,15 @@ const DB = {
    "slots": 2,
    "comp": 3.0,
    "shop": 2575000,
-   "avito": 1699450,
+   "avito": 2449999,
    "note": "gpumall от 2 575 000 ₽",
    "vendor": "NVIDIA",
    "arch": "Blackwell",
    "kStrata": 1.15,
-   "price": 1699450,
-   "avitoN": 36,
-   "avitoMin": 950000,
-   "avitoMax": 2898000,
+   "price": 2449999,
+   "avitoN": 43,
+   "avitoMin": 980000,
+   "avitoMax": 2900000,
    "avitoUrl": "https://www.avito.ru/rossiya?q=RTX%20PRO%206000%20Blackwell%2096GB"
   },
   {
@@ -476,9 +476,9 @@ const DB = {
    "arch": "RDNA4",
    "kStrata": 1.0,
    "price": 250000,
-   "avitoN": 23,
-   "avitoMin": 210000,
-   "avitoMax": 354990,
+   "avitoN": 26,
+   "avitoMin": 214000,
+   "avitoMax": 410243,
    "avitoUrl": "https://www.avito.ru/rossiya?q=Radeon%20AI%20PRO%20R9700%2032GB"
   },
   {
@@ -490,15 +490,15 @@ const DB = {
    "slots": 3,
    "comp": 1.35,
    "shop": 0,
-   "avito": 119500,
+   "avito": 110000,
    "note": "Авито 85–95 тыс (ориентир)",
    "vendor": "AMD",
    "arch": "RDNA3",
    "kStrata": 0.95,
-   "price": 119500,
-   "avitoN": 12,
-   "avitoMin": 80000,
-   "avitoMax": 155000,
+   "price": 110000,
+   "avitoN": 18,
+   "avitoMin": 58000,
+   "avitoMax": 166666,
    "avitoUrl": "https://www.avito.ru/rossiya?q=Radeon%20RX%207900%20XTX%2024GB"
   },
   {
@@ -510,15 +510,15 @@ const DB = {
    "slots": 2,
    "comp": 0.38,
    "shop": 0,
-   "avito": 37000,
+   "avito": 18279,
    "note": "Vega 20, 32 ГБ HBM2, ROCm; б/у, без майнинга",
    "vendor": "AMD",
    "arch": "Vega",
    "kStrata": 0.45,
-   "price": 37000,
-   "avitoN": 0,
-   "avitoMin": null,
-   "avitoMax": null,
+   "price": 18279,
+   "avitoN": 6,
+   "avitoMin": 12090,
+   "avitoMax": 21390,
    "avitoUrl": "https://www.avito.ru/rossiya?q=Radeon%20Instinct%20MI50%2032GB"
   },
   {
@@ -530,15 +530,15 @@ const DB = {
    "slots": 2,
    "comp": 0.38,
    "shop": 0,
-   "avito": 22000,
+   "avito": 17568,
    "note": "Vega 20, 16 ГБ HBM2, ROCm; б/у",
    "vendor": "AMD",
    "arch": "Vega",
    "kStrata": 0.45,
-   "price": 22000,
-   "avitoN": 0,
-   "avitoMin": null,
-   "avitoMax": null,
+   "price": 17568,
+   "avitoN": 7,
+   "avitoMin": 12090,
+   "avitoMax": 21390,
    "avitoUrl": "https://www.avito.ru/rossiya?q=Radeon%20Instinct%20MI50%2016GB"
   },
   {
@@ -590,15 +590,15 @@ const DB = {
    "slots": 3,
    "comp": 1.15,
    "shop": 0,
-   "avito": 89950,
+   "avito": 100000,
    "note": "Авито 65–75 тыс (ориентир)",
    "vendor": "AMD",
    "arch": "RDNA3",
    "kStrata": 0.95,
-   "price": 89950,
-   "avitoN": 18,
+   "price": 100000,
+   "avitoN": 21,
    "avitoMin": 40000,
-   "avitoMax": 119000,
+   "avitoMax": 150000,
    "avitoUrl": "https://www.avito.ru/rossiya?q=Radeon%20RX%207900%20XT%2020GB"
   },
   {
@@ -610,15 +610,15 @@ const DB = {
    "slots": 3,
    "comp": 1.3,
    "shop": 0,
-   "avito": 107995,
+   "avito": 109990,
    "note": "Авито 80–90 тыс (ориентир)",
    "vendor": "AMD",
    "arch": "RDNA4",
    "kStrata": 1.0,
-   "price": 107995,
-   "avitoN": 50,
-   "avitoMin": 70990,
-   "avitoMax": 154999,
+   "price": 109990,
+   "avitoN": 49,
+   "avitoMin": 69990,
+   "avitoMax": 129990,
    "avitoUrl": "https://www.avito.ru/rossiya?q=Radeon%20RX%209070%20XT%2016GB"
   },
   {
@@ -630,15 +630,15 @@ const DB = {
    "slots": 2,
    "comp": 0.5,
    "shop": 0,
-   "avito": 43327,
+   "avito": 45000,
    "note": "Авито 28–35 тыс (ориентир)",
    "vendor": "Intel",
    "arch": "Alchemist",
    "kStrata": 0.5,
-   "price": 43327,
+   "price": 45000,
    "avitoN": 17,
-   "avitoMin": 25000,
-   "avitoMax": 70000,
+   "avitoMin": 37000,
+   "avitoMax": 71400,
    "avitoUrl": "https://www.avito.ru/rossiya?q=Arc%20A770%2016GB"
   },
   {
@@ -650,15 +650,15 @@ const DB = {
    "slots": 2,
    "comp": 0.55,
    "shop": 0,
-   "avito": 42000,
+   "avito": 43000,
    "note": "Авито 32–38 тыс (ориентир)",
    "vendor": "Intel",
    "arch": "Battlemage",
    "kStrata": 0.6,
-   "price": 42000,
-   "avitoN": 21,
-   "avitoMin": 28000,
-   "avitoMax": 59999,
+   "price": 43000,
+   "avitoN": 29,
+   "avitoMin": 25000,
+   "avitoMax": 53999,
    "avitoUrl": "https://www.avito.ru/rossiya?q=Arc%20B580%2012GB"
   },
   {
@@ -670,15 +670,15 @@ const DB = {
    "slots": 2,
    "comp": 0.6,
    "shop": 64593,
-   "avito": 77999,
+   "avito": 79900,
    "note": "g-race 64 593 ₽; Авито 40–55 тыс",
    "vendor": "NVIDIA",
    "arch": "Volta",
    "kStrata": 0.6,
-   "price": 77999,
-   "avitoN": 39,
-   "avitoMin": 42000,
-   "avitoMax": 155000,
+   "price": 79900,
+   "avitoN": 37,
+   "avitoMin": 32999,
+   "avitoMax": 108000,
    "avitoUrl": "https://www.avito.ru/rossiya?q=Tesla%20V100%2032GB"
   },
   {
@@ -690,14 +690,14 @@ const DB = {
    "slots": 2,
    "comp": 0.4,
    "shop": 0,
-   "avito": 13000,
+   "avito": 19710,
    "note": "Авито 20–30 тыс (ориентир)",
    "vendor": "NVIDIA",
    "arch": "Pascal",
    "kStrata": 0.35,
-   "price": 13000,
-   "avitoN": 25,
-   "avitoMin": 10000,
+   "price": 19710,
+   "avitoN": 16,
+   "avitoMin": 12500,
    "avitoMax": 35000,
    "avitoUrl": "https://www.avito.ru/rossiya?q=Tesla%20P100%2016GB"
   },
@@ -716,9 +716,9 @@ const DB = {
    "arch": "Pascal",
    "kStrata": 0.35,
    "price": 24500,
-   "avitoN": 16,
-   "avitoMin": 19000,
-   "avitoMax": 38000,
+   "avitoN": 8,
+   "avitoMin": 20000,
+   "avitoMax": 43190,
    "avitoUrl": "https://www.avito.ru/rossiya?q=Tesla%20P40%2024GB"
   },
   {
@@ -730,14 +730,14 @@ const DB = {
    "slots": 1,
    "comp": 0.25,
    "shop": 0,
-   "avito": 74400,
+   "avito": 74975,
    "note": "Авито 35–45 тыс (ориентир)",
    "vendor": "NVIDIA",
    "arch": "Turing",
    "kStrata": 0.58,
-   "price": 74400,
-   "avitoN": 19,
-   "avitoMin": 50000,
+   "price": 74975,
+   "avitoN": 20,
+   "avitoMin": 49999,
    "avitoMax": 178400,
    "avitoUrl": "https://www.avito.ru/rossiya?q=Tesla%20T4%2016GB"
   }
@@ -759,12 +759,12 @@ const DB = {
      "ch": 8,
      "bw": 139,
      "tdp": 180,
-     "price": 21800,
+     "price": 21130,
      "src": "sale-server, б/у",
      "platform": "SP3",
      "avitoUrl": "https://www.avito.ru/rossiya?q=AMD%20EPYC%207402",
-     "avitoN": 20,
-     "min": 9300
+     "avitoN": 14,
+     "min": 9090
     },
     {
      "name": "AMD EPYC 7452",
@@ -772,12 +772,12 @@ const DB = {
      "ch": 8,
      "bw": 139,
      "tdp": 155,
-     "price": 18000,
+     "price": 20000,
      "src": "Авито (ориентир), опора Maya #165",
      "platform": "SP3",
      "avitoUrl": "https://www.avito.ru/rossiya?q=AMD%20EPYC%207452",
-     "avitoN": 9,
-     "min": 11900
+     "avitoN": 8,
+     "min": 9900
     },
     {
      "name": "AMD EPYC 7443",
@@ -785,11 +785,11 @@ const DB = {
      "ch": 8,
      "bw": 139,
      "tdp": 200,
-     "price": 55000,
+     "price": 52000,
      "src": "srv-trade",
      "platform": "SP3",
      "avitoUrl": "https://www.avito.ru/rossiya?q=AMD%20EPYC%207443",
-     "avitoN": 12,
+     "avitoN": 9,
      "min": 25000
     },
     {
@@ -798,12 +798,12 @@ const DB = {
      "ch": 8,
      "bw": 139,
      "tdp": 180,
-     "price": 46238,
+     "price": 31495,
      "src": "srv-trade",
      "platform": "SP3",
      "avitoUrl": "https://www.avito.ru/rossiya?q=AMD%20EPYC%207502P",
-     "avitoN": 0,
-     "min": null
+     "avitoN": 6,
+     "min": 26000
     },
     {
      "name": "AMD EPYC 7543",
@@ -811,12 +811,12 @@ const DB = {
      "ch": 8,
      "bw": 139,
      "tdp": 225,
-     "price": 70000,
+     "price": 68123,
      "src": "srv-trade",
      "platform": "SP3",
      "avitoUrl": "https://www.avito.ru/rossiya?q=AMD%20EPYC%207543",
-     "avitoN": 15,
-     "min": 57000
+     "avitoN": 10,
+     "min": 64950
     },
     {
      "name": "AMD EPYC 7702P",
@@ -838,23 +838,23 @@ const DB = {
      "ram": "DDR4",
      "ramSlots": 8,
      "slots": 7,
-     "price": 81841,
+     "price": 70000,
      "src": "chipdip; 5×x16 + 2×x8",
      "platform": "SP3",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Supermicro%20H12SSL-I-B",
-     "avitoN": 42,
-     "min": 35000
+     "avitoN": 11,
+     "min": 41500
     },
     {
      "name": "Supermicro H12SSL-NT",
      "ram": "DDR4",
      "ramSlots": 8,
      "slots": 7,
-     "price": 89325,
+     "price": 70000,
      "src": "srv-trade; 2×10GbE",
      "platform": "SP3",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Supermicro%20H12SSL-NT",
-     "avitoN": 40,
+     "avitoN": 16,
      "min": 37000
     },
     {
@@ -925,12 +925,12 @@ const DB = {
      "ch": 2,
      "bw": 90,
      "tdp": 170,
-     "price": 52990,
+     "price": 51403,
      "src": "chipdip",
      "platform": "AM5",
      "avitoUrl": "https://www.avito.ru/rossiya?q=AMD%20Ryzen%209%209950X3D",
-     "avitoN": 43,
-     "min": 27000
+     "avitoN": 34,
+     "min": 22500
     },
     {
      "name": "AMD Ryzen 9 9950X",
@@ -938,12 +938,12 @@ const DB = {
      "ch": 2,
      "bw": 90,
      "tdp": 170,
-     "price": 44530,
+     "price": 46194,
      "src": "chipdip",
      "platform": "AM5",
      "avitoUrl": "https://www.avito.ru/rossiya?q=AMD%20Ryzen%209%209950X",
-     "avitoN": 48,
-     "min": 27000
+     "avitoN": 42,
+     "min": 22500
     },
     {
      "name": "AMD Ryzen 9 7950X",
@@ -951,12 +951,12 @@ const DB = {
      "ch": 2,
      "bw": 88,
      "tdp": 170,
-     "price": 30000,
+     "price": 28945,
      "src": "Авито (ориентир)",
      "platform": "AM5",
      "avitoUrl": "https://www.avito.ru/rossiya?q=AMD%20Ryzen%209%207950X",
      "avitoN": 42,
-     "min": 12749
+     "min": 20000
     },
     {
      "name": "AMD Ryzen 9 7900X",
@@ -964,11 +964,11 @@ const DB = {
      "ch": 2,
      "bw": 88,
      "tdp": 170,
-     "price": 23500,
+     "price": 25000,
      "src": "Авито (ориентир)",
      "platform": "AM5",
      "avitoUrl": "https://www.avito.ru/rossiya?q=AMD%20Ryzen%209%207900X",
-     "avitoN": 41,
+     "avitoN": 37,
      "min": 10000
     }
    ],
@@ -978,36 +978,36 @@ const DB = {
      "ram": "DDR5",
      "ramSlots": 4,
      "slots": 3,
-     "price": 48990,
+     "price": 61000,
      "src": "chipdip; 2 GPU в x8/x8",
      "platform": "AM5",
      "avitoUrl": "https://www.avito.ru/rossiya?q=ASUS%20ProArt%20X870E-Creator",
-     "avitoN": 15,
-     "min": 31500
+     "avitoN": 26,
+     "min": 33000
     },
     {
      "name": "Gigabyte X870E Aorus Master",
      "ram": "DDR5",
      "ramSlots": 4,
      "slots": 2,
-     "price": 51043,
+     "price": 33400,
      "src": "chipdip",
      "platform": "AM5",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Gigabyte%20X870E%20Aorus%20Master",
-     "avitoN": 34,
-     "min": 31500
+     "avitoN": 44,
+     "min": 18000
     },
     {
      "name": "ASUS TUF B650-PLUS",
      "ram": "DDR5",
      "ramSlots": 4,
      "slots": 2,
-     "price": 14000,
+     "price": 11250,
      "src": "Авито (ориентир)",
      "platform": "AM5",
      "avitoUrl": "https://www.avito.ru/rossiya?q=ASUS%20TUF%20B650-PLUS",
-     "avitoN": 37,
-     "min": 8400
+     "avitoN": 39,
+     "min": 7500
     }
    ],
    "rams": [
@@ -1053,12 +1053,12 @@ const DB = {
      "ch": 2,
      "bw": 90,
      "tdp": 250,
-     "price": 39620,
+     "price": 37250,
      "src": "Авито (ориентир)",
      "platform": "LGA1851",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Core%20Ultra%209%20285K",
-     "avitoN": 44,
-     "min": 31312
+     "avitoN": 42,
+     "min": 25200
     },
     {
      "name": "Intel Core Ultra 7 265K",
@@ -1066,12 +1066,12 @@ const DB = {
      "ch": 2,
      "bw": 90,
      "tdp": 250,
-     "price": 24245,
+     "price": 20500,
      "src": "Авито (ориентир)",
      "platform": "LGA1851",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Core%20Ultra%207%20265K",
-     "avitoN": 44,
-     "min": 13900
+     "avitoN": 35,
+     "min": 16000
     },
     {
      "name": "Intel Core Ultra 5 245K",
@@ -1079,12 +1079,12 @@ const DB = {
      "ch": 2,
      "bw": 90,
      "tdp": 160,
-     "price": 16000,
+     "price": 15000,
      "src": "Авито (ориентир)",
      "platform": "LGA1851",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Core%20Ultra%205%20245K",
-     "avitoN": 43,
-     "min": 9690
+     "avitoN": 45,
+     "min": 11050
     }
    ],
    "mbs": [
@@ -1105,24 +1105,24 @@ const DB = {
      "ram": "DDR5",
      "ramSlots": 4,
      "slots": 3,
-     "price": 71568,
+     "price": 25600,
      "src": "Авито (ориентир)",
      "platform": "LGA1851",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Gigabyte%20Z890%20Aorus%20Master",
-     "avitoN": 5,
-     "min": 49990
+     "avitoN": 13,
+     "min": 19500
     },
     {
      "name": "ASUS TUF Z890-PLUS",
      "ram": "DDR5",
      "ramSlots": 4,
      "slots": 3,
-     "price": 26440,
+     "price": 25990,
      "src": "Авито (ориентир)",
      "platform": "LGA1851",
      "avitoUrl": "https://www.avito.ru/rossiya?q=ASUS%20TUF%20Z890-PLUS",
-     "avitoN": 16,
-     "min": 19065
+     "avitoN": 15,
+     "min": 18650
     }
    ],
    "rams": [
@@ -1168,12 +1168,12 @@ const DB = {
      "ch": 2,
      "bw": 85,
      "tdp": 253,
-     "price": 37500,
+     "price": 33000,
      "src": "Авито (ориентир)",
      "platform": "LGA1700",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Core%20i9-14900K",
      "avitoN": 39,
-     "min": 21136
+     "min": 19000
     },
     {
      "name": "Intel Core i7-14700K",
@@ -1194,12 +1194,12 @@ const DB = {
      "ch": 2,
      "bw": 80,
      "tdp": 181,
-     "price": 20900,
+     "price": 19975,
      "src": "Авито (ориентир)",
      "platform": "LGA1700",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Core%20i5-14600K",
-     "avitoN": 34,
-     "min": 12900
+     "avitoN": 38,
+     "min": 12000
     }
    ],
    "mbs": [
@@ -1220,12 +1220,12 @@ const DB = {
      "ram": "DDR4",
      "ramSlots": 4,
      "slots": 3,
-     "price": 24000,
+     "price": 12562,
      "src": "Авито (ориентир)",
      "platform": "LGA1700",
      "avitoUrl": "https://www.avito.ru/rossiya?q=MSI%20MAG%20Z790%20Tomahawk%20DDR4",
-     "avitoN": 35,
-     "min": 11815
+     "avitoN": 43,
+     "min": 5499
     }
    ],
    "rams": [
@@ -1284,11 +1284,11 @@ const DB = {
      "ch": 8,
      "bw": 240,
      "tdp": 185,
-     "price": 130000,
+     "price": 135000,
      "src": "Авито (ориентир)",
      "platform": "LGA4677",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Xeon%20Gold%205418Y",
-     "avitoN": 13,
+     "avitoN": 17,
      "min": 126500
     },
     {
@@ -1297,12 +1297,12 @@ const DB = {
      "ch": 8,
      "bw": 240,
      "tdp": 150,
-     "price": 90000,
+     "price": 111601,
      "src": "Авито (ориентир)",
      "platform": "LGA4677",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Xeon%20Silver%204510",
-     "avitoN": 0,
-     "min": null
+     "avitoN": 17,
+     "min": 89000
     },
     {
      "name": "Intel Xeon Gold 6438N",
@@ -1324,24 +1324,24 @@ const DB = {
      "ram": "DDR5",
      "ramSlots": 8,
      "slots": 6,
-     "price": 272300,
+     "price": 77236,
      "src": "Авито (ориентир)",
      "platform": "LGA4677",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Supermicro%20X13SEI-F",
      "avitoN": 34,
-     "min": 97500
+     "min": 30000
     },
     {
      "name": "Supermicro X13SRA-TF",
      "ram": "DDR5",
      "ramSlots": 8,
      "slots": 6,
-     "price": 109624,
+     "price": 83454,
      "src": "Авито (ориентир)",
      "platform": "LGA4677",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Supermicro%20X13SRA-TF",
-     "avitoN": 34,
-     "min": 47568
+     "avitoN": 25,
+     "min": 30800
     }
    ],
    "rams": [
@@ -1411,11 +1411,11 @@ const DB = {
      "ch": 12,
      "bw": 460,
      "tdp": 280,
-     "price": 147000,
+     "price": 144700,
      "src": "оценка: 12 каналов DDR5-4800",
      "platform": "SP5",
      "avitoUrl": "https://www.avito.ru/rossiya?q=AMD%20EPYC%209354",
-     "avitoN": 28,
+     "avitoN": 16,
      "min": 118000
     },
     {
@@ -1424,12 +1424,12 @@ const DB = {
      "ch": 12,
      "bw": 460,
      "tdp": 360,
-     "price": 232990,
+     "price": 225345,
      "src": "оценка: 12 каналов DDR5-4800",
      "platform": "SP5",
      "avitoUrl": "https://www.avito.ru/rossiya?q=AMD%20EPYC%209554",
-     "avitoN": 29,
-     "min": 168990
+     "avitoN": 21,
+     "min": 94500
     },
     {
      "name": "AMD EPYC 9654",
@@ -1437,11 +1437,11 @@ const DB = {
      "ch": 12,
      "bw": 460,
      "tdp": 360,
-     "price": 235000,
+     "price": 230500,
      "src": "оценка: 12 каналов DDR5-4800",
      "platform": "SP5",
      "avitoUrl": "https://www.avito.ru/rossiya?q=AMD%20EPYC%209654",
-     "avitoN": 18,
+     "avitoN": 16,
      "min": 105000
     },
     {
@@ -1450,11 +1450,11 @@ const DB = {
      "ch": 12,
      "bw": 576,
      "tdp": 500,
-     "price": 454400,
+     "price": 457700,
      "src": "оценка: 12 каналов DDR5-6000",
      "platform": "SP5",
      "avitoUrl": "https://www.avito.ru/rossiya?q=AMD%20EPYC%209965",
-     "avitoN": 20,
+     "avitoN": 19,
      "min": 227700
     }
    ],
@@ -1464,12 +1464,12 @@ const DB = {
      "ram": "DDR5",
      "ramSlots": 12,
      "slots": 5,
-     "price": 87280,
+     "price": 84200,
      "src": "оценка, 1 сокет",
      "platform": "SP5",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Supermicro%20H13SSL-N",
-     "avitoN": 45,
-     "min": 47568
+     "avitoN": 20,
+     "min": 42500
     },
     {
      "name": "ASUS K14PA-U12",
@@ -1539,11 +1539,11 @@ const DB = {
      "ch": 8,
      "bw": 410,
      "tdp": 250,
-     "price": 494000,
+     "price": 499000,
      "src": "оценка: 8 каналов DDR5-6400",
      "platform": "LGA4710",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Xeon%206730P",
-     "avitoN": 14,
+     "avitoN": 15,
      "min": 268000
     },
     {
@@ -1552,11 +1552,11 @@ const DB = {
      "ch": 8,
      "bw": 410,
      "tdp": 350,
-     "price": 1086000,
+     "price": 1084500,
      "src": "оценка: 8 каналов DDR5-6400",
      "platform": "LGA4710",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Xeon%206767P",
-     "avitoN": 6,
+     "avitoN": 7,
      "min": 749000
     }
    ],
@@ -1720,12 +1720,12 @@ const DB = {
      "ch": 1,
      "bw": 256,
      "tdp": 0,
-     "price": 319000,
+     "price": 309945,
      "src": "в составе мини-ПК, LPDDR5X-8000",
      "platform": "HALO",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Ryzen%20AI%20Max%2B%20395%20%28Strix%20Halo%29",
-     "avitoN": 34,
-     "min": 200000
+     "avitoN": 20,
+     "min": 187000
     },
     {
      "name": "Ryzen AI Max+ Pro 495 (Gorgon Halo)",
@@ -1737,8 +1737,8 @@ const DB = {
      "src": "в составе мини-ПК, LPDDR5X-8533",
      "platform": "HALO",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Ryzen%20AI%20Max%2B%20Pro%20495%20%28Gorgon%20Halo%29",
-     "avitoN": 9,
-     "min": 319990
+     "avitoN": 7,
+     "min": 334397
     }
    ],
    "mbs": [
@@ -1784,7 +1784,7 @@ const DB = {
   },
   {
    "name": "LGA4189",
-   "title": "LGA4189 — Xeon Ice Lake: 8 каналов DDR4, до 150 ГБ/с",
+   "title": "LGA4189 — Xeon Ice Lake: 8 каналов DDR4-2666 (до 171 ГБ/с), 6 ТБ, ECC",
    "basaltK": 1.0,
    "channels": 8,
    "ddr": "DDR4",
@@ -1811,18 +1811,18 @@ const DB = {
      "ch": 8,
      "bw": 150,
      "tdp": 135,
-     "price": 45000,
+     "price": 65602,
      "src": "Авито (ориентир)",
      "platform": "LGA4189",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Xeon%20Silver%204314",
-     "avitoN": 0,
-     "min": null
+     "avitoN": 6,
+     "min": 59800
     },
     {
      "name": "Intel Xeon Silver 4310",
      "cores": 12,
      "ch": 8,
-     "bw": 150,
+     "bw": 171,
      "tdp": 120,
      "price": 33000,
      "src": "от 32 761 ₽ — проверено вручную",
@@ -1837,12 +1837,12 @@ const DB = {
      "ch": 8,
      "bw": 150,
      "tdp": 150,
-     "price": 80500,
+     "price": 80160,
      "src": "Авито, 6 объявлений",
      "platform": "LGA4189",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Xeon%20Silver%204316",
-     "avitoN": 6,
-     "min": 76500
+     "avitoN": 5,
+     "min": 78990
     },
     {
      "name": "Intel Xeon Gold 5320",
@@ -1850,12 +1850,12 @@ const DB = {
      "ch": 8,
      "bw": 150,
      "tdp": 185,
-     "price": 111150,
+     "price": 101260,
      "src": "Авито, 12 объявлений",
      "platform": "LGA4189",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Xeon%20Gold%205320",
-     "avitoN": 12,
-     "min": 74700
+     "avitoN": 8,
+     "min": 90000
     }
    ],
    "mbs": [
@@ -1955,7 +1955,7 @@ const DB = {
      "src": "sale-server",
      "platform": "LGA3647",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Xeon%20Gold%206252",
-     "avitoN": 20,
+     "avitoN": 10,
      "min": 6000
     },
     {
@@ -1991,24 +1991,24 @@ const DB = {
      "ram": "DDR4",
      "ramSlots": 6,
      "slots": 4,
-     "price": 93016,
+     "price": 82360,
      "src": "Авито (ориентир), 1 сокет",
      "platform": "LGA3647",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Supermicro%20X11SPI-TF",
-     "avitoN": 34,
-     "min": 35000
+     "avitoN": 32,
+     "min": 32000
     },
     {
      "name": "Supermicro X11DPi-NT",
      "ram": "DDR4",
      "ramSlots": 12,
      "slots": 6,
-     "price": 153500,
+     "price": 59000,
      "src": "Авито (ориентир), 2 сокета",
      "platform": "LGA3647",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Supermicro%20X11DPi-NT",
-     "avitoN": 32,
-     "min": 65200
+     "avitoN": 29,
+     "min": 21297
     }
    ],
    "rams": [
@@ -2066,12 +2066,12 @@ const DB = {
      "ch": 2,
      "bw": 50,
      "tdp": 125,
-     "price": 26390,
+     "price": 25000,
      "src": "Авито (ориентир)",
      "platform": "LGA1200",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Core%20i9-11900K",
-     "avitoN": 23,
-     "min": 17000
+     "avitoN": 27,
+     "min": 10000
     },
     {
      "name": "Intel Core i7-11700",
@@ -2079,12 +2079,12 @@ const DB = {
      "ch": 2,
      "bw": 50,
      "tdp": 65,
-     "price": 15990,
+     "price": 15430,
      "src": "Авито (ориентир)",
      "platform": "LGA1200",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Core%20i7-11700",
-     "avitoN": 46,
-     "min": 13100
+     "avitoN": 41,
+     "min": 9450
     },
     {
      "name": "Intel Core i5-11400",
@@ -2092,12 +2092,12 @@ const DB = {
      "ch": 2,
      "bw": 50,
      "tdp": 65,
-     "price": 7990,
+     "price": 7999,
      "src": "Авито (ориентир)",
      "platform": "LGA1200",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Core%20i5-11400",
      "avitoN": 47,
-     "min": 4500
+     "min": 3500
     }
    ],
    "mbs": [
@@ -2106,23 +2106,23 @@ const DB = {
      "ram": "DDR4",
      "ramSlots": 4,
      "slots": 3,
-     "price": 8420,
+     "price": 8245,
      "src": "Авито (ориентир)",
      "platform": "LGA1200",
      "avitoUrl": "https://www.avito.ru/rossiya?q=ASUS%20TUF%20B560-PLUS",
-     "avitoN": 11,
-     "min": 4990
+     "avitoN": 10,
+     "min": 4000
     },
     {
      "name": "MSI MAG B560 Tomahawk",
      "ram": "DDR4",
      "ramSlots": 4,
      "slots": 3,
-     "price": 17990,
+     "price": 14500,
      "src": "Авито (ориентир)",
      "platform": "LGA1200",
      "avitoUrl": "https://www.avito.ru/rossiya?q=MSI%20MAG%20B560%20Tomahawk",
-     "avitoN": 9,
+     "avitoN": 7,
      "min": 7990
     }
    ],
@@ -2132,8 +2132,8 @@ const DB = {
      "type": "DDR4",
      "mods": 2,
      "gb": 32,
-     "price": 20000,
-     "src": "Авито (ориентир), комплект",
+     "price": 44000,
+     "src": "Авито, 24 объявления (64 ГБ комплект)",
      "platform": "LGA1200",
      "avitoUrl": "https://www.avito.ru/rossiya?q=2x32GB%20DDR4-3200",
      "avitoN": 0,
@@ -2144,8 +2144,8 @@ const DB = {
      "type": "DDR4",
      "mods": 2,
      "gb": 16,
-     "price": 9000,
-     "src": "Авито (ориентир), комплект",
+     "price": 19000,
+     "src": "Авито, 39 объявлений (32 ГБ комплект)",
      "platform": "LGA1200",
      "avitoUrl": "https://www.avito.ru/rossiya?q=2x16GB%20DDR4-3200",
      "avitoN": 0,
@@ -2169,12 +2169,12 @@ const DB = {
      "ch": 4,
      "bw": 94,
      "tdp": 165,
-     "price": 40000,
+     "price": 45000,
      "src": "Авито (ориентир)",
      "platform": "LGA2066",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Core%20i9-10980XE",
-     "avitoN": 7,
-     "min": 18000
+     "avitoN": 5,
+     "min": 35000
     },
     {
      "name": "Intel Xeon W-2255",
@@ -2182,12 +2182,12 @@ const DB = {
      "ch": 4,
      "bw": 94,
      "tdp": 165,
-     "price": 25000,
+     "price": 55000,
      "src": "Авито (ориентир), Cascade Lake: AVX512-VNNI",
      "platform": "LGA2066",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Xeon%20W-2255",
-     "avitoN": 0,
-     "min": null
+     "avitoN": 9,
+     "min": 42500
     },
     {
      "name": "Intel Core i7-9800X",
@@ -2195,12 +2195,12 @@ const DB = {
      "ch": 4,
      "bw": 85,
      "tdp": 165,
-     "price": 18000,
+     "price": 9970,
      "src": "Авито (ориентир)",
      "platform": "LGA2066",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Core%20i7-9800X",
-     "avitoN": 0,
-     "min": null
+     "avitoN": 5,
+     "min": 5955
     }
    ],
    "mbs": [
@@ -2209,24 +2209,24 @@ const DB = {
      "ram": "DDR4",
      "ramSlots": 8,
      "slots": 4,
-     "price": 35947,
+     "price": 36390,
      "src": "Авито (ориентир)",
      "platform": "LGA2066",
      "avitoUrl": "https://www.avito.ru/rossiya?q=ASUS%20Prime%20X299-A",
-     "avitoN": 14,
-     "min": 18000
+     "avitoN": 15,
+     "min": 18500
     },
     {
      "name": "Gigabyte X299 UD4",
      "ram": "DDR4",
      "ramSlots": 8,
      "slots": 4,
-     "price": 15000,
+     "price": 18000,
      "src": "Авито (ориентир)",
      "platform": "LGA2066",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Gigabyte%20X299%20UD4",
-     "avitoN": 0,
-     "min": null
+     "avitoN": 7,
+     "min": 12000
     }
    ],
    "rams": [
@@ -2272,12 +2272,12 @@ const DB = {
      "ch": 4,
      "bw": 76,
      "tdp": 120,
-     "price": 1376,
+     "price": 6734,
      "src": "Авито (ориентир)",
      "platform": "LGA2011-3",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Xeon%20E5-2680%20v4",
-     "avitoN": 24,
-     "min": 1000
+     "avitoN": 12,
+     "min": 4150
     },
     {
      "name": "Intel Xeon E5-2690 v3",
@@ -2285,12 +2285,12 @@ const DB = {
      "ch": 4,
      "bw": 68,
      "tdp": 135,
-     "price": 3010,
+     "price": 1330,
      "src": "Авито (ориентир)",
      "platform": "LGA2011-3",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Intel%20Xeon%20E5-2690%20v3",
-     "avitoN": 14,
-     "min": 1600
+     "avitoN": 9,
+     "min": 1000
     }
    ],
    "mbs": [
@@ -2299,24 +2299,24 @@ const DB = {
      "ram": "DDR4",
      "ramSlots": 8,
      "slots": 3,
-     "price": 15000,
+     "price": 14861,
      "src": "Авито (ориентир)",
      "platform": "LGA2011-3",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Huananzhi%20X99-F8D",
-     "avitoN": 32,
-     "min": 8000
+     "avitoN": 37,
+     "min": 6000
     },
     {
      "name": "ASUS X99-A",
      "ram": "DDR4",
      "ramSlots": 8,
      "slots": 4,
-     "price": 12000,
+     "price": 9120,
      "src": "Авито (ориентир)",
      "platform": "LGA2011-3",
      "avitoUrl": "https://www.avito.ru/rossiya?q=ASUS%20X99-A",
-     "avitoN": 20,
-     "min": 5000
+     "avitoN": 34,
+     "min": 4000
     }
    ],
    "rams": [
@@ -2362,11 +2362,11 @@ const DB = {
      "ch": 4,
      "bw": 170,
      "tdp": 350,
-     "price": 206850,
+     "price": 197335,
      "src": "Авито (ориентир)",
      "platform": "TR5",
      "avitoUrl": "https://www.avito.ru/rossiya?q=AMD%20Threadripper%207960X",
-     "avitoN": 24,
+     "avitoN": 22,
      "min": 95000
     },
     {
@@ -2375,12 +2375,12 @@ const DB = {
      "ch": 4,
      "bw": 170,
      "tdp": 350,
-     "price": 191000,
+     "price": 204000,
      "src": "Авито (ориентир)",
      "platform": "TR5",
      "avitoUrl": "https://www.avito.ru/rossiya?q=AMD%20Threadripper%207970X",
-     "avitoN": 22,
-     "min": 123990
+     "avitoN": 19,
+     "min": 144190
     }
    ],
    "mbs": [
@@ -2389,24 +2389,24 @@ const DB = {
      "ram": "DDR5",
      "ramSlots": 4,
      "slots": 4,
-     "price": 88000,
+     "price": 85500,
      "src": "Авито (ориентир)",
      "platform": "TR5",
      "avitoUrl": "https://www.avito.ru/rossiya?q=ASUS%20Pro%20WS%20TRX50-SAGE",
-     "avitoN": 15,
-     "min": 51800
+     "avitoN": 23,
+     "min": 49300
     },
     {
      "name": "Gigabyte TRX50 AERO D",
      "ram": "DDR5",
      "ramSlots": 4,
      "slots": 4,
-     "price": 28074,
+     "price": 23939,
      "src": "Авито (ориентир)",
      "platform": "TR5",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Gigabyte%20TRX50%20AERO%20D",
-     "avitoN": 35,
-     "min": 12350
+     "avitoN": 6,
+     "min": 14490
     }
    ],
    "rams": [
@@ -2452,11 +2452,11 @@ const DB = {
      "ch": 2,
      "bw": 51,
      "tdp": 105,
-     "price": 29520,
+     "price": 29040,
      "src": "Авито (ориентир)",
      "platform": "AM4",
      "avitoUrl": "https://www.avito.ru/rossiya?q=AMD%20Ryzen%209%205950X",
-     "avitoN": 38,
+     "avitoN": 27,
      "min": 16666
     },
     {
@@ -2465,12 +2465,12 @@ const DB = {
      "ch": 2,
      "bw": 51,
      "tdp": 105,
-     "price": 20000,
+     "price": 22500,
      "src": "Авито (ориентир)",
      "platform": "AM4",
      "avitoUrl": "https://www.avito.ru/rossiya?q=AMD%20Ryzen%209%205900X",
-     "avitoN": 33,
-     "min": 8000
+     "avitoN": 32,
+     "min": 10000
     }
    ],
    "mbs": [
@@ -2479,24 +2479,24 @@ const DB = {
      "ram": "DDR4",
      "ramSlots": 4,
      "slots": 3,
-     "price": 11495,
+     "price": 11999,
      "src": "Авито (ориентир)",
      "platform": "AM4",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Gigabyte%20B550%20Aorus%20Pro",
-     "avitoN": 28,
-     "min": 6000
+     "avitoN": 25,
+     "min": 8700
     },
     {
      "name": "Gigabyte X570 Aorus Elite",
      "ram": "DDR4",
      "ramSlots": 4,
      "slots": 3,
-     "price": 14200,
+     "price": 11999,
      "src": "Авито (ориентир)",
      "platform": "AM4",
      "avitoUrl": "https://www.avito.ru/rossiya?q=Gigabyte%20X570%20Aorus%20Elite",
-     "avitoN": 11,
-     "min": 10000
+     "avitoN": 12,
+     "min": 9999
     }
    ],
    "rams": [
@@ -2531,11 +2531,11 @@ const DB = {
   {
    "name": "Seasonic PRIME TX-1600 (ATX 3.1)",
    "w": 1600,
-   "price": 49999,
+   "price": 54990,
    "src": "chipdip",
    "avitoUrl": "https://www.avito.ru/rossiya?q=Seasonic%20PRIME%20TX-1600%20%28ATX%203.1%29",
-   "avitoN": 14,
-   "min": 38999
+   "avitoN": 17,
+   "min": 31000
   },
   {
    "name": "БП 2000 Вт (серверный, в корпусе YCC)",
@@ -2558,20 +2558,20 @@ const DB = {
   {
    "name": "БП 1000 Вт (Corsair RM1000x)",
    "w": 1000,
-   "price": 9000,
+   "price": 8200,
    "src": "Авито (ориентир)",
    "avitoUrl": "https://www.avito.ru/rossiya?q=%D0%91%D0%9F%201000%20%D0%92%D1%82%20%28Corsair%20RM1000x%29",
-   "avitoN": 34,
-   "min": 4600
+   "avitoN": 39,
+   "min": 4000
   },
   {
    "name": "БП 850 Вт (be quiet! Straight Power)",
    "w": 850,
-   "price": 7995,
+   "price": 6562,
    "src": "Авито (ориентир)",
    "avitoUrl": "https://www.avito.ru/rossiya?q=%D0%91%D0%9F%20850%20%D0%92%D1%82%20%28be%20quiet%21%20Straight%20Power%29",
-   "avitoN": 12,
-   "min": 5000
+   "avitoN": 27,
+   "min": 2999
   },
   {
    "name": "Corsair HX1500i (1500 Вт, ATX 3.0)",
@@ -2585,11 +2585,11 @@ const DB = {
   {
    "name": "Seasonic PRIME PX-1300 (1300 Вт)",
    "w": 1300,
-   "price": 28025,
+   "price": 20500,
    "src": "ориентир, магазин",
    "avitoUrl": "https://www.avito.ru/rossiya?q=Seasonic%20PRIME%20PX-1300%20%281300%20%D0%92%D1%82%29",
    "avitoN": 10,
-   "min": 20000
+   "min": 19000
   },
   {
    "name": "DeepCool PX1200G (1200 Вт, ATX 3.0)",
@@ -2612,20 +2612,20 @@ const DB = {
   {
    "name": "MSI MPG A1000G (1000 Вт)",
    "w": 1000,
-   "price": 9500,
+   "price": 9090,
    "src": "ориентир, магазин",
    "avitoUrl": "https://www.avito.ru/rossiya?q=MSI%20MPG%20A1000G%20%281000%20%D0%92%D1%82%29",
-   "avitoN": 17,
-   "min": 5500
+   "avitoN": 26,
+   "min": 5580
   },
   {
    "name": "Cougar GEX X2 1000 (1000 Вт)",
    "w": 1000,
-   "price": 6999,
+   "price": 6000,
    "src": "ориентир, магазин",
    "avitoUrl": "https://www.avito.ru/rossiya?q=Cougar%20GEX%20X2%201000%20%281000%20%D0%92%D1%82%29",
-   "avitoN": 5,
-   "min": 4500
+   "avitoN": 16,
+   "min": 3400
   },
   {
    "name": "Серверный БП 1600 Вт + плата-развязка",
@@ -2642,8 +2642,8 @@ const DB = {
    "price": 2000,
    "src": "ориентир, магазин",
    "avitoUrl": "https://www.avito.ru/rossiya?q=Aerocool%20VX-800%20%28800%20%D0%92%D1%82%2C%20%D0%B1%D1%8E%D0%B4%D0%B6%D0%B5%D1%82%29",
-   "avitoN": 5,
-   "min": 1700
+   "avitoN": 23,
+   "min": 1500
   },
   {
    "name": "Встроенный БП мини-ПК (400 Вт)",
@@ -2657,20 +2657,20 @@ const DB = {
   {
    "name": "be quiet! System Power 10 750 Вт",
    "w": 750,
-   "price": 4000,
+   "price": 5950,
    "src": "ориентир, магазин",
    "avitoUrl": "https://www.avito.ru/rossiya?q=be%20quiet%21%20System%20Power%2010%20750%20%D0%92%D1%82",
-   "avitoN": 9,
+   "avitoN": 18,
    "min": 3000
   },
   {
    "name": "DeepCool PF750 (750 Вт)",
    "w": 750,
-   "price": 3248,
+   "price": 3500,
    "src": "ориентир, магазин",
    "avitoUrl": "https://www.avito.ru/rossiya?q=DeepCool%20PF750%20%28750%20%D0%92%D1%82%29",
-   "avitoN": 50,
-   "min": 2200
+   "avitoN": 47,
+   "min": 2197
   }
  ],
  "ssds": [
@@ -2701,8 +2701,8 @@ const DB = {
    "price": 22000,
    "src": "Авито (ориентир)",
    "avitoUrl": "https://www.avito.ru/rossiya?q=NVMe%202%20%D0%A2%D0%91%20Gen4%20Kingston%20KC3000",
-   "avitoN": 18,
-   "min": 8700
+   "avitoN": 30,
+   "min": 12990
   },
   {
    "name": "NVMe 2 ТБ Gen4 Samsung 990 Pro",
@@ -2711,8 +2711,8 @@ const DB = {
    "price": 28000,
    "src": "Авито (ориентир)",
    "avitoUrl": "https://www.avito.ru/rossiya?q=NVMe%202%20%D0%A2%D0%91%20Gen4%20Samsung%20990%20Pro",
-   "avitoN": 18,
-   "min": 15986
+   "avitoN": 43,
+   "min": 11000
   },
   {
    "name": "NVMe 4 ТБ Gen5 Crucial T705",
@@ -2765,11 +2765,11 @@ const DB = {
    ],
    "tdp": 280,
    "height": 165,
-   "price": 10000,
+   "price": 6000,
    "src": "ориентир, магазин",
    "avitoUrl": "https://www.avito.ru/rossiya?q=Noctua%20NH-U14S%20TR4-SP3",
-   "avitoN": 31,
-   "min": 3612
+   "avitoN": 17,
+   "min": 2941
   },
   {
    "name": "Arctic Freezer 4U-SP5",
@@ -2779,11 +2779,11 @@ const DB = {
    ],
    "tdp": 400,
    "height": 148,
-   "price": 8000,
+   "price": 3870,
    "src": "ориентир, магазин",
    "avitoUrl": "https://www.avito.ru/rossiya?q=Arctic%20Freezer%204U-SP5",
-   "avitoN": 47,
-   "min": 3200
+   "avitoN": 5,
+   "min": 2500
   },
   {
    "name": "Dynatron J12 (SP5, 4U)",
@@ -2808,10 +2808,10 @@ const DB = {
    ],
    "tdp": 280,
    "height": 165,
-   "price": 7700,
+   "price": 6000,
    "src": "ориентир, магазин",
    "avitoUrl": "https://www.avito.ru/rossiya?q=Noctua%20NH-U14S%20TR5-SP6",
-   "avitoN": 35,
+   "avitoN": 11,
    "min": 2941
   },
   {
@@ -2934,15 +2934,18 @@ const DB = {
     "AM4",
     "AM5",
     "LGA1700",
-    "LGA1851"
+    "LGA1851",
+    "LGA1200",
+    "LGA2066",
+    "LGA2011-3"
    ],
    "tdp": 245,
    "height": 155,
-   "price": 3000,
+   "price": 3150,
    "src": "ориентир, магазин",
    "avitoUrl": "https://www.avito.ru/rossiya?q=Thermalright%20Peerless%20Assassin%20120%20SE",
-   "avitoN": 25,
-   "min": 1820
+   "avitoN": 19,
+   "min": 2100
   },
   {
    "name": "DeepCool AK620",
@@ -2951,15 +2954,18 @@ const DB = {
     "AM4",
     "AM5",
     "LGA1700",
-    "LGA1851"
+    "LGA1851",
+    "LGA1200",
+    "LGA2066",
+    "LGA2011-3"
    ],
    "tdp": 260,
    "height": 160,
-   "price": 3990,
+   "price": 3000,
    "src": "ориентир, магазин",
    "avitoUrl": "https://www.avito.ru/rossiya?q=DeepCool%20AK620",
    "avitoN": 47,
-   "min": 2000
+   "min": 1500
   },
   {
    "name": "Arctic P14 PWM PST (140 мм)",
@@ -2967,11 +2973,11 @@ const DB = {
    "sockets": [],
    "tdp": 0,
    "height": 27,
-   "price": 2000,
+   "price": 1823,
    "src": "ориентир, магазин",
    "avitoUrl": "https://www.avito.ru/rossiya?q=Arctic%20P14%20PWM%20PST%20%28140%20%D0%BC%D0%BC%29",
-   "avitoN": 7,
-   "min": 1100
+   "avitoN": 10,
+   "min": 1105
   },
   {
    "name": "Arctic P12 PWM PST (120 мм)",
@@ -2979,11 +2985,11 @@ const DB = {
    "sockets": [],
    "tdp": 0,
    "height": 25,
-   "price": 900,
+   "price": 1725,
    "src": "ориентир, магазин",
    "avitoUrl": "https://www.avito.ru/rossiya?q=Arctic%20P12%20PWM%20PST%20%28120%20%D0%BC%D0%BC%29",
-   "avitoN": 0,
-   "min": null
+   "avitoN": 6,
+   "min": 1000
   },
   {
    "name": "Noctua NF-A12x25 PWM (120 мм)",
@@ -2991,11 +2997,11 @@ const DB = {
    "sockets": [],
    "tdp": 0,
    "height": 25,
-   "price": 4400,
+   "price": 3799,
    "src": "ориентир, магазин",
    "avitoUrl": "https://www.avito.ru/rossiya?q=Noctua%20NF-A12x25%20PWM%20%28120%20%D0%BC%D0%BC%29",
-   "avitoN": 8,
-   "min": 3500
+   "avitoN": 5,
+   "min": 2200
   },
   {
    "name": "be quiet! Silent Wings 4 140 мм",
@@ -3015,11 +3021,11 @@ const DB = {
    "sockets": [],
    "tdp": 0,
    "height": 25,
-   "price": 700,
+   "price": 1325,
    "src": "ориентир, магазин",
    "avitoUrl": "https://www.avito.ru/rossiya?q=Thermalright%20TL-C12C%20%28120%20%D0%BC%D0%BC%29",
-   "avitoN": 0,
-   "min": null
+   "avitoN": 8,
+   "min": 1000
   },
   {
    "name": "Без кулера (боксовый/свой)",
@@ -3039,22 +3045,22 @@ const DB = {
  "presets": [
   {
    "budget": 100000,
-   "platform": "LGA2011-3",
-   "cpu": "Intel Xeon E5-2680 v4",
-   "mb": "ASUS X99-A",
-   "ram": "4×32 ГБ DDR4-2666",
+   "platform": "LGA2066",
+   "cpu": "Intel Core i7-9800X",
+   "mb": "Gigabyte X299 UD4",
+   "ram": "4×32 ГБ DDR4-3200",
    "sticks": 4,
    "gpu": "Tesla P100 16 ГБ",
-   "count": 2,
-   "psu": "Chieftec Polaris 1250W (1250 Вт)",
+   "count": 1,
+   "psu": "Aerocool VX-800 (800 Вт, бюджет)",
    "case": "Корпус ATX с 3 слотами (ориентир)",
    "ssd": "Без накопителя (свой)",
    "cooler": "Без кулера (боксовый/свой)",
    "fan": "Arctic P14 PWM PST (140 мм)",
-   "price": 97876,
-   "vram": 32,
+   "price": 97503,
+   "vram": 16,
    "ramGb": 128,
-   "decode": 24.1,
+   "decode": 18.2,
    "target": "GLM-5.3-Flash Maya-L",
    "over": false
   },
@@ -3069,10 +3075,10 @@ const DB = {
    "count": 4,
    "psu": "БП 2000 Вт (серверный, в корпусе YCC)",
    "case": "Открытый стенд",
-   "ssd": "NVMe 2 ТБ Gen4 WD Black SN850X",
+   "ssd": "Без накопителя (свой)",
    "cooler": "Без кулера (боксовый/свой)",
    "fan": "Arctic P14 PWM PST (140 мм)",
-   "price": 196557,
+   "price": 189040,
    "vram": 64,
    "ramGb": 64,
    "decode": 36.4,
@@ -3082,7 +3088,7 @@ const DB = {
   {
    "budget": 300000,
    "platform": "LGA2011-3",
-   "cpu": "Intel Xeon E5-2680 v4",
+   "cpu": "Intel Xeon E5-2690 v3",
    "mb": "ASUS X99-A",
    "ram": "4×16 ГБ DDR4-2666",
    "sticks": 4,
@@ -3093,31 +3099,31 @@ const DB = {
    "ssd": "Без накопителя (свой)",
    "cooler": "Без кулера (боксовый/свой)",
    "fan": "Arctic P14 PWM PST (140 мм)",
-   "price": 287373,
+   "price": 289973,
    "vram": 96,
    "ramGb": 64,
-   "decode": 40.6,
+   "decode": 40.5,
    "target": "GLM-5.3-Flash Maya-L",
    "over": false
   },
   {
    "budget": 400000,
-   "platform": "LGA4189",
-   "cpu": "Intel Xeon Silver 4310",
-   "mb": "Supermicro X12SPL-F",
-   "ram": "16 ГБ DDR4-3200 ECC RDIMM (модуль)",
-   "sticks": 8,
+   "platform": "LGA2066",
+   "cpu": "Intel Core i7-9800X",
+   "mb": "Gigabyte X299 UD4",
+   "ram": "4×16 ГБ DDR4-3200",
+   "sticks": 4,
    "gpu": "Tesla V100 32 ГБ",
    "count": 3,
    "psu": "Серверный БП 1600 Вт + плата-развязка",
    "case": "Корпус ATX с 3 слотами (ориентир)",
-   "ssd": "Без накопителя (свой)",
+   "ssd": "NVMe 4 ТБ Gen5 Crucial T705",
    "cooler": "Без кулера (боксовый/свой)",
    "fan": "Arctic P14 PWM PST (140 мм)",
-   "price": 395997,
+   "price": 394863,
    "vram": 96,
-   "ramGb": 128,
-   "decode": 40.8,
+   "ramGb": 64,
+   "decode": 40.6,
    "target": "GLM-5.3-Flash Maya-L",
    "over": false
   },
@@ -3135,7 +3141,7 @@ const DB = {
    "ssd": "NVMe 2 ТБ Gen4 WD Black SN850X",
    "cooler": "Без кулера (боксовый/свой)",
    "fan": "Arctic P14 PWM PST (140 мм)",
-   "price": 456553,
+   "price": 458950,
    "vram": 128,
    "ramGb": 64,
    "decode": 48.4,
@@ -3153,10 +3159,10 @@ const DB = {
    "count": 4,
    "psu": "БП 2000 Вт (серверный, в корпусе YCC)",
    "case": "Открытый стенд",
-   "ssd": "NVMe 4 ТБ Gen5 Crucial T705",
+   "ssd": "NVMe 2 ТБ Gen4 WD Black SN850X",
    "cooler": "Без кулера (боксовый/свой)",
    "fan": "Arctic P14 PWM PST (140 мм)",
-   "price": 599773,
+   "price": 550980,
    "vram": 128,
    "ramGb": 128,
    "decode": 48.5,
@@ -3177,7 +3183,7 @@ const DB = {
    "ssd": "NVMe 8 ТБ Gen4 WD Black SN850X",
    "cooler": "Без кулера (боксовый/свой)",
    "fan": "Arctic P14 PWM PST (140 мм)",
-   "price": 682403,
+   "price": 689830,
    "vram": 128,
    "ramGb": 128,
    "decode": 48.5,
@@ -3188,7 +3194,7 @@ const DB = {
    "budget": 800000,
    "platform": "LGA4677",
    "cpu": "Intel Xeon Silver 4510",
-   "mb": "Supermicro X13SRA-TF",
+   "mb": "Supermicro X13SEI-F",
    "ram": "8×16 ГБ DDR5-4800 ECC RDIMM",
    "sticks": 8,
    "gpu": "Tesla V100 32 ГБ",
@@ -3198,7 +3204,7 @@ const DB = {
    "ssd": "Без накопителя (свой)",
    "cooler": "Без кулера (боксовый/свой)",
    "fan": "Arctic P14 PWM PST (140 мм)",
-   "price": 794027,
+   "price": 790667,
    "vram": 128,
    "ramGb": 128,
    "decode": 48.6,
@@ -3209,7 +3215,7 @@ const DB = {
    "budget": 900000,
    "platform": "SP5",
    "cpu": "AMD EPYC 9354",
-   "mb": "ASUS K14PA-U12",
+   "mb": "Supermicro H13SSL-N",
    "ram": "12×32 ГБ DDR5-4800 ECC RDIMM",
    "sticks": 12,
    "gpu": "Tesla V100 32 ГБ",
@@ -3219,7 +3225,7 @@ const DB = {
    "ssd": "Без накопителя (свой)",
    "cooler": "Без кулера (боксовый/свой)",
    "fan": "Arctic P14 PWM PST (140 мм)",
-   "price": 882403,
+   "price": 886730,
    "vram": 128,
    "ramGb": 384,
    "decode": 48.8,
@@ -3230,7 +3236,7 @@ const DB = {
    "budget": 1000000,
    "platform": "SP5",
    "cpu": "AMD EPYC 9354",
-   "mb": "ASUS K14PA-U12",
+   "mb": "Supermicro H13SSL-N",
    "ram": "12×32 ГБ DDR5-4800 ECC RDIMM",
    "sticks": 12,
    "gpu": "Tesla V100 32 ГБ",
@@ -3240,7 +3246,7 @@ const DB = {
    "ssd": "NVMe 4 ТБ Gen5 Crucial T705",
    "cooler": "Без кулера (боксовый/свой)",
    "fan": "Arctic P14 PWM PST (140 мм)",
-   "price": 967773,
+   "price": 972100,
    "vram": 128,
    "ramGb": 384,
    "decode": 48.8,
@@ -3301,11 +3307,11 @@ const DB = {
    "name": "Fractal Define 7 XL",
    "len": 460,
    "slots": 3,
-   "price": 13990,
+   "price": 16900,
    "src": "снят с продажи, ориентир",
    "avitoUrl": "https://www.avito.ru/rossiya?q=Fractal%20Define%207%20XL",
-   "avitoN": 33,
-   "min": 5000,
+   "avitoN": 27,
+   "min": 6000,
    "dims": [
     240,
     604,
@@ -3317,10 +3323,10 @@ const DB = {
    "name": "Lian Li PC-O11 Dynamic",
    "len": 420,
    "slots": 2,
-   "price": 7995,
+   "price": 7970,
    "src": "Авито (ориентир)",
    "avitoUrl": "https://www.avito.ru/rossiya?q=Lian%20Li%20PC-O11%20Dynamic",
-   "avitoN": 48,
+   "avitoN": 47,
    "min": 3500,
    "dims": [
     285,
